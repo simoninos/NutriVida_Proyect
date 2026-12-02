@@ -2,11 +2,38 @@
 # Crea .env desde .env.example si no existe (con un JWT_SECRET aleatorio), compila y levanta
 # los 5 contenedores y espera a que MySQL y los 3 microservicios queden "healthy".
 #   .\scripts\levantar.ps1
+#
+# EN OTRO PC: si dice "la ejecución de scripts está deshabilitada" o "no está firmado digitalmente",
+# Windows está bloqueando el script. Ejecuta UNA de estas dos líneas en la misma ventana y reintenta
+# (solo afecta a esa ventana de PowerShell, no cambia nada del PC y no pide administrador):
+#   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
+#   powershell -ExecutionPolicy Bypass -File .\scripts\levantar.ps1
 $ErrorActionPreference = 'Stop'
 Set-Location (Join-Path $PSScriptRoot '..')
 
 if (-not (Get-Command docker -ErrorAction SilentlyContinue)) {
     Write-Host 'Falta Docker. Instala Docker Desktop y vuelve a intentar.' -ForegroundColor Red
+    exit 1
+}
+
+# Docker instalado no basta: Docker Desktop tiene que estar abierto (el motor corriendo).
+# (Avisos de docker por stderr no deben cortar el script: se revisa solo el código de salida.)
+$ErrorActionPreference = 'Continue'
+docker info 2>&1 | Out-Null
+$motorOk = ($LASTEXITCODE -eq 0)
+$ErrorActionPreference = 'Stop'
+if (-not $motorOk) {
+    Write-Host 'Docker Desktop no está corriendo. Ábrelo, espera a que diga "Engine running" y reintenta.' -ForegroundColor Red
+    exit 1
+}
+
+# Si otro contenedor ya usa los puertos de NutriVida, compose falla con "port is already allocated".
+$ocupados = @(docker ps --format '{{.Names}} {{.Ports}}' | Where-Object {
+    $_ -notmatch '^nutrivida-(mysql|ms-usuarios|ms-citas|ms-clinica|frontend)-1 ' -and
+    $_ -match ':(3306|8080|8081|8082|8083)->' })
+if ($ocupados.Count -gt 0) {
+    Write-Host 'Estos contenedores ya ocupan puertos de NutriVida. Detenlos con docker stop <nombre>:' -ForegroundColor Red
+    $ocupados | ForEach-Object { Write-Host "  $_" }
     exit 1
 }
 

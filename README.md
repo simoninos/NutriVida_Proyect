@@ -191,6 +191,13 @@ cd NutriVida_Proyect
 ./scripts/levantar.sh       # Linux, macOS o Git Bash
 ```
 
+Si en otro PC Windows dice que la ejecución de scripts está deshabilitada, en la misma ventana:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force   # solo esta ventana, sin admin
+.\scripts\levantar.ps1
+```
+
 El script crea `.env` desde `.env.example` con un `JWT_SECRET` aleatorio (si no existe), ejecuta `docker compose up -d --build`, espera a que los servicios queden *healthy* y muestra las URLs. La primera vez tarda varios minutos.
 
 Sin el script: `copy .env.example .env` (o `cp`), definir `JWT_SECRET` (32 caracteres o más) y `docker compose up -d --build`.
