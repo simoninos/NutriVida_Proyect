@@ -1,3 +1,18 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica MiProgreso.test.jsx?
+ *   R: Comprueba: muestra solo los datos del paciente en sesión y cambia el indicador con las
+ *      pestañas; sin mediciones muestra el estado vacío del caso
+ *
+ * [Catalina · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Simula servicios con
+ *      vi.mock y revisa las llamadas con toHaveBeenCalledWith. Comando (en frontend/): npx vitest
+ *      run src/pages/clinica/MiProgreso.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";

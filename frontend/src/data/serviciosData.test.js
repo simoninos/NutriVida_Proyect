@@ -1,3 +1,19 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica serviciosData.test.js?
+ *   R: Comprueba: un servicio desactivado no aparece en el catálogo público, pero sí para el
+ *      administrador; crea un servicio con código en mayúsculas y lo deja guardado; rechaza códigos
+ *      con otro formato o repetidos; al editar no cambia el código y un plan queda sin duración ni
+ *      cupo; filtra por tipo y texto usando filtrarServicios
+ *
+ * [Catalina · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/data/serviciosData.test.js
+ * ==================================================================================
+ */
+
 import { describe, expect, it } from "vitest";
 import { actualizar, cambiarEstado, crear, listar, obtener } from "./serviciosData.js";
 

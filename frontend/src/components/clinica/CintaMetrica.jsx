@@ -1,3 +1,12 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.4] P: ¿Qué hace CintaMetrica.jsx y de dónde saca los datos?
+ *   R: Componente de interfaz.
+ * ==================================================================================
+ */
+
 import { marcasCinta } from "../../utils/clinica.js";
 
 const ALTO_CINTA = 34;

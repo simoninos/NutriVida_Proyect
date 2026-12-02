@@ -1,3 +1,22 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.4] P: ¿Qué era catalogoConRespaldo y por qué se elimina?
+ *   R: Si ms-clinica no respondía, devolvía el catálogo desde las semillas locales. Con el backend
+ *      apagado la app parecía funcionar con datos inventados, que es justo lo que el correo del
+ *      profesor prohíbe.
+ *
+ * [Catalina · IE3.2.4] P: ¿Qué funciones ofrece este service y a qué endpoints llama?
+ *   R: Funciones: listarServicios, obtenerServicio, crearServicio, actualizarServicio,
+ *      cambiarEstadoServicio, listarNutricionistas, obtenerNutricionista,
+ *      actualizarFotoNutricionista, eliminarFotoNutricionista, registrarContacto, listarContactos.
+ *      Endpoints: /api/contactos, /api/nutricionistas, /api/nutricionistas/{id},
+ *      /api/nutricionistas/{id}/foto, /api/servicios, /api/servicios{filtros}. Todas pasan por
+ *      apiFetch (http.js), que agrega el Bearer y convierte los errores.
+ * ==================================================================================
+ */
+
 import * as contactosData from "../data/contactosData.js";
 import * as nutricionistasData from "../data/nutricionistasData.js";
 import * as serviciosData from "../data/serviciosData.js";

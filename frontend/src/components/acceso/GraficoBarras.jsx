@@ -1,3 +1,12 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.2.4] P: ¿Qué hace GraficoBarras.jsx y de dónde saca los datos?
+ *   R: Componente de interfaz.
+ * ==================================================================================
+ */
+
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { PALETA } from "../../config/paleta.js";
 

@@ -1,5 +1,21 @@
 package cl.duoc.nutrivida.citas.model;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.1.2] P: ¿Qué estados tiene un pago?
+ *   R: APROBADO, RECHAZADO y REEMBOLSADO. Al cancelar una cita con pago aprobado, pasa a
+ *      REEMBOLSADO en la misma transacción.
+ *
+ * [Simón · IE3.1.2] P: ¿Qué representa esta entidad en la base?
+ *   R: Pago simulado (tabla pago de database/02_citas.sql). No guarda la tarjeta: solo los 4
+ *      últimos dígitos. El enlace con la cita está en Cita.pago (cita.pago_id), no aquí. Entidad
+ *      JPA de la tabla pago, con 7 columnas mapeadas con @Column. La tabla la crea el script de
+ *      database/ y Hibernate solo valida que calce (ddl-auto=validate).
+ * ==================================================================================
+ */
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.EnumType;

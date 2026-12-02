@@ -1,3 +1,22 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica MisCitas.test.jsx?
+ *   R: Comprueba: separa Próximas e Historial y muestra solo las citas del paciente (RN-24);
+ *      muestra el recordatorio de una cita confirmada a menos de 24 h (RN-07); con menos de 24 h no
+ *      deja cancelar ni reprogramar y lo explica (RN-06); cancela con confirmación, reembolsa el
+ *      pago y actualiza la lista sin recargar (RN-08); si se cierra el diálogo, la cita no cambia;
+ *      reprograma con SelectorHorario y la cita queda PENDIENTE en la nueva hora (RN-05); al
+ *      reprogramar, las horas ocupadas por otra cita salen deshabilitadas (RN-10); sin citas
+ *      muestra el estado vacío con Solicitar cita (RN-32)
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/pages/citas/MisCitas.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";

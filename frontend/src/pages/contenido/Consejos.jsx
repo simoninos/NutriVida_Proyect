@@ -1,3 +1,14 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · IE3.2.4] P: ¿Qué hace Consejos.jsx y de dónde saca los datos?
+ *   R: Usa los services: articulosService, serviciosService. Estado de React (useState): carga. Al
+ *      cambiar con su set…, React vuelve a dibujar sin recargar. useEffect carga los datos al
+ *      montar o cuando cambian sus dependencias.
+ * ==================================================================================
+ */
+
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import ArticuloCard from "../../components/acceso/ArticuloCard.jsx";

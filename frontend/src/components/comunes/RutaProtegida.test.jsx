@@ -1,3 +1,19 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · Pruebas] P: ¿Qué verifica RutaProtegida.test.jsx?
+ *   R: Comprueba: sin sesión redirige a /login recordando la ruta de origen; con el rol permitido
+ *      muestra el contenido protegido; con otro rol no muestra el contenido y vuelve al inicio con
+ *      un aviso
+ *
+ * [Todos · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Simula servicios con
+ *      vi.mock y revisa las llamadas con toHaveBeenCalledWith. Comando (en frontend/): npx vitest
+ *      run src/components/comunes/RutaProtegida.test.jsx
+ * ==================================================================================
+ */
+
 import { render, screen } from "@testing-library/react";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";

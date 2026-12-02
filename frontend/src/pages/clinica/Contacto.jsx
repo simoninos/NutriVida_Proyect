@@ -1,3 +1,12 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.4] P: ¿Qué hace Contacto.jsx y de dónde saca los datos?
+ *   R: Usa los services: serviciosService.
+ * ==================================================================================
+ */
+
 import FormContacto from "../../components/clinica/FormContacto.jsx";
 import MapaDiferido from "../../components/clinica/MapaDiferido.jsx";
 import { INFO_CLINICA, URL_COMO_LLEGAR } from "../../data/infoClinica.js";

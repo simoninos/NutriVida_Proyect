@@ -1,5 +1,23 @@
 package cl.duoc.nutrivida.clinica.service;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica ReglasClinicaTest.java?
+ *   R: Comprueba: C-T4: validarMedicion devuelve los errores por campo y acepta una medición
+ *      válida; Bordes de la medición: 2 y 300 kg pasan; hoy pasa; validarContacto exige nombre,
+ *      correo, motivo y un mensaje de 10 a 500 caracteres; La ficha exige un objetivo del caso y
+ *      antecedentes; El plan exige objetivo, kcal enteras de 800 a 5000 y las 5 comidas; Servicios:
+ *      los planes no exigen duración, los talleres exigen cupo y el precio debe ser mayor que 0;
+ *      quitarTildes: igual que EP2
+ *
+ * [Catalina · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Prueba de repositorio o de lógica pura, sin servidor web. Comando (en la carpeta del
+ *      servicio): .\mvnw test -Dtest=ReglasClinicaTest
+ * ==================================================================================
+ */
+
 import static org.assertj.core.api.Assertions.assertThat;
 
 import cl.duoc.nutrivida.clinica.dto.Comidas;

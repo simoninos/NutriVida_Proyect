@@ -1,3 +1,24 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica citas.test.js?
+ *   R: Comprueba: S-T1: Daniela Morales un lunes da 10 bloques de 08:00 a 12:30; S-T1: Rodrigo
+ *      Sepúlveda un lunes no atiende y devuelve una lista vacía; Carolina Fuentes un lunes da 16
+ *      bloques hasta las 16:30; S-T2: permite PENDIENTE a CONFIRMADA y bloquea ATENDIDA a
+ *      CANCELADA; los estados finales no pasan a ningún otro y un estado desconocido no
+ *      transiciona; una cita de 50 min ocupa dos bloques y una de 20 min ocupa uno; un plan sin
+ *      duración ocupa un bloque; quita los bloques ocupados y no considera otras fechas, otros
+ *      nutricionistas ni citas canceladas; para un servicio de 50 min solo ofrece horas con dos
+ *      bloques seguidos libres; si la fecha es hoy no ofrece horas que ya pasaron; un día en que no
+ *      atiende no tiene horas; detecta el choque con una cita que ocupa ese bloque; …
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/utils/citas.test.js
+ * ==================================================================================
+ */
+
 import { describe, expect, it } from "vitest";
 import {
   ETIQUETAS_ESTADO,

@@ -1,5 +1,24 @@
 package cl.duoc.nutrivida.clinica.controller;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.3] P: ¿Qué endpoints expone y quién puede usar cada uno?
+ *   R: GET /api/servicios  ·  cualquier usuario con token (o público según SecurityConfig) | GET
+ *      /api/servicios/{codigo}  ·  cualquier usuario con token (o público según SecurityConfig) |
+ *      POST /api/servicios  ·  hasRole('ADMIN') | PATCH /api/servicios/{codigo}  ·
+ *      hasRole('ADMIN') | PATCH /api/servicios/{codigo}/estado  ·  hasRole('ADMIN')
+ *
+ * [Catalina · IE3.2.3] P: ¿Qué hace el controlador y qué NO debe hacer?
+ *   R: Catálogo de servicios. Los GET son públicos (SecurityConfig); crear, editar y desactivar son
+ *      del ADMIN. El controlador no decide nada más: las reglas están en ServicioService. Recibe la
+ *      petición, valida el cuerpo con @Valid, revisa el rol con @PreAuthorize y llama al service.
+ *      No tiene reglas de negocio ni habla con la base: eso es del service y del repository.
+ *      Swagger lee estas anotaciones (@Operation, @ApiResponse) para documentar.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.clinica.dto.EstadoSolicitud;
 import cl.duoc.nutrivida.clinica.dto.ServicioRespuesta;
 import cl.duoc.nutrivida.clinica.dto.ServicioSolicitud;

@@ -1,3 +1,17 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.1.2] P: ¿Por qué el IMC se calcula aquí y no se guarda?
+ *   R: Es un dato derivado (peso / talla²): guardarlo rompería la 3FN. Se calcula al mostrarlo.
+ *
+ * [Catalina · IE3.2.4] P: ¿Qué contiene clinica.js?
+ *   R: Funciones exportadas: quitarTildes, calcularImc, clasificarImc, validarMedicion,
+ *      filtrarServicios, pacientesDeNutricionista, tipoDesdeSlug, urlSolicitarCita, incluyeDelPlan,
+ *      describirDias, validarContacto, diaDesdeFecha, fechaDesdeDia, valorIndicador.
+ * ==================================================================================
+ */
+
 import { aFechaLocal } from "./formato.js";
 
 export const OBJETIVOS_FICHA = {

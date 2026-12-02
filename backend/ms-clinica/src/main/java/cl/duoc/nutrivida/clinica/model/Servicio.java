@@ -1,5 +1,17 @@
 package cl.duoc.nutrivida.clinica.model;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.1.2] P: ¿Qué representa esta entidad en la base?
+ *   R: Servicio del catálogo (tabla servicio de database/03_clinica.sql). No se borra: se
+ *      desactiva, porque ms-citas guarda el código en cada cita. Entidad JPA de la tabla servicio,
+ *      con 10 columnas mapeadas con @Column. La tabla la crea el script de database/ y Hibernate
+ *      solo valida que calce (ddl-auto=validate).
+ * ==================================================================================
+ */
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;

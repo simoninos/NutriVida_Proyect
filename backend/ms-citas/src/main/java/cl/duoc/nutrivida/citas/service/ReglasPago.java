@@ -1,5 +1,32 @@
 package cl.duoc.nutrivida.citas.service;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.1.2] P: ¿Cómo se simula el pago?
+ *   R: validarPago revisa el formato, el vencimiento y el CVV de la tarjeta. simularPago decide por
+ *      el número: 4000 0000 0000 0002 se rechaza y cualquier otra tarjeta válida, como la 4242, se
+ *      aprueba. ultimos4 es lo único que se guarda.
+ *
+ * [Simón · Experto] P: ¿Qué queda sin cubrir?
+ *   R: No hay pasarela real, ni 3-D Secure, ni manejo de una caída de red a mitad del cobro. 100%
+ *      de cobertura mide líneas, no escenarios.
+ *
+ * [Simón · IE3.1.2] P: ¿Qué lógica de negocio tiene esta clase?
+ *   R: RN-18, RN-19 y RN-27: validación y simulación del pago. Puerto a Java de
+ *      frontend/src/utils/pagos.js, con los mismos mensajes. Funciones puras, como ReglasCita.  El
+ *      backend vuelve a validar la tarjeta aunque el formulario ya lo hizo: en EP3 cualquiera puede
+ *      llamar a POST /api/citas desde Swagger o Postman sin pasar por la página. Métodos públicos:
+ *      soloDigitos, ultimos4, pasaLuhn, validarTitular, validarTarjeta, validarVencimiento,
+ *      validarCvv, validarPago, simularPago, totalRecaudado.
+ *
+ * [Simón · IE3.1.2] P: ¿Por qué los métodos son static?
+ *   R: Son lógica pura, sin base de datos ni Spring: se prueban directamente con JUnit sin levantar
+ *      nada.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.citas.dto.Tarjeta;
 import cl.duoc.nutrivida.citas.model.EstadoPago;
 import cl.duoc.nutrivida.citas.model.Pago;

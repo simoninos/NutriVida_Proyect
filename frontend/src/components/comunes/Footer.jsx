@@ -1,3 +1,12 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · IE3.2.4] P: ¿Qué hace Footer.jsx y de dónde saca los datos?
+ *   R: Componente de interfaz.
+ * ==================================================================================
+ */
+
 import { Link } from "react-router-dom";
 import { INFO_CLINICA } from "../../data/infoClinica.js";
 

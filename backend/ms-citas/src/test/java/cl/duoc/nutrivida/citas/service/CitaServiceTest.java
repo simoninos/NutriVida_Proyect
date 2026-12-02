@@ -1,5 +1,21 @@
 package cl.duoc.nutrivida.citas.service;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica CitaServiceTest.java?
+ *   R: Comprueba: transición no permitida: 409 con el mensaje de EP2 y la cita queda igual; RN-06:
+ *      el paciente no cancela con 24 h o menos; con más, cancela y se reembolsa; pago: rechazado se
+ *      guarda sin cita (402); y si la hora está tomada, no se cobra nada; dueño: un paciente no ve
+ *      ni cancela la cita de otro (403) y nada se escribe
+ *
+ * [Simón · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Unitaria: prueba la lógica sin levantar la base; las dependencias se simulan con Mockito.
+ *      Comando (en la carpeta del servicio): .\mvnw test -Dtest=CitaServiceTest
+ * ==================================================================================
+ */
+
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.catchThrowableOfType;
 import static org.mockito.ArgumentMatchers.any;

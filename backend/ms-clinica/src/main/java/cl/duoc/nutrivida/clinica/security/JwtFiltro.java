@@ -1,5 +1,17 @@
 package cl.duoc.nutrivida.clinica.security;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.3.4] P: ¿Qué papel cumple JwtFiltro en la seguridad?
+ *   R: Lee "Authorization: Bearer ..." en cada petición. Si el token es válido, deja al usuario en
+ *      el SecurityContext con su rol como ROLE_X (lo que usan hasRole y @PreAuthorize). Si no es
+ *      válido, no autentica y guarda el motivo para que el 401 diga "tu sesión expiró" en vez de un
+ *      texto genérico. Ver también JwtFiltro y SecurityConfig.
+ * ==================================================================================
+ */
+
 import io.jsonwebtoken.ExpiredJwtException;
 import io.jsonwebtoken.JwtException;
 import jakarta.servlet.FilterChain;

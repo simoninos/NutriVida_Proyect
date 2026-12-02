@@ -1,5 +1,19 @@
 package cl.duoc.nutrivida.citas.client;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Para qué sirve este cliente entre microservicios?
+ *   R: Cliente REST de ms-usuarios (NUTRIVIDA_USUARIOS_URL, en Docker http://ms-usuarios:8081).
+ *      Pide GET /api/usuarios/{id} con el mismo token del usuario (la regla "dueño" de ms-usuarios
+ *      le deja leer su propia cuenta) y mira el campo activo.   200: activo true → ACTIVA; false →
+ *      DESACTIVADA. 401 o un 404 del usuario: ms-usuarios no reconoce esa cuenta → DESACTIVADA. 404
+ *      de ruta (mensaje "La ruta solicita ms-citas se comunica por REST con los otros
+ *      microservicios; si no responden, el error termina en 503.
+ * ==================================================================================
+ */
+
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import java.time.Duration;
 import org.slf4j.Logger;

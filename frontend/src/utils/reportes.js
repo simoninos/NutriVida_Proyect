@@ -1,3 +1,13 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · IE3.2.4] P: ¿Qué contiene reportes.js?
+ *   R: Funciones exportadas: rangoDelMes, rangoUltimosMeses, validarRango, etiquetaSemana,
+ *      textoTasaInasistencia.
+ * ==================================================================================
+ */
+
 import { aFechaIso, formatearFecha, formatearPorcentaje } from "./formato.js";
 
 export function rangoDelMes(hoy = new Date()) {

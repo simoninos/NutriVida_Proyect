@@ -1,3 +1,14 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.4] P: ¿Qué funciones ofrece este service y a qué endpoints llama?
+ *   R: Funciones: listarPacientes, obtenerFicha, crearFicha, listarMediciones, registrarMedicion,
+ *      obtenerPlan, guardarPlan. Endpoints: /api/pacientes, /api/pacientes/{pacienteId}. Todas
+ *      pasan por apiFetch (http.js), que agrega el Bearer y convierte los errores.
+ * ==================================================================================
+ */
+
 import * as fichasData from "../data/fichasData.js";
 import { obtenerSesion } from "../auth/auth.js";
 import { errorNoAutenticado, errorNoEncontrado, errorProhibido } from "../utils/errores.js";

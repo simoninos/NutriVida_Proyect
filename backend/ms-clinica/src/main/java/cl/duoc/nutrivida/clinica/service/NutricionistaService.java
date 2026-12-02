@@ -1,5 +1,17 @@
 package cl.duoc.nutrivida.clinica.service;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.1.2] P: ¿Qué lógica de negocio tiene esta clase?
+ *   R: Equipo de nutricionistas con su jornada (ms-citas pide esta lista para la agenda) y foto de
+ *      perfil. La foto la cambia el propio nutricionista o el admin; nadie más (igual que EP2).
+ *      Métodos públicos: listar, obtener, foto, actualizarFoto, eliminarFoto. Con @Transactional:
+ *      listar, obtener, foto, actualizarFoto, eliminarFoto (todo o nada en MySQL).
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.clinica.dto.NutricionistaRespuesta;
 import cl.duoc.nutrivida.clinica.exception.ApiException;
 import cl.duoc.nutrivida.clinica.model.FotoNutricionista;

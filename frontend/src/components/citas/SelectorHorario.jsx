@@ -1,3 +1,15 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Qué hace SelectorHorario.jsx y de dónde saca los datos?
+ *   R: RN-10 a RN-12: muestra todos los bloques de la jornada. Los que no se pueden elegir
+ *      (tomados, ya pasados o donde el servicio no cabe completo) llegan en "ocupados" y salen
+ *      deshabilitados. El componente no decide nada: avisa la hora elegida al padre con
+ *      onSeleccionar.
+ * ==================================================================================
+ */
+
 // RN-10 a RN-12: muestra todos los bloques de la jornada. Los que no se pueden elegir
 // (tomados, ya pasados o donde el servicio no cabe completo) llegan en "ocupados" y salen
 // deshabilitados. El componente no decide nada: avisa la hora elegida al padre con onSeleccionar.

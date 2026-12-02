@@ -1,5 +1,27 @@
 package cl.duoc.nutrivida.usuarios.controller;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · Pruebas] P: ¿Qué verifica ApiUsuariosTest.java?
+ *   R: Comprueba: GET /{id}: el paciente lee su propia cuenta con id y activo (lo que pide ms-
+ *      citas); GET /{id}: un paciente no lee la cuenta de otro → 403; GET /{id}: el nutricionista
+ *      lee pacientes, no al personal; GET /{id}: inexistente → 404 con un mensaje distinto al de
+ *      ruta inexistente; GET lista: filtros rol, activo y texto sin tildes (nombre, correo o RUT);
+ *      GET lista: el nutricionista solo pide pacientes; un rol desconocido → 400; POST: el admin
+ *      crea una cuenta → 201 con Location y el siguiente id; POST: correo repetido → 409 con
+ *      errores.correo; POST: NUTRICIONISTA sin nutricionistaId → 400; con uno ya vinculado → 409;
+ *      PATCH: el paciente edita nombre y teléfono de su cuenta; PATCH: el paciente no cambia su
+ *      correo ni edita otra cuenta → 403; PATCH: el admin edita el correo de otra cuenta; repetido
+ *      → 409; …
+ *
+ * [Gabriel · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Integración con MockMvc: levanta Spring y llama a los endpoints como lo haría el frontend.
+ *      Comando (en la carpeta del servicio): .\mvnw test -Dtest=ApiUsuariosTest
+ * ==================================================================================
+ */
+
 import static org.hamcrest.Matchers.hasSize;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.delete;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;

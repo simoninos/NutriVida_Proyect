@@ -1,5 +1,21 @@
 package cl.duoc.nutrivida.citas.client;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica ClinicaSimuladaTest.java?
+ *   R: Comprueba: los 4 nutricionistas con la jornada de EP2 (semillas/nutricionistas.js); el
+ *      catálogo de EP2: 18 servicios activos, solo CN004 no presencial y los planes sin duración;
+ *      calza con las semillas de 02_citas.sql: CN001 de 50 min a $35.000 y CN002 de 30 min a
+ *      $25.000
+ *
+ * [Simón · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Prueba de repositorio o de lógica pura, sin servidor web. Comando (en la carpeta del
+ *      servicio): .\mvnw test -Dtest=ClinicaSimuladaTest
+ * ==================================================================================
+ */
+
 import static org.assertj.core.api.Assertions.assertThat;
 
 import cl.duoc.nutrivida.citas.dto.HorarioNutricionista;

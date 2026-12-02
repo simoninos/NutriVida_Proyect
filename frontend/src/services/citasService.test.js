@@ -1,3 +1,22 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica citasService.test.js?
+ *   R: Comprueba: sin filtros devuelve todas las citas ordenadas por fecha y hora; filtra por
+ *      estado (lo usa el dashboard para las citas por confirmar); filtra por paciente (Mi progreso)
+ *      y por nutricionista (Mis pacientes); filtra por rango de fechas con los extremos incluidos;
+ *      combina filtros; lee las citas guardadas, no solo la semilla; devuelve la cita guardada o
+ *      null si no existe; confirma una cita pendiente y registra quién lo hizo; al cancelar una
+ *      cita deja su pago como REEMBOLSADO; rechaza una transición no permitida sin tocar la cita ni
+ *      el pago; avisa si la cita no existe; sin un usuario válido responde 401 y no toca la cita; …
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/services/citasService.test.js
+ * ==================================================================================
+ */
+
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
   cambiarEstado,

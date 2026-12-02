@@ -1,5 +1,23 @@
 package cl.duoc.nutrivida.clinica.controller;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.3] P: ¿Qué endpoints expone y quién puede usar cada uno?
+ *   R: POST /api/contactos  ·  cualquier usuario con token (o público según SecurityConfig) | GET
+ *      /api/contactos  ·  hasAnyRole('ADMIN','SECRETARIA') | DELETE /api/contactos/{id}  ·
+ *      hasRole('ADMIN')
+ *
+ * [Catalina · IE3.2.3] P: ¿Qué hace el controlador y qué NO debe hacer?
+ *   R: Formulario de contacto. El POST es para cualquier visitante (público en SecurityConfig);
+ *      leer y borrar los mensajes queda para el personal. Recibe la petición, valida el cuerpo con
+ *      @Valid, revisa el rol con @PreAuthorize y llama al service. No tiene reglas de negocio ni
+ *      habla con la base: eso es del service y del repository. Swagger lee estas anotaciones
+ *      (@Operation, @ApiResponse) para documentar.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.clinica.dto.ContactoRespuesta;
 import cl.duoc.nutrivida.clinica.dto.ContactoSolicitud;
 import cl.duoc.nutrivida.clinica.service.ContactoService;

@@ -1,5 +1,25 @@
 package cl.duoc.nutrivida.citas.client;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica ClinicaHttpTest.java?
+ *   R: Comprueba: lee el horario de cada nutricionista e ignora los campos que ms-citas no usa; lee
+ *      el catálogo: duración, precio, modalidad y activo; solo la teleconsulta es no presencial;
+ *      404 en la lista: el endpoint aún no existe (C-31) y se permite usar las semillas; 500 de ms-
+ *      clinica: se permite usar las semillas; ms-clinica apagado (conexión rechazada): se permite
+ *      usar las semillas; ms-clinica colgado: corta a los pocos ms en vez de colgar la reserva; 401
+ *      de ms-clinica: no es una caída sino un desacuerdo de seguridad; no se esconde con las
+ *      semillas; JSON que no calza con el contrato: falla con el nombre del dato y sin semillas;
+ *      reenvía el token del usuario a ms-clinica, por si el catálogo deja de ser público
+ *
+ * [Simón · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Prueba de repositorio o de lógica pura, sin servidor web. Comando (en la carpeta del
+ *      servicio): .\mvnw test -Dtest=ClinicaHttpTest
+ * ==================================================================================
+ */
+
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.catchThrowableOfType;
 

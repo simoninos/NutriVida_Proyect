@@ -1,3 +1,13 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.2.4] P: ¿Qué hace FormUsuario.jsx y de dónde saca los datos?
+ *   R: Estado de React (useState): datos, errores, errorGeneral, guardando. Al cambiar con su set…,
+ *      React vuelve a dibujar sin recargar.
+ * ==================================================================================
+ */
+
 import { useState } from "react";
 import CampoSelect from "./CampoSelect.jsx";
 import CampoTexto from "./CampoTexto.jsx";

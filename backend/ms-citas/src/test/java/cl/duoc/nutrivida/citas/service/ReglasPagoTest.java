@@ -1,5 +1,28 @@
 package cl.duoc.nutrivida.citas.service;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica ReglasPagoTest.java?
+ *   R: Comprueba: validarTarjeta: acepta las dos tarjetas de prueba, con o sin espacios;
+ *      validarTarjeta: rechaza un número que no pasa el algoritmo de Luhn; validarTarjeta: pide 16
+ *      dígitos y avisa si viene vacío; validarVencimiento: acepta una tarjeta que vence este mes o
+ *      después y rechaza una vencida; validarVencimiento: exige el formato MM/AA y un mes válido;
+ *      validarCvv y validarTitular: CVV de exactamente 3 dígitos y titular obligatorio;
+ *      validarPago: vacío si todo es válido y un mensaje por campo, en orden, si no; simularPago:
+ *      rechaza la tarjeta 4000 0000 0000 0002 con un motivo y aprueba cualquier otra; de la tarjeta
+ *      solo se guardan los 4 últimos dígitos, y toString no muestra el número; totalRecaudado
+ *      (RN-27): suma solo los pagos aprobados; Luhn con dígitos que al duplicarse pasan de 9 (las
+ *      tarjetas 4242 nunca lo prueban); Luhn detecta el cambio de un solo dígito y el intercambio
+ *      de dos dígitos vecinos; …
+ *
+ * [Simón · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Prueba de repositorio o de lógica pura, sin servidor web. Comando (en la carpeta del
+ *      servicio): .\mvnw test -Dtest=ReglasPagoTest
+ * ==================================================================================
+ */
+
 import static org.assertj.core.api.Assertions.assertThat;
 
 import cl.duoc.nutrivida.citas.dto.Tarjeta;

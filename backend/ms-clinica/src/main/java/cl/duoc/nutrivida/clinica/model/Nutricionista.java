@@ -1,5 +1,17 @@
 package cl.duoc.nutrivida.clinica.model;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.1.2] P: ¿Qué representa esta entidad en la base?
+ *   R: Nutricionista y su jornada. ms-citas lee id, dias, horaInicio y horaFin para la agenda. Los
+ *      días van en nutricionista_dia (0 = domingo … 6 = sábado, como en EP2). Entidad JPA de la
+ *      tabla nutricionista, con 7 columnas mapeadas con @Column. La tabla la crea el script de
+ *      database/ y Hibernate solo valida que calce (ddl-auto=validate).
+ * ==================================================================================
+ */
+
 import jakarta.persistence.CollectionTable;
 import jakarta.persistence.Column;
 import jakarta.persistence.ElementCollection;

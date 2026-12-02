@@ -1,3 +1,20 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · Pruebas] P: ¿Qué verifica FormUsuario.test.jsx?
+ *   R: Comprueba: al crear no llama a onGuardar si faltan datos y pide la clave temporal; muestra
+ *      el nutricionista vinculado solo con el rol nutricionista y bloquea los ya vinculados; al
+ *      editar llega con los datos del usuario y llama a onGuardar una vez con los cambios; en la
+ *      cuenta propia no deja cambiar el rol ni desactivarla; muestra bajo el campo el error que
+ *      devuelve el guardado
+ *
+ * [Gabriel · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/components/acceso/FormUsuario.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import FormUsuario from "./FormUsuario.jsx";

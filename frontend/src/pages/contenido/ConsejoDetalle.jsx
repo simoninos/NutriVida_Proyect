@@ -1,3 +1,14 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · IE3.2.4] P: ¿Qué hace ConsejoDetalle.jsx y de dónde saca los datos?
+ *   R: Usa los services: articulosService, serviciosService. Estado de React (useState): carga. Al
+ *      cambiar con su set…, React vuelve a dibujar sin recargar. useEffect carga los datos al
+ *      montar o cuando cambian sus dependencias.
+ * ==================================================================================
+ */
+
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { obtenerArticulo } from "../../services/articulosService.js";

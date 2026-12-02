@@ -1,3 +1,17 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica GrillaAgenda.test.jsx?
+ *   R: Comprueba: en el móvil muestra una pestaña por nutricionista y avisa si no atiende ese día;
+ *      un clic en una cita avisa su id con onSeleccionar
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/components/citas/GrillaAgenda.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import GrillaAgenda from "./GrillaAgenda.jsx";

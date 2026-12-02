@@ -1,3 +1,12 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.4] P: ¿Qué contiene serviciosData.js?
+ *   R: Funciones exportadas: listar, obtener, crear, actualizar, cambiarEstado.
+ * ==================================================================================
+ */
+
 import { guardar, leer } from "./almacen.js";
 import { serviciosSemilla } from "./semillas/servicios.js";
 import { filtrarServicios } from "../utils/clinica.js";

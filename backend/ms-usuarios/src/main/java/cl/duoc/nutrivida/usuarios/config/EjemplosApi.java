@@ -1,5 +1,15 @@
 package cl.duoc.nutrivida.usuarios.config;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.1.2] P: ¿Qué configura esta clase?
+ *   R: Ejemplos de Swagger (G-34). Constantes para usarlas dentro de las anotaciones. Es una clase
+ *      @Configuration: crea beans que Spring inyecta en otras clases.
+ * ==================================================================================
+ */
+
 /** Ejemplos de Swagger (G-34). Constantes para usarlas dentro de las anotaciones. */
 public final class EjemplosApi {
 

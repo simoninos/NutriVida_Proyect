@@ -1,3 +1,16 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · Pruebas] P: ¿Qué verifica Footer.test.jsx?
+ *   R: Comprueba: muestra dirección, horario, teléfono y los enlaces del sitio
+ *
+ * [Todos · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/components/comunes/Footer.test.jsx
+ * ==================================================================================
+ */
+
 import { render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it } from "vitest";

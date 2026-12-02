@@ -1,3 +1,17 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica FormContacto.test.jsx?
+ *   R: Comprueba: con un mensaje muy corto muestra el error y no llama a onEnviar; con datos
+ *      válidos llama a onEnviar una vez, confirma y limpia el formulario
+ *
+ * [Catalina · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/components/clinica/FormContacto.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import FormContacto from "./FormContacto.jsx";

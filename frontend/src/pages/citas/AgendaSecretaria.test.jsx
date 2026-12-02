@@ -1,3 +1,23 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica AgendaSecretaria.test.jsx?
+ *   R: Comprueba: muestra los 4 nutricionistas, las citas del día, el — fuera de jornada y las
+ *      pendientes (RN-25, RN-33); una cita pendiente ofrece Confirmar, Cancelar y Reprogramar, pero
+ *      no Marcar atendida ni inasistencia (RN-02); confirma una cita y el historial muestra quién
+ *      la confirmó (RN-04); marca una inasistencia con confirmación y la cita queda en estado final
+ *      (RN-02); cancela con confirmación y el pago queda reembolsado (RN-08); reprograma aunque
+ *      falten menos de 24 h: la regla es solo del paciente (RN-05, RN-06); filtra por estado;
+ *      navega al día siguiente y muestra sus citas; no ofrece enlaces a fichas ni mediciones
+ *      (RN-25)
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/pages/citas/AgendaSecretaria.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";

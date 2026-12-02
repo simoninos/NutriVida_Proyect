@@ -1,5 +1,18 @@
 package cl.duoc.nutrivida.usuarios.config;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · Pruebas] P: ¿Qué verifica SwaggerTest.java?
+ *   R: Comprueba: /v3/api-docs sin token: esquema bearer, login público y ejemplos
+ *
+ * [Gabriel · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Integración con MockMvc: levanta Spring y llama a los endpoints como lo haría el frontend.
+ *      Comando (en la carpeta del servicio): .\mvnw test -Dtest=SwaggerTest
+ * ==================================================================================
+ */
+
 import static org.hamcrest.Matchers.containsString;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;

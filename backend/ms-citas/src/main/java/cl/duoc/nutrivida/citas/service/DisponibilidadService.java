@@ -1,5 +1,23 @@
 package cl.duoc.nutrivida.citas.service;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Cómo se calculan las horas libres?
+ *   R: Pide a ms-clinica el horario del nutricionista y la duración del servicio, busca las citas
+ *      que ocupan agenda ese día y usa ReglasCita.horariosDisponibles. Es la misma función que
+ *      valida al crear, así que lo que se ofrece es lo que se acepta.
+ *
+ * [Simón · IE3.1.2] P: ¿Qué lógica de negocio tiene esta clase?
+ *   R: GET /api/disponibilidad y GET /api/disponibilidad/proximas (públicos). El horario sale de
+ *      ms-clinica y las citas de la base; la regla es ReglasCita.horariosDisponibles, la misma que
+ *      usa CitaService al crear o reprogramar: lo que se ofrece es exactamente lo que se acepta.
+ *      Métodos públicos: horasLibres, proximas. Con @Transactional: horasLibres, proximas (todo o
+ *      nada en MySQL).
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.citas.client.ClinicaClient;
 import cl.duoc.nutrivida.citas.dto.HoraLibre;
 import cl.duoc.nutrivida.citas.model.EstadoCita;

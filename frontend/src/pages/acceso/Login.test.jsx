@@ -1,3 +1,19 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · Pruebas] P: ¿Qué verifica Login.test.jsx?
+ *   R: Comprueba: con las credenciales de la secretaria navega a /secretaria/agenda; con una clave
+ *      incorrecta muestra la alerta y no navega; pide completar correo y contraseña si falta
+ *      alguno; avisa cuando la cuenta está desactivada; vuelve a la ruta protegida desde la que
+ *      venía
+ *
+ * [Gabriel · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/pages/acceso/Login.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen } from "@testing-library/react";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import { describe, expect, it } from "vitest";

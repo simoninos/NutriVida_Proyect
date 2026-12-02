@@ -1,5 +1,22 @@
 package cl.duoc.nutrivida.citas.controller;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.3] P: ¿Qué endpoints expone y quién puede usar cada uno?
+ *   R: POST /api/dev/token  ·  cualquier usuario con token (o público según SecurityConfig)
+ *
+ * [Simón · IE3.2.3] P: ¿Qué hace el controlador y qué NO debe hacer?
+ *   R: SOLO perfil "dev". Genera un token firmado con el mismo JWT_SECRET para probar este
+ *      microservicio con reglas y roles reales mientras ms-usuarios no está listo. Sin el perfil
+ *      "dev" esta ruta no existe (404). Recibe la petición, valida el cuerpo con @Valid, revisa el
+ *      rol con @PreAuthorize y llama al service. No tiene reglas de negocio ni habla con la base:
+ *      eso es del service y del repository. Swagger lee estas anotaciones (@Operation,
+ *      @ApiResponse) para documentar.
+ * ==================================================================================
+ */
+
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;

@@ -1,5 +1,18 @@
 package cl.duoc.nutrivida.citas.client;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Para qué sirve este cliente entre microservicios?
+ *   R: Cómo obtiene ms-citas los datos de otro microservicio (NUTRIVIDA_CLINICA_MODO y
+ *      NUTRIVIDA_USUARIOS_MODO):  AUTO: el microservicio y, si no responde o aún no tiene el
+ *      endpoint, las semillas de EP2. HTTP: solo el microservicio; si no responde, 503. SIMULADO:
+ *      solo las semillas de EP2.  ms-citas se comunica por REST con los otros microservicios; si no
+ *      responden, el error termina en 503.
+ * ==================================================================================
+ */
+
 import java.util.Locale;
 
 /**

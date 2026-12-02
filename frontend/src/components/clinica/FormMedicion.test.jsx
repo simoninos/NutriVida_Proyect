@@ -1,3 +1,18 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica FormMedicion.test.jsx?
+ *   R: Comprueba: con peso fuera de rango muestra el error y no llama a onGuardar; con datos
+ *      válidos muestra el IMC en vivo y llama a onGuardar una vez con la medición; en nutrición
+ *      infantil calcula el IMC sin clasificarlo
+ *
+ * [Catalina · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/components/clinica/FormMedicion.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import FormMedicion from "./FormMedicion.jsx";

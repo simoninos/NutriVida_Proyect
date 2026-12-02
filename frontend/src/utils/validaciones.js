@@ -1,3 +1,14 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · IE3.2.4] P: ¿Qué contiene validaciones.js?
+ *   R: Funciones exportadas: validarTexto, validarCorreo, calcularDigitoVerificador, validarRut,
+ *      validarClave, validarConfirmacion, validarTelefono, validarFechaNacimiento, validarRegistro,
+ *      validarUsuario, validarPerfil, validarCambioClave.
+ * ==================================================================================
+ */
+
 import { aFechaLocal } from "./formato.js";
 import { ROLES } from "../config/roles.js";
 

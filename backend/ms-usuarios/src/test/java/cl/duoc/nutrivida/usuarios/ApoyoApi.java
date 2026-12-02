@@ -1,5 +1,18 @@
 package cl.duoc.nutrivida.usuarios;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · Pruebas] P: ¿Qué verifica ApoyoApi.java?
+ *   R: Ver los métodos @Test.
+ *
+ * [Gabriel · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Integración con MockMvc: levanta Spring y llama a los endpoints como lo haría el frontend.
+ *      Comando (en la carpeta del servicio): .\mvnw test -Dtest=ApoyoApi
+ * ==================================================================================
+ */
+
 import static org.springframework.security.test.web.servlet.setup.SecurityMockMvcConfigurers.springSecurity;
 
 import cl.duoc.nutrivida.usuarios.config.SemillasH2;

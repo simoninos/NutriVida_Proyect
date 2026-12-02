@@ -1,3 +1,12 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.4] P: ¿Qué contiene infoClinica.js?
+ *   R: Funciones de apoyo.
+ * ==================================================================================
+ */
+
 export const INFO_CLINICA = {
   nombre: "Clínica Nutricional NutriVida",
   direccion: "Sector Plaza Aníbal Pinto, Temuco",

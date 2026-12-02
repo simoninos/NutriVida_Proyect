@@ -1,5 +1,14 @@
 package cl.duoc.nutrivida.clinica.config;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.1.2] P: ¿Qué configura esta clase?
+ *   R: Es una clase @Configuration: crea beans que Spring inyecta en otras clases.
+ * ==================================================================================
+ */
+
 import io.swagger.v3.oas.annotations.OpenAPIDefinition;
 import io.swagger.v3.oas.annotations.enums.SecuritySchemeType;
 import io.swagger.v3.oas.annotations.info.Info;

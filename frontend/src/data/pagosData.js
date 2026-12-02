@@ -1,3 +1,12 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Qué contiene pagosData.js?
+ *   R: Funciones exportadas: listar, obtener, crear, actualizar.
+ * ==================================================================================
+ */
+
 import { guardar, leer } from "./almacen.js";
 import { pagosSemilla } from "./semillas/pagos.js";
 import { aFechaIso } from "../utils/formato.js";

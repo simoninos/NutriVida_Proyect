@@ -1,3 +1,19 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica SelectorHorario.test.jsx?
+ *   R: Comprueba: deshabilita los horarios ocupados y deja elegibles los libres; un clic en una
+ *      hora libre llama a onSeleccionar con esa hora; un clic en una hora ocupada no llama a
+ *      onSeleccionar; marca la hora seleccionada con aria-pressed; sin horarios muestra un aviso en
+ *      vez de botones
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/components/citas/SelectorHorario.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import SelectorHorario from "./SelectorHorario.jsx";

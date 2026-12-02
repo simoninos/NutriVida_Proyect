@@ -1,3 +1,17 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica FormPlan.test.jsx?
+ *   R: Comprueba: con kcal fuera de rango y una comida vacía muestra los errores y no llama a
+ *      onGuardar; parte del plan vigente y guarda las 5 comidas, las kcal y las indicaciones
+ *
+ * [Catalina · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/components/clinica/FormPlan.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import FormPlan from "./FormPlan.jsx";

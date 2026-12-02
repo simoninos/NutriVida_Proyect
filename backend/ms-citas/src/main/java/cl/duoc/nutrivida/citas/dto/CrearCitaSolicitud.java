@@ -1,5 +1,20 @@
 package cl.duoc.nutrivida.citas.dto;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.3] P: ¿Por qué existe este DTO y qué valida?
+ *   R: Cuerpo de POST /api/citas: la reserva y la tarjeta en una sola petición (decisión 6: pago y
+ *      cita en una transacción). El paciente sale del token, no del cuerpo: nadie puede agendar a
+ *      nombre de otro. @Valid solo exige que los datos vengan; las reglas con los mensajes de EP2
+ *      (motivo, 60 días, Luhn, vencimiento) las aplica el service con ReglasCita y ReglasPago. Es
+ *      el contrato JSON de la API: controla qué entra y qué sale sin exponer la entidad.
+ *      Validaciones: @NotBlank, @NotNull, @Valid, que activa @Valid en el controlador y responden
+ *      400 con el detalle por campo.
+ * ==================================================================================
+ */
+
 import com.fasterxml.jackson.annotation.JsonFormat;
 import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.validation.Valid;

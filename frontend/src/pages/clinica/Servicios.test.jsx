@@ -1,3 +1,18 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica Servicios.test.jsx?
+ *   R: Comprueba: muestra la carta completa agrupada por tipo y filtra al escribir; sin resultados
+ *      explica qué hacer y permite limpiar la búsqueda; en /servicios/categoria/:tipo toma el tipo
+ *      con useParams; una categoría que no existe muestra el aviso
+ *
+ * [Catalina · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/pages/clinica/Servicios.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen } from "@testing-library/react";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { describe, expect, it } from "vitest";

@@ -1,5 +1,19 @@
 package cl.duoc.nutrivida.citas.client;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Para qué sirve este cliente entre microservicios?
+ *   R: Lo que ms-citas pregunta a ms-usuarios (Gabriel): si la cuenta del token sigue activa.
+ *      Decisión del equipo (13/11): un usuario desactivado pierde el acceso al instante, aunque su
+ *      JWT de 8 h siga vigente. El token solo dice quién es; si puede entrar lo dice ms-usuarios.
+ *      Implementaciones: UsuariosHttp, UsuariosSimulado (semillas de EP2) y UsuariosConRespaldo
+ *      (modo auto). UsuariosConfig elige con NU ms-citas se comunica por REST con los otros
+ *      microservicios; si no responden, el error termina en 503.
+ * ==================================================================================
+ */
+
 /**
  * Lo que ms-citas pregunta a ms-usuarios (Gabriel): si la cuenta del token sigue activa.
  * Decisión del equipo (13/11): un usuario desactivado pierde el acceso al instante, aunque su

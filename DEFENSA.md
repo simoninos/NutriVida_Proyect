@@ -233,3 +233,520 @@ Buscar todos los comentarios: `git grep -n "DEFENSA"`
 - **IE3.3.4** · ¿Cómo se evita que un nutricionista vea la ficha de un paciente ajeno?  
   `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/service/FichaService.java`
   <details><summary>Respuesta</summary>Además de @PreAuthorize, el service revisa la propiedad: exigirLectura y exigirEscritura comprueban que la ficha sea del nutricionista a cargo (aCargo). Si no: 403 "Solo el nutricionista a cargo puede modificar esta ficha". El paciente solo ve la suya; el admin ve todas.</details>
+
+## Anexo · Todos los demás archivos
+
+Cada archivo de código tiene ahora su cabecera `DEFENSA EP3`. Estas son las preguntas generadas para el resto, agrupadas por persona.
+
+### Simón
+
+- **IE3.2.4** · ¿Qué hace ChipEstado.jsx y de dónde saca los datos? · `frontend/src/components/citas/ChipEstado.jsx`
+- **IE3.2.4** · ¿Qué hace PanelReprogramar.jsx y de dónde saca los datos? · `frontend/src/components/citas/PanelReprogramar.jsx`
+- **Pruebas** · ¿Qué verifica ComponentesCita.test.jsx? · `frontend/src/components/citas/ComponentesCita.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/components/citas/ComponentesCita.test.jsx`
+- **IE3.2.4** · ¿Qué hace PasosWizard.jsx y de dónde saca los datos? · `frontend/src/components/citas/PasosWizard.jsx`
+- **IE3.2.4** · ¿Qué hace FormPago.jsx y de dónde saca los datos? · `frontend/src/components/citas/FormPago.jsx`
+- **IE3.2.4** · ¿Qué hace TablaCitasAdmin.jsx y de dónde saca los datos? · `frontend/src/components/citas/TablaCitasAdmin.jsx`
+- **IE3.2.4** · ¿Qué hace ComprobantePago.jsx y de dónde saca los datos? · `frontend/src/components/citas/ComprobantePago.jsx`
+- **IE3.2.4** · ¿Qué hace HistorialCita.jsx y de dónde saca los datos? · `frontend/src/components/citas/HistorialCita.jsx`
+- **IE3.2.4** · ¿Qué hace ResumenCita.jsx y de dónde saca los datos? · `frontend/src/components/citas/ResumenCita.jsx`
+- **IE3.2.4** · ¿Qué hace TarjetaCita.jsx y de dónde saca los datos? · `frontend/src/components/citas/TarjetaCita.jsx`
+- **Pruebas** · ¿Qué verifica SelectorHorario.test.jsx? · `frontend/src/components/citas/SelectorHorario.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/components/citas/SelectorHorario.test.jsx`
+- **Pruebas** · ¿Qué verifica GrillaAgenda.test.jsx? · `frontend/src/components/citas/GrillaAgenda.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/components/citas/GrillaAgenda.test.jsx`
+- **IE3.2.4** · ¿Qué hace SelectorHorario.jsx y de dónde saca los datos? · `frontend/src/components/citas/SelectorHorario.jsx`
+- **IE3.2.4** · ¿Qué hace FiltroCitas.jsx y de dónde saca los datos? · `frontend/src/components/citas/FiltroCitas.jsx`
+- **IE3.2.4** · ¿Qué hace GrillaAgenda.jsx y de dónde saca los datos? · `frontend/src/components/citas/GrillaAgenda.jsx`
+- **Pruebas** · ¿Qué verifica pagosService.test.js? · `frontend/src/services/pagosService.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/services/pagosService.test.js`
+- **Pruebas** · ¿Qué verifica citasService.test.js? · `frontend/src/services/citasService.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/services/citasService.test.js`
+- **IE3.2.4** · ¿Qué funciones ofrece este service y a qué endpoints llama? · `frontend/src/services/pagosService.js`
+- **Pruebas** · ¿Qué verifica pagosData.test.js? · `frontend/src/data/pagosData.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/data/pagosData.test.js`
+- **IE3.2.4** · ¿Qué contiene pagosData.js? · `frontend/src/data/pagosData.js`
+- **IE3.2.4** · ¿Qué contiene citasData.js? · `frontend/src/data/citasData.js`
+- **Pruebas** · ¿Qué verifica citasData.test.js? · `frontend/src/data/citasData.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/data/citasData.test.js`
+- **IE3.2.4** · ¿Qué contiene citas.js? · `frontend/src/data/semillas/citas.js`
+- **IE3.2.4** · ¿Qué contiene pagos.js? · `frontend/src/data/semillas/pagos.js`
+- **IE3.3.6** · ¿Cómo se protegen estas rutas? · `frontend/src/rutas/rutasCitas.jsx`
+- **Pruebas** · ¿Qué verifica pagos.test.js? · `frontend/src/utils/pagos.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/utils/pagos.test.js`
+- **IE3.2.4** · ¿Qué queda en este archivo si las reglas ya están en ms-citas? · `frontend/src/utils/citas.js`
+- **IE3.2.4** · ¿Qué contiene citas.js? · `frontend/src/utils/citas.js`
+- **Pruebas** · ¿Qué verifica citas.test.js? · `frontend/src/utils/citas.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/utils/citas.test.js`
+- **IE3.2.4** · ¿Qué contiene pagos.js? · `frontend/src/utils/pagos.js`
+- **Pruebas** · ¿Qué verifica PagoResultado.test.jsx? · `frontend/src/pages/citas/PagoResultado.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/citas/PagoResultado.test.jsx`
+- **Pruebas** · ¿Qué verifica MisCitas.test.jsx? · `frontend/src/pages/citas/MisCitas.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/citas/MisCitas.test.jsx`
+- **Pruebas** · ¿Qué verifica AgendaNutricionista.test.jsx? · `frontend/src/pages/citas/AgendaNutricionista.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/citas/AgendaNutricionista.test.jsx`
+- **IE3.2.4** · ¿Cómo se actualiza la agenda después de confirmar una cita? (fue pregunta en la EP2) · `frontend/src/pages/citas/AgendaSecretaria.jsx`
+- **IE3.2.4** · ¿Qué hace AgendaSecretaria.jsx y de dónde saca los datos? · `frontend/src/pages/citas/AgendaSecretaria.jsx`
+- **IE3.2.4** · ¿Qué hace PagoError.jsx y de dónde saca los datos? · `frontend/src/pages/citas/PagoError.jsx`
+- **Pruebas** · ¿Qué verifica SolicitarCita.test.jsx? · `frontend/src/pages/citas/SolicitarCita.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/citas/SolicitarCita.test.jsx`
+- **IE3.3.6** · ¿Por qué el nutricionista solo ve sus citas? · `frontend/src/pages/citas/AgendaNutricionista.jsx`
+- **IE3.2.4** · ¿Qué hace AgendaNutricionista.jsx y de dónde saca los datos? · `frontend/src/pages/citas/AgendaNutricionista.jsx`
+- **Pruebas** · ¿Qué verifica PagoApi.test.jsx? · `frontend/src/pages/citas/PagoApi.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/citas/PagoApi.test.jsx`
+- **Pruebas** · ¿Qué verifica RecorridoCitas.test.jsx? · `frontend/src/pages/citas/RecorridoCitas.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/citas/RecorridoCitas.test.jsx`
+- **Pruebas** · ¿Qué verifica AgendaSecretaria.test.jsx? · `frontend/src/pages/citas/AgendaSecretaria.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/citas/AgendaSecretaria.test.jsx`
+- **Pruebas** · ¿Qué verifica Pago.test.jsx? · `frontend/src/pages/citas/Pago.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/citas/Pago.test.jsx`
+- **IE3.2.4** · ¿Para qué es este hook? · `frontend/src/pages/citas/useHorasLibres.js`
+- **IE3.2.4** · ¿Qué hace useHorasLibres.js y de dónde saca los datos? · `frontend/src/pages/citas/useHorasLibres.js`
+- **IE3.2.4** · ¿Qué hace PagoExitoso.jsx y de dónde saca los datos? · `frontend/src/pages/citas/PagoExitoso.jsx`
+- **IE3.2.4** · ¿Qué hace AdminCitas.jsx y de dónde saca los datos? · `frontend/src/pages/citas/admin/AdminCitas.jsx`
+- **IE3.2.4** · ¿Qué hace AdminCitaDetalle.jsx y de dónde saca los datos? · `frontend/src/pages/citas/admin/AdminCitaDetalle.jsx`
+- **Pruebas** · ¿Qué verifica AdminCitaDetalle.test.jsx? · `frontend/src/pages/citas/admin/AdminCitaDetalle.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/citas/admin/AdminCitaDetalle.test.jsx`
+- **Pruebas** · ¿Qué verifica AdminCitas.test.jsx? · `frontend/src/pages/citas/admin/AdminCitas.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/citas/admin/AdminCitas.test.jsx`
+- **Pruebas** · ¿Qué verifica ApoyoApi.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/ApoyoApi.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/ApoyoApi.java`
+- **Pruebas** · ¿Qué verifica CitaTest.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/model/CitaTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/model/CitaTest.java`
+- **Pruebas** · ¿Qué verifica ContadorTest.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/model/ContadorTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/model/ContadorTest.java`
+- **Pruebas** · ¿Qué verifica ServicioClinicaTest.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/dto/ServicioClinicaTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/dto/ServicioClinicaTest.java`
+- **Pruebas** · ¿Qué verifica ClinicaEnLaAppTest.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/config/ClinicaEnLaAppTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/config/ClinicaEnLaAppTest.java`
+- **Pruebas** · ¿Qué verifica ClinicaConfigTest.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/config/ClinicaConfigTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/config/ClinicaConfigTest.java`
+- **Pruebas** · ¿Qué verifica UsuariosConfigTest.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/config/UsuariosConfigTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/config/UsuariosConfigTest.java`
+- **Pruebas** · ¿Qué verifica CitaRepositoryTest.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/repository/CitaRepositoryTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/repository/CitaRepositoryTest.java`
+- **Pruebas** · ¿Qué verifica FormatoErrorTest.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/exception/FormatoErrorTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/exception/FormatoErrorTest.java`
+- **Pruebas** · ¿Qué verifica ReglasCitaTest.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/service/ReglasCitaTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/service/ReglasCitaTest.java`
+- **Pruebas** · ¿Qué verifica CitaServiceTest.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/service/CitaServiceTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/service/CitaServiceTest.java`
+- **Pruebas** · ¿Qué verifica ReglasPagoTest.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/service/ReglasPagoTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/service/ReglasPagoTest.java`
+- **Pruebas** · ¿Qué verifica ClinicaConRespaldoTest.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/client/ClinicaConRespaldoTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/client/ClinicaConRespaldoTest.java`
+- **Pruebas** · ¿Qué verifica ClinicaHttpTest.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/client/ClinicaHttpTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/client/ClinicaHttpTest.java`
+- **Pruebas** · ¿Qué verifica ClinicaSimuladaTest.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/client/ClinicaSimuladaTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/client/ClinicaSimuladaTest.java`
+- **Pruebas** · ¿Qué verifica UsuariosClientesTest.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/client/UsuariosClientesTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/client/UsuariosClientesTest.java`
+- **Pruebas** · ¿Qué verifica ApiCitasTest.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/controller/ApiCitasTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/controller/ApiCitasTest.java`
+- **Pruebas** · ¿Qué verifica VerificadorCuentaTest.java? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/security/VerificadorCuentaTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-citas/src/test/java/cl/duoc/nutrivida/citas/security/VerificadorCuentaTest.java`
+- **IE3.1.2** · ¿Qué hace esta clase? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/MsCitasApplication.java`
+- **IE3.1.2** · ¿Qué es EstadoCita? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/model/EstadoCita.java`
+- **IE3.1.2** · ¿Qué estados tiene un pago? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/model/Pago.java`
+- **IE3.1.2** · ¿Qué representa esta entidad en la base? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/model/Pago.java`
+- **Experto** · ¿Cómo funciona el recordatorio automático? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/model/Recordatorio.java`
+- **IE3.1.2** · ¿Qué representa esta entidad en la base? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/model/Recordatorio.java`
+- **IE3.1.2** · ¿Qué es EstadoPago? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/model/EstadoPago.java`
+- **IE3.1.2** · ¿Qué representa esta entidad en la base? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/model/Contador.java`
+- **IE3.1.2** · ¿Qué representa esta entidad en la base? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/model/HistorialCita.java`
+- **IE3.1.2** · ¿Qué representa esta entidad en la base? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/model/AgendaDia.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/dto/HoraLibre.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/dto/CambioEstadoSolicitud.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/dto/PagoRespuesta.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/dto/HorarioNutricionista.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/dto/CrearCitaSolicitud.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/dto/ReprogramarSolicitud.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/dto/ServicioClinica.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/dto/Estadisticas.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/dto/Tarjeta.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/dto/CitaRespuesta.java`
+- **IE3.1.2** · ¿Qué configura esta clase? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/config/UsuariosConfig.java`
+- **IE3.1.2** · ¿Qué configura esta clase? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/config/OpenApiConfig.java`
+- **IE3.1.2** · ¿Qué configura esta clase? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/config/ClinicaConfig.java`
+- **IE3.1.2** · ¿Qué consultas define y cómo se generan? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/repository/ContadorRepository.java`
+- **IE3.1.2** · ¿Qué consultas define y cómo se generan? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/repository/PagoRepository.java`
+- **IE3.2.3** · ¿Cómo se convierte un error en respuesta HTTP? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/exception/PagoRechazadoException.java`
+- **IE3.2.3** · ¿Cómo se convierte un error en respuesta HTTP? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/exception/ApiException.java`
+- **IE3.2.3** · ¿Cómo se convierte un error en respuesta HTTP? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/exception/ErrorRespuesta.java`
+- **IE3.2.4** · ¿Cómo se calculan las horas libres? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/service/DisponibilidadService.java`
+- **IE3.1.2** · ¿Qué lógica de negocio tiene esta clase? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/service/DisponibilidadService.java`
+- **IE3.1.2** · ¿Cómo se simula el pago? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/service/ReglasPago.java`
+- **Experto** · ¿Qué queda sin cubrir? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/service/ReglasPago.java`
+- **IE3.1.2** · ¿Qué lógica de negocio tiene esta clase? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/service/ReglasPago.java`
+- **IE3.1.2** · ¿Por qué los métodos son static? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/service/ReglasPago.java`
+- **IE3.2.3** · ¿Qué expone el pago por la API? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/service/PagoService.java`
+- **IE3.1.2** · ¿Qué lógica de negocio tiene esta clase? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/service/PagoService.java`
+- **IE3.2.4** · ¿Para qué sirve este cliente entre microservicios? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/client/ClinicaSimulada.java`
+- **IE3.2.4** · ¿Para qué sirve este cliente entre microservicios? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/client/ClinicaClient.java`
+- **IE3.2.4** · ¿Para qué sirve este cliente entre microservicios? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/client/ClinicaConRespaldo.java`
+- **IE3.2.4** · ¿Para qué sirve este cliente entre microservicios? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/client/UsuariosHttp.java`
+- **IE3.2.4** · ¿Para qué sirve este cliente entre microservicios? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/client/UsuariosConRespaldo.java`
+- **IE3.2.4** · ¿Para qué sirve este cliente entre microservicios? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/client/ModoCliente.java`
+- **IE3.2.4** · ¿Para qué sirve este cliente entre microservicios? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/client/ClinicaNoDisponibleException.java`
+- **IE3.2.4** · ¿Para qué sirve este cliente entre microservicios? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/client/ServicioNoDisponibleException.java`
+- **IE3.2.4** · ¿Para qué sirve este cliente entre microservicios? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/client/UsuariosClient.java`
+- **IE3.2.4** · ¿Para qué sirve este cliente entre microservicios? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/client/UsuariosSimulado.java`
+- **IE3.2.4** · ¿Para qué sirve este cliente entre microservicios? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/client/UsuariosNoDisponibleException.java`
+- **IE3.2.3** · ¿Qué endpoints expone y quién puede usar cada uno? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/controller/DevTokenController.java`
+- **IE3.2.3** · ¿Qué hace el controlador y qué NO debe hacer? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/controller/DevTokenController.java`
+- **IE3.2.3** · ¿Qué endpoints expone y quién puede usar cada uno? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/controller/PagoController.java`
+- **IE3.2.3** · ¿Qué hace el controlador y qué NO debe hacer? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/controller/PagoController.java`
+- **IE3.2.3** · ¿Qué endpoints expone y quién puede usar cada uno? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/controller/DisponibilidadController.java`
+- **IE3.2.3** · ¿Qué hace el controlador y qué NO debe hacer? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/controller/DisponibilidadController.java`
+- **IE3.3.4** · ¿Qué papel cumple JwtService en la seguridad? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/security/JwtService.java`
+- **IE3.3.4** · ¿Qué papel cumple ManejadorErroresSeguridad en la seguridad? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/security/ManejadorErroresSeguridad.java`
+- **IE3.3.4** · ¿Qué papel cumple UsuarioAutenticado en la seguridad? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/security/UsuarioAutenticado.java`
+- **IE3.3.4** · ¿Qué papel cumple UsuarioActual en la seguridad? · `backend/ms-citas/src/main/java/cl/duoc/nutrivida/citas/security/UsuarioActual.java`
+
+### Gabriel
+
+- **IE3.2.4** · ¿Qué hace CampoSelect.jsx y de dónde saca los datos? · `frontend/src/components/acceso/CampoSelect.jsx`
+- **IE3.2.4** · ¿Qué hace CampoTexto.jsx y de dónde saca los datos? · `frontend/src/components/acceso/CampoTexto.jsx`
+- **IE3.2.4** · ¿Qué hace FormCambioClave.jsx y de dónde saca los datos? · `frontend/src/components/acceso/FormCambioClave.jsx`
+- **IE3.2.4** · ¿Qué hace GraficoBarras.jsx y de dónde saca los datos? · `frontend/src/components/acceso/GraficoBarras.jsx`
+- **IE3.2.4** · ¿Qué hace TablaUsuarios.jsx y de dónde saca los datos? · `frontend/src/components/acceso/TablaUsuarios.jsx`
+- **IE3.2.4** · ¿Qué hace ArticuloCard.jsx y de dónde saca los datos? · `frontend/src/components/acceso/ArticuloCard.jsx`
+- **IE3.2.4** · ¿Qué hace TarjetaKpi.jsx y de dónde saca los datos? · `frontend/src/components/acceso/TarjetaKpi.jsx`
+- **IE3.2.4** · ¿Qué hace MedidorInasistencia.jsx y de dónde saca los datos? · `frontend/src/components/acceso/MedidorInasistencia.jsx`
+- **IE3.2.4** · ¿Qué hace FiltroUsuarios.jsx y de dónde saca los datos? · `frontend/src/components/acceso/FiltroUsuarios.jsx`
+- **IE3.2.4** · ¿Qué hace FormUsuario.jsx y de dónde saca los datos? · `frontend/src/components/acceso/FormUsuario.jsx`
+- **IE3.2.4** · ¿Qué hace FormDatosPerfil.jsx y de dónde saca los datos? · `frontend/src/components/acceso/FormDatosPerfil.jsx`
+- **Pruebas** · ¿Qué verifica FormUsuario.test.jsx? · `frontend/src/components/acceso/FormUsuario.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/components/acceso/FormUsuario.test.jsx`
+- **Pruebas** · ¿Qué verifica auth.test.js? · `frontend/src/auth/auth.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/auth/auth.test.js`
+- **Pruebas** · ¿Qué verifica usuariosService.test.js? · `frontend/src/services/usuariosService.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/services/usuariosService.test.js`
+- **IE3.2.4** · ¿Qué funciones ofrece este service y a qué endpoints llama? · `frontend/src/services/usuariosService.js`
+- **Pruebas** · ¿Qué verifica usuariosData.test.js? · `frontend/src/data/usuariosData.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/data/usuariosData.test.js`
+- **IE3.2.4** · ¿Qué contiene usuariosData.js? · `frontend/src/data/usuariosData.js`
+- **IE3.2.4** · ¿Qué contiene usuarios.js? · `frontend/src/data/semillas/usuarios.js`
+- **Pruebas** · ¿Qué verifica Login.test.jsx? · `frontend/src/pages/acceso/Login.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/acceso/Login.test.jsx`
+- **Pruebas** · ¿Qué verifica Perfil.test.jsx? · `frontend/src/pages/acceso/Perfil.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/acceso/Perfil.test.jsx`
+- **IE3.2.4** · ¿Qué hace Perfil.jsx y de dónde saca los datos? · `frontend/src/pages/acceso/Perfil.jsx`
+- **IE3.2.4** · ¿Qué hace Registro.jsx y de dónde saca los datos? · `frontend/src/pages/acceso/Registro.jsx`
+- **IE3.3.5** · ¿Qué pasa al enviar el formulario de login? · `frontend/src/pages/acceso/Login.jsx`
+- **IE3.2.4** · ¿Qué hace Login.jsx y de dónde saca los datos? · `frontend/src/pages/acceso/Login.jsx`
+- **Pruebas** · ¿Qué verifica Registro.test.jsx? · `frontend/src/pages/acceso/Registro.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/acceso/Registro.test.jsx`
+- **IE3.2.4** · ¿Qué hace NoEncontrada.jsx y de dónde saca los datos? · `frontend/src/pages/acceso/NoEncontrada.jsx`
+- **Pruebas** · ¿Qué verifica Dashboard.test.jsx? · `frontend/src/pages/acceso/admin/Dashboard.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/acceso/admin/Dashboard.test.jsx`
+- **IE3.2.4** · ¿Qué hace Reportes.jsx y de dónde saca los datos? · `frontend/src/pages/acceso/admin/Reportes.jsx`
+- **Pruebas** · ¿Qué verifica Reportes.test.jsx? · `frontend/src/pages/acceso/admin/Reportes.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/acceso/admin/Reportes.test.jsx`
+- **IE3.2.4** · ¿Qué hace AdminUsuarios.jsx y de dónde saca los datos? · `frontend/src/pages/acceso/admin/AdminUsuarios.jsx`
+- **IE3.2.4** · ¿Qué hace Dashboard.jsx y de dónde saca los datos? · `frontend/src/pages/acceso/admin/Dashboard.jsx`
+- **Pruebas** · ¿Qué verifica AdminUsuarios.test.jsx? · `frontend/src/pages/acceso/admin/AdminUsuarios.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/acceso/admin/AdminUsuarios.test.jsx`
+- **IE3.2.4** · ¿Qué hace UsuarioFormulario.jsx y de dónde saca los datos? · `frontend/src/pages/acceso/admin/UsuarioFormulario.jsx`
+- **Pruebas** · ¿Qué verifica ApoyoApi.java? · `backend/ms-usuarios/src/test/java/cl/duoc/nutrivida/usuarios/ApoyoApi.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-usuarios/src/test/java/cl/duoc/nutrivida/usuarios/ApoyoApi.java`
+- **Pruebas** · ¿Qué verifica SwaggerTest.java? · `backend/ms-usuarios/src/test/java/cl/duoc/nutrivida/usuarios/config/SwaggerTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-usuarios/src/test/java/cl/duoc/nutrivida/usuarios/config/SwaggerTest.java`
+- **Pruebas** · ¿Qué verifica UsuarioRepositoryTest.java? · `backend/ms-usuarios/src/test/java/cl/duoc/nutrivida/usuarios/repository/UsuarioRepositoryTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-usuarios/src/test/java/cl/duoc/nutrivida/usuarios/repository/UsuarioRepositoryTest.java`
+- **Pruebas** · ¿Qué verifica AuthServiceTest.java? · `backend/ms-usuarios/src/test/java/cl/duoc/nutrivida/usuarios/service/AuthServiceTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-usuarios/src/test/java/cl/duoc/nutrivida/usuarios/service/AuthServiceTest.java`
+- **Pruebas** · ¿Qué verifica ReglasUsuarioTest.java? · `backend/ms-usuarios/src/test/java/cl/duoc/nutrivida/usuarios/service/ReglasUsuarioTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-usuarios/src/test/java/cl/duoc/nutrivida/usuarios/service/ReglasUsuarioTest.java`
+- **Pruebas** · ¿Qué verifica ApiUsuariosTest.java? · `backend/ms-usuarios/src/test/java/cl/duoc/nutrivida/usuarios/controller/ApiUsuariosTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-usuarios/src/test/java/cl/duoc/nutrivida/usuarios/controller/ApiUsuariosTest.java`
+- **Pruebas** · ¿Qué verifica ApiAuthTest.java? · `backend/ms-usuarios/src/test/java/cl/duoc/nutrivida/usuarios/controller/ApiAuthTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-usuarios/src/test/java/cl/duoc/nutrivida/usuarios/controller/ApiAuthTest.java`
+- **Pruebas** · ¿Qué verifica MatrizSeguridadTest.java? · `backend/ms-usuarios/src/test/java/cl/duoc/nutrivida/usuarios/security/MatrizSeguridadTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-usuarios/src/test/java/cl/duoc/nutrivida/usuarios/security/MatrizSeguridadTest.java`
+- **IE3.1.2** · ¿Qué hace esta clase? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/MsUsuariosApplication.java`
+- **IE3.1.2** · ¿Qué es Rol? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/model/Rol.java`
+- **IE3.1.2** · ¿Qué representa esta entidad en la base? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/model/Contador.java`
+- **IE3.1.2** · ¿Qué representa esta entidad en la base? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/model/Articulo.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/dto/ArticuloRespuesta.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/dto/UsuarioSolicitud.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/dto/Formatos.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/dto/UsuarioRespuesta.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/dto/CambioClaveSolicitud.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/dto/ActualizarUsuarioSolicitud.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/dto/LoginSolicitud.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/dto/EstadoSolicitud.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/dto/RegistroSolicitud.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/dto/RolSolicitud.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/dto/LoginRespuesta.java`
+- **IE3.1.2** · ¿Qué configura esta clase? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/config/OpenApiConfig.java`
+- **IE3.1.2** · ¿Qué configura esta clase? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/config/SemillasH2.java`
+- **IE3.1.2** · ¿Qué configura esta clase? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/config/EjemplosApi.java`
+- **IE3.1.2** · ¿Qué configura esta clase? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/config/RelojConfig.java`
+- **IE3.1.2** · ¿Qué consultas define y cómo se generan? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/repository/ArticuloRepository.java`
+- **IE3.1.2** · ¿Qué consultas define y cómo se generan? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/repository/UsuarioRepository.java`
+- **IE3.1.2** · ¿Qué consultas define y cómo se generan? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/repository/ContadorRepository.java`
+- **IE3.2.3** · ¿Cómo se convierte un error en respuesta HTTP? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/exception/ApiException.java`
+- **IE3.2.3** · ¿Cómo se convierte un error en respuesta HTTP? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/exception/GlobalExceptionHandler.java`
+- **IE3.2.3** · ¿Cómo se convierte un error en respuesta HTTP? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/exception/ErrorRespuesta.java`
+- **IE3.1.2** · ¿Qué lógica de negocio tiene esta clase? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/service/ArticuloService.java`
+- **IE3.1.2** · ¿Qué reglas de cuenta hay aquí? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/service/ReglasUsuario.java`
+- **IE3.1.2** · ¿Qué lógica de negocio tiene esta clase? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/service/ReglasUsuario.java`
+- **IE3.1.2** · ¿Por qué los métodos son static? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/service/ReglasUsuario.java`
+- **IE3.2.3** · ¿Qué endpoints expone y quién puede usar cada uno? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/controller/ArticuloController.java`
+- **IE3.2.3** · ¿Qué hace el controlador y qué NO debe hacer? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/controller/ArticuloController.java`
+- **IE3.2.3** · ¿Qué endpoints expone y quién puede usar cada uno? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/controller/DevTokenController.java`
+- **IE3.2.3** · ¿Qué hace el controlador y qué NO debe hacer? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/controller/DevTokenController.java`
+- **IE3.2.3** · ¿Cuál es el CRUD de usuarios que se mostró en Swagger? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/controller/UsuarioController.java`
+- **IE3.2.3** · ¿Qué endpoints expone y quién puede usar cada uno? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/controller/UsuarioController.java`
+- **IE3.2.3** · ¿Qué hace el controlador y qué NO debe hacer? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/controller/UsuarioController.java`
+- **IE3.2.3** · ¿Por qué /api/auth/** es público? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/controller/AuthController.java`
+- **IE3.3.4** · ¿Qué devuelve el login y qué guarda el frontend? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/controller/AuthController.java`
+- **IE3.2.3** · ¿Qué endpoints expone y quién puede usar cada uno? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/controller/AuthController.java`
+- **IE3.2.3** · ¿Qué hace el controlador y qué NO debe hacer? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/controller/AuthController.java`
+- **IE3.3.4** · ¿Por qué hay un JwtFiltro en cada microservicio? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/security/JwtFiltro.java`
+- **IE3.3.4** · ¿Qué papel cumple JwtFiltro en la seguridad? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/security/JwtFiltro.java`
+- **IE3.3.4** · ¿Qué papel cumple ManejadorErroresSeguridad en la seguridad? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/security/ManejadorErroresSeguridad.java`
+- **IE3.3.4** · ¿En qué se diferencia de la configuración de ms-citas? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/security/SecurityConfig.java`
+- **IE3.3.4** · ¿Qué papel cumple SecurityConfig en la seguridad? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/security/SecurityConfig.java`
+- **IE3.3.4** · ¿Qué papel cumple UsuarioAutenticado en la seguridad? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/security/UsuarioAutenticado.java`
+- **IE3.3.4** · ¿Qué papel cumple UsuarioActual en la seguridad? · `backend/ms-usuarios/src/main/java/cl/duoc/nutrivida/usuarios/security/UsuarioActual.java`
+
+### Catalina
+
+- **IE3.2.4** · ¿Qué hace TablaServicios.jsx y de dónde saca los datos? · `frontend/src/components/clinica/TablaServicios.jsx`
+- **IE3.2.4** · ¿Qué hace ErrorCampo.jsx y de dónde saca los datos? · `frontend/src/components/clinica/ErrorCampo.jsx`
+- **Pruebas** · ¿Qué verifica FormPlan.test.jsx? · `frontend/src/components/clinica/FormPlan.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/components/clinica/FormPlan.test.jsx`
+- **IE3.2.4** · ¿Qué hace ServicioFila.jsx y de dónde saca los datos? · `frontend/src/components/clinica/ServicioFila.jsx`
+- **Pruebas** · ¿Qué verifica TarjetaNutricionista.test.jsx? · `frontend/src/components/clinica/TarjetaNutricionista.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/components/clinica/TarjetaNutricionista.test.jsx`
+- **IE3.2.4** · ¿Qué hace GraficoProgreso.jsx y de dónde saca los datos? · `frontend/src/components/clinica/GraficoProgreso.jsx`
+- **IE3.2.4** · ¿Qué hace FormFicha.jsx y de dónde saca los datos? · `frontend/src/components/clinica/FormFicha.jsx`
+- **IE3.2.4** · ¿Qué hace ConfirmarDesactivacion.jsx y de dónde saca los datos? · `frontend/src/components/clinica/ConfirmarDesactivacion.jsx`
+- **IE3.2.4** · ¿Qué hace FormServicio.jsx y de dónde saca los datos? · `frontend/src/components/clinica/FormServicio.jsx`
+- **IE3.2.4** · ¿Qué hace MapaDiferido.jsx y de dónde saca los datos? · `frontend/src/components/clinica/MapaDiferido.jsx`
+- **Pruebas** · ¿Qué verifica FormServicio.test.jsx? · `frontend/src/components/clinica/FormServicio.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/components/clinica/FormServicio.test.jsx`
+- **Pruebas** · ¿Qué verifica MapaClinica.test.jsx? · `frontend/src/components/clinica/MapaClinica.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/components/clinica/MapaClinica.test.jsx`
+- **Pruebas** · ¿Qué verifica ServicioFila.test.jsx? · `frontend/src/components/clinica/ServicioFila.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/components/clinica/ServicioFila.test.jsx`
+- **IE3.2.4** · ¿Qué hace FotoNutricionista.jsx y de dónde saca los datos? · `frontend/src/components/clinica/FotoNutricionista.jsx`
+- **Pruebas** · ¿Qué verifica FormContacto.test.jsx? · `frontend/src/components/clinica/FormContacto.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/components/clinica/FormContacto.test.jsx`
+- **IE3.2.4** · ¿Qué hace FormPlan.jsx y de dónde saca los datos? · `frontend/src/components/clinica/FormPlan.jsx`
+- **IE3.2.4** · ¿Qué hace EditorFotoNutricionista.jsx y de dónde saca los datos? · `frontend/src/components/clinica/EditorFotoNutricionista.jsx`
+- **IE3.2.4** · ¿Qué hace MapaClinica.jsx y de dónde saca los datos? · `frontend/src/components/clinica/MapaClinica.jsx`
+- **Pruebas** · ¿Qué verifica GraficoProgreso.test.jsx? · `frontend/src/components/clinica/GraficoProgreso.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/components/clinica/GraficoProgreso.test.jsx`
+- **Pruebas** · ¿Qué verifica CintaMetrica.test.jsx? · `frontend/src/components/clinica/CintaMetrica.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/components/clinica/CintaMetrica.test.jsx`
+- **IE3.2.4** · ¿Qué hace FormMedicion.jsx y de dónde saca los datos? · `frontend/src/components/clinica/FormMedicion.jsx`
+- **IE3.2.4** · ¿Qué hace FormContacto.jsx y de dónde saca los datos? · `frontend/src/components/clinica/FormContacto.jsx`
+- **IE3.2.4** · ¿Qué hace TarjetaNutricionista.jsx y de dónde saca los datos? · `frontend/src/components/clinica/TarjetaNutricionista.jsx`
+- **Pruebas** · ¿Qué verifica FormMedicion.test.jsx? · `frontend/src/components/clinica/FormMedicion.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/components/clinica/FormMedicion.test.jsx`
+- **IE3.2.4** · ¿Qué hace CintaMetrica.jsx y de dónde saca los datos? · `frontend/src/components/clinica/CintaMetrica.jsx`
+- **Pruebas** · ¿Qué verifica EditorFotoNutricionista.test.jsx? · `frontend/src/components/clinica/EditorFotoNutricionista.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/components/clinica/EditorFotoNutricionista.test.jsx`
+- **IE3.2.4** · ¿Qué funciones ofrece este service y a qué endpoints llama? · `frontend/src/services/fichasService.js`
+- **Pruebas** · ¿Qué verifica serviciosService.test.js? · `frontend/src/services/serviciosService.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/services/serviciosService.test.js`
+- **Pruebas** · ¿Qué verifica fichasService.test.js? · `frontend/src/services/fichasService.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/services/fichasService.test.js`
+- **IE3.2.4** · ¿Qué era catalogoConRespaldo y por qué se elimina? · `frontend/src/services/serviciosService.js`
+- **IE3.2.4** · ¿Qué funciones ofrece este service y a qué endpoints llama? · `frontend/src/services/serviciosService.js`
+- **Pruebas** · ¿Qué verifica clinicaApi.test.js? · `frontend/src/services/clinicaApi.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/services/clinicaApi.test.js`
+- **IE3.2.4** · ¿Qué contiene fichasData.js? · `frontend/src/data/fichasData.js`
+- **IE3.2.4** · ¿Qué contiene infoClinica.js? · `frontend/src/data/infoClinica.js`
+- **Pruebas** · ¿Qué verifica serviciosData.test.js? · `frontend/src/data/serviciosData.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/data/serviciosData.test.js`
+- **IE3.2.4** · ¿Qué contiene serviciosData.js? · `frontend/src/data/serviciosData.js`
+- **Pruebas** · ¿Qué verifica fichasData.test.js? · `frontend/src/data/fichasData.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/data/fichasData.test.js`
+- **IE3.2.4** · ¿Qué contiene fichas.js? · `frontend/src/data/semillas/fichas.js`
+- **IE3.2.4** · ¿Qué contiene servicios.js? · `frontend/src/data/semillas/servicios.js`
+- **IE3.3.6** · ¿Cómo se protegen estas rutas? · `frontend/src/rutas/rutasClinica.jsx`
+- **Pruebas** · ¿Qué verifica clinica.test.js? · `frontend/src/utils/clinica.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/utils/clinica.test.js`
+- **IE3.1.2** · ¿Por qué el IMC se calcula aquí y no se guarda? · `frontend/src/utils/clinica.js`
+- **IE3.2.4** · ¿Qué contiene clinica.js? · `frontend/src/utils/clinica.js`
+- **Pruebas** · ¿Qué verifica Inicio.test.jsx? · `frontend/src/pages/clinica/Inicio.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/clinica/Inicio.test.jsx`
+- **Pruebas** · ¿Qué verifica MiProgreso.test.jsx? · `frontend/src/pages/clinica/MiProgreso.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/clinica/MiProgreso.test.jsx`
+- **IE3.2.4** · ¿Qué pasa si ms-clinica está apagado? · `frontend/src/pages/clinica/Servicios.jsx`
+- **IE3.2.4** · ¿Qué hace Servicios.jsx y de dónde saca los datos? · `frontend/src/pages/clinica/Servicios.jsx`
+- **Pruebas** · ¿Qué verifica MisPacientes.test.jsx? · `frontend/src/pages/clinica/MisPacientes.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/clinica/MisPacientes.test.jsx`
+- **Pruebas** · ¿Qué verifica Contacto.test.jsx? · `frontend/src/pages/clinica/Contacto.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/clinica/Contacto.test.jsx`
+- **IE3.2.4** · ¿Qué hace Planes.jsx y de dónde saca los datos? · `frontend/src/pages/clinica/Planes.jsx`
+- **IE3.2.4** · ¿Qué hace Contacto.jsx y de dónde saca los datos? · `frontend/src/pages/clinica/Contacto.jsx`
+- **Pruebas** · ¿Qué verifica DetalleServicio.test.jsx? · `frontend/src/pages/clinica/DetalleServicio.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/clinica/DetalleServicio.test.jsx`
+- **Pruebas** · ¿Qué verifica Nosotros.test.jsx? · `frontend/src/pages/clinica/Nosotros.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/clinica/Nosotros.test.jsx`
+- **IE3.2.4** · Recorre el registro de una medición. · `frontend/src/pages/clinica/FichaPaciente.jsx`
+- **IE3.2.4** · ¿Qué hace FichaPaciente.jsx y de dónde saca los datos? · `frontend/src/pages/clinica/FichaPaciente.jsx`
+- **Pruebas** · ¿Qué verifica FichaPaciente.test.jsx? · `frontend/src/pages/clinica/FichaPaciente.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/clinica/FichaPaciente.test.jsx`
+- **IE3.2.4** · ¿Qué hace MisPacientes.jsx y de dónde saca los datos? · `frontend/src/pages/clinica/MisPacientes.jsx`
+- **IE3.2.4** · ¿Qué hace Inicio.jsx y de dónde saca los datos? · `frontend/src/pages/clinica/Inicio.jsx`
+- **IE3.2.4** · ¿Qué hace MiProgreso.jsx y de dónde saca los datos? · `frontend/src/pages/clinica/MiProgreso.jsx`
+- **Pruebas** · ¿Qué verifica Planes.test.jsx? · `frontend/src/pages/clinica/Planes.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/clinica/Planes.test.jsx`
+- **Pruebas** · ¿Qué verifica Servicios.test.jsx? · `frontend/src/pages/clinica/Servicios.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/clinica/Servicios.test.jsx`
+- **IE3.2.4** · ¿Qué hace Nosotros.jsx y de dónde saca los datos? · `frontend/src/pages/clinica/Nosotros.jsx`
+- **IE3.2.4** · ¿Qué hace DetalleServicio.jsx y de dónde saca los datos? · `frontend/src/pages/clinica/DetalleServicio.jsx`
+- **Pruebas** · ¿Qué verifica ServicioFormulario.test.jsx? · `frontend/src/pages/clinica/admin/ServicioFormulario.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/clinica/admin/ServicioFormulario.test.jsx`
+- **Pruebas** · ¿Qué verifica AdminServicios.test.jsx? · `frontend/src/pages/clinica/admin/AdminServicios.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/clinica/admin/AdminServicios.test.jsx`
+- **IE3.2.4** · ¿Qué hace AdminServicios.jsx y de dónde saca los datos? · `frontend/src/pages/clinica/admin/AdminServicios.jsx`
+- **IE3.2.4** · ¿Qué hace ServicioFormulario.jsx y de dónde saca los datos? · `frontend/src/pages/clinica/admin/ServicioFormulario.jsx`
+- **Pruebas** · ¿Qué verifica ApoyoApi.java? · `backend/ms-clinica/src/test/java/cl/duoc/nutrivida/clinica/ApoyoApi.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-clinica/src/test/java/cl/duoc/nutrivida/clinica/ApoyoApi.java`
+- **Pruebas** · ¿Qué verifica RepositoriosTest.java? · `backend/ms-clinica/src/test/java/cl/duoc/nutrivida/clinica/repository/RepositoriosTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-clinica/src/test/java/cl/duoc/nutrivida/clinica/repository/RepositoriosTest.java`
+- **Pruebas** · ¿Qué verifica ReglasClinicaTest.java? · `backend/ms-clinica/src/test/java/cl/duoc/nutrivida/clinica/service/ReglasClinicaTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-clinica/src/test/java/cl/duoc/nutrivida/clinica/service/ReglasClinicaTest.java`
+- **Pruebas** · ¿Qué verifica SeguridadClinicaTest.java? · `backend/ms-clinica/src/test/java/cl/duoc/nutrivida/clinica/controller/SeguridadClinicaTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-clinica/src/test/java/cl/duoc/nutrivida/clinica/controller/SeguridadClinicaTest.java`
+- **Pruebas** · ¿Qué verifica ApiClinicaTest.java? · `backend/ms-clinica/src/test/java/cl/duoc/nutrivida/clinica/controller/ApiClinicaTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-clinica/src/test/java/cl/duoc/nutrivida/clinica/controller/ApiClinicaTest.java`
+- **Pruebas** · ¿Qué verifica CatalogoTest.java? · `backend/ms-clinica/src/test/java/cl/duoc/nutrivida/clinica/controller/CatalogoTest.java`
+- **Pruebas** · ¿Qué tipo de prueba es y cómo la corro? · `backend/ms-clinica/src/test/java/cl/duoc/nutrivida/clinica/controller/CatalogoTest.java`
+- **IE3.1.2** · ¿Qué hace esta clase? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/MsClinicaApplication.java`
+- **IE3.1.2** · ¿Qué representa esta entidad en la base? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/model/Servicio.java`
+- **IE3.1.2** · ¿Qué representa esta entidad en la base? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/model/FotoNutricionista.java`
+- **IE3.1.2** · ¿Qué representa esta entidad en la base? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/model/Ficha.java`
+- **IE3.1.2** · ¿Qué representa esta entidad en la base? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/model/Contador.java`
+- **IE3.1.2** · ¿Qué representa esta entidad en la base? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/model/PlanAlimentario.java`
+- **IE3.1.2** · ¿Qué representa esta entidad en la base? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/model/Nutricionista.java`
+- **IE3.1.2** · ¿Qué representa esta entidad en la base? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/model/Contacto.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/dto/MedicionRespuesta.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/dto/FichaSolicitud.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/dto/PlanRespuesta.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/dto/ContactoRespuesta.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/dto/Comidas.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/dto/PlanSolicitud.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/dto/EstadoSolicitud.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/dto/ContactoSolicitud.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/dto/NutricionistaRespuesta.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/dto/ServicioRespuesta.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/dto/ServicioSolicitud.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/dto/FichaRespuesta.java`
+- **IE3.2.3** · ¿Por qué existe este DTO y qué valida? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/dto/MedicionSolicitud.java`
+- **IE3.1.2** · ¿Qué configura esta clase? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/config/OpenApiConfig.java`
+- **IE3.1.2** · ¿Qué configura esta clase? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/config/RelojConfig.java`
+- **IE3.1.2** · ¿Qué consultas define y cómo se generan? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/repository/NutricionistaRepository.java`
+- **IE3.1.2** · ¿Qué consultas define y cómo se generan? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/repository/PlanAlimentarioRepository.java`
+- **IE3.1.2** · ¿Qué consultas define y cómo se generan? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/repository/MedicionRepository.java`
+- **IE3.1.2** · ¿Qué consultas define y cómo se generan? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/repository/ContadorRepository.java`
+- **IE3.1.2** · ¿Qué consultas define y cómo se generan? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/repository/FichaRepository.java`
+- **IE3.1.2** · ¿Qué consultas define y cómo se generan? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/repository/ServicioRepository.java`
+- **IE3.1.2** · ¿Qué consultas define y cómo se generan? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/repository/FotoNutricionistaRepository.java`
+- **IE3.1.2** · ¿Qué consultas define y cómo se generan? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/repository/ContactoRepository.java`
+- **IE3.2.3** · ¿Cómo se convierte un error en respuesta HTTP? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/exception/ApiException.java`
+- **IE3.2.3** · ¿Cómo se convierte un error en respuesta HTTP? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/exception/GlobalExceptionHandler.java`
+- **IE3.2.3** · ¿Cómo se convierte un error en respuesta HTTP? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/exception/ErrorRespuesta.java`
+- **IE3.2.4** · ¿Por qué POST /api/contactos es público? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/service/ContactoService.java`
+- **IE3.1.2** · ¿Qué lógica de negocio tiene esta clase? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/service/ContactoService.java`
+- **IE3.1.2** · ¿Qué lógica de negocio tiene esta clase? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/service/Correlativos.java`
+- **IE3.1.2** · ¿Qué lógica de negocio tiene esta clase? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/service/NutricionistaService.java`
+- **IE3.1.2** · ¿Qué reglas clínicas se validan? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/service/ReglasClinica.java`
+- **IE3.1.2** · ¿Qué lógica de negocio tiene esta clase? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/service/ReglasClinica.java`
+- **IE3.1.2** · ¿Por qué los métodos son static? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/service/ReglasClinica.java`
+- **IE3.2.3** · ¿Qué endpoints expone y quién puede usar cada uno? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/controller/DevTokenController.java`
+- **IE3.2.3** · ¿Qué hace el controlador y qué NO debe hacer? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/controller/DevTokenController.java`
+- **IE3.2.3** · ¿Qué endpoints clínicos hay y quién los usa? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/controller/PacienteController.java`
+- **IE3.2.3** · ¿Qué endpoints expone y quién puede usar cada uno? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/controller/PacienteController.java`
+- **IE3.2.3** · ¿Qué hace el controlador y qué NO debe hacer? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/controller/PacienteController.java`
+- **IE3.2.4** · ¿Quién consume GET /api/nutricionistas/{id}? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/controller/NutricionistaController.java`
+- **IE3.2.3** · ¿Qué endpoints expone y quién puede usar cada uno? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/controller/NutricionistaController.java`
+- **IE3.2.3** · ¿Qué hace el controlador y qué NO debe hacer? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/controller/NutricionistaController.java`
+- **IE3.2.3** · ¿Qué endpoints expone y quién puede usar cada uno? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/controller/ContactoController.java`
+- **IE3.2.3** · ¿Qué hace el controlador y qué NO debe hacer? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/controller/ContactoController.java`
+- **IE3.2.3** · ¿Qué endpoints expone y quién puede usar cada uno? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/controller/ServicioController.java`
+- **IE3.2.3** · ¿Qué hace el controlador y qué NO debe hacer? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/controller/ServicioController.java`
+- **IE3.3.4** · ¿Qué papel cumple JwtService en la seguridad? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/security/JwtService.java`
+- **IE3.3.4** · ¿Qué papel cumple JwtFiltro en la seguridad? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/security/JwtFiltro.java`
+- **IE3.3.4** · ¿Qué papel cumple ManejadorErroresSeguridad en la seguridad? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/security/ManejadorErroresSeguridad.java`
+- **IE3.3.4** · ¿Qué es público en ms-clinica y por qué? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/security/SecurityConfig.java`
+- **IE3.3.4** · ¿Qué papel cumple SecurityConfig en la seguridad? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/security/SecurityConfig.java`
+- **IE3.3.4** · ¿Qué papel cumple UsuarioAutenticado en la seguridad? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/security/UsuarioAutenticado.java`
+- **IE3.3.4** · ¿Qué papel cumple UsuarioActual en la seguridad? · `backend/ms-clinica/src/main/java/cl/duoc/nutrivida/clinica/security/UsuarioActual.java`
+
+### Todos
+
+- **IE3.2.4** · ¿Qué contiene eslint.config.js? · `frontend/eslint.config.js`
+- **Pruebas** · ¿Cómo están configuradas las pruebas del frontend? · `frontend/vitest.config.js`
+- **IE3.2.4** · ¿Qué contiene vitest.config.js? · `frontend/vitest.config.js`
+- **IE3.2.4** · ¿Qué hace main.jsx? · `frontend/src/main.jsx`
+- **Pruebas** · ¿Qué verifica App.test.jsx? · `frontend/src/App.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/App.test.jsx`
+- **Pruebas** · ¿Qué verifica RutaProtegida.test.jsx? · `frontend/src/components/comunes/RutaProtegida.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/components/comunes/RutaProtegida.test.jsx`
+- **Pruebas** · ¿Qué verifica Navbar.test.jsx? · `frontend/src/components/comunes/Navbar.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/components/comunes/Navbar.test.jsx`
+- **IE3.2.4** · ¿Qué hace Footer.jsx y de dónde saca los datos? · `frontend/src/components/comunes/Footer.jsx`
+- **IE3.3.5** · ¿Cómo se entera la app de que el token venció? · `frontend/src/components/comunes/SesionExpirada.jsx`
+- **IE3.2.4** · ¿Qué hace SesionExpirada.jsx y de dónde saca los datos? · `frontend/src/components/comunes/SesionExpirada.jsx`
+- **IE3.2.4** · ¿Qué hace Navbar.jsx y de dónde saca los datos? · `frontend/src/components/comunes/Navbar.jsx`
+- **Pruebas** · ¿Qué verifica Footer.test.jsx? · `frontend/src/components/comunes/Footer.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/components/comunes/Footer.test.jsx`
+- **IE3.2.4** · ¿Qué hace DialogoConfirmacion.jsx y de dónde saca los datos? · `frontend/src/components/comunes/DialogoConfirmacion.jsx`
+- **IE3.2.4** · ¿Qué hace LayoutAdmin.jsx y de dónde saca los datos? · `frontend/src/layouts/LayoutAdmin.jsx`
+- **IE3.3.6** · ¿Para qué sirve un layout? · `frontend/src/layouts/LayoutAdmin.jsx`
+- **IE3.2.4** · ¿Qué hace LayoutPrincipal.jsx y de dónde saca los datos? · `frontend/src/layouts/LayoutPrincipal.jsx`
+- **IE3.3.6** · ¿Para qué sirve un layout? · `frontend/src/layouts/LayoutPrincipal.jsx`
+- **IE3.2.4** · ¿Qué contiene paleta.js? · `frontend/src/config/paleta.js`
+- **IE3.2.4** · ¿Qué contiene menu.js? · `frontend/src/config/menu.js`
+- **IE3.2.4** · ¿Qué contiene roles.js? · `frontend/src/config/roles.js`
+- **IE3.3.5** · ¿Qué hace este hook? · `frontend/src/auth/useVerificarSesion.js`
+- **IE3.2.4** · ¿Qué contiene useVerificarSesion.js? · `frontend/src/auth/useVerificarSesion.js`
+- **IE3.2.4** · ¿Qué funciones ofrece este service y a qué endpoints llama? · `frontend/src/services/articulosService.js`
+- **Pruebas** · ¿Qué verifica modoApi.test.js? · `frontend/src/services/modoApi.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/services/modoApi.test.js`
+- **Pruebas** · ¿Qué verifica accesoApi.test.js? · `frontend/src/services/accesoApi.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/services/accesoApi.test.js`
+- **IE3.2.4** · ¿Qué funciones ofrece este service y a qué endpoints llama? · `frontend/src/services/actor.js`
+- **Pruebas** · ¿Qué verifica http.test.js? · `frontend/src/services/http.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/services/http.test.js`
+- **Pruebas** · ¿Qué es un mock y para qué se usa aquí? · `frontend/src/test/setup.js`
+- **Pruebas** · ¿Qué verifica setup.js? · `frontend/src/test/setup.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/test/setup.js`
+- **IE3.2.4** · ¿Qué contiene almacen.js? · `frontend/src/data/almacen.js`
+- **IE3.2.4** · ¿Qué contiene contactosData.js? · `frontend/src/data/contactosData.js`
+- **IE3.2.4** · ¿Qué contiene nutricionistasData.js? · `frontend/src/data/nutricionistasData.js`
+- **IE3.2.4** · ¿Qué contiene reservaData.js? · `frontend/src/data/reservaData.js`
+- **Pruebas** · ¿Qué verifica reservaData.test.js? · `frontend/src/data/reservaData.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/data/reservaData.test.js`
+- **IE3.2.4** · ¿Qué contiene nutricionistas.js? · `frontend/src/data/semillas/nutricionistas.js`
+- **IE3.2.4** · ¿Qué contiene articulos.js? · `frontend/src/data/semillas/articulos.js`
+- **IE3.3.6** · ¿Cómo se protegen estas rutas? · `frontend/src/rutas/rutasAcceso.jsx`
+- **Pruebas** · ¿Qué verifica errores.test.js? · `frontend/src/utils/errores.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/utils/errores.test.js`
+- **IE3.2.4** · ¿Qué contiene fotos.js? · `frontend/src/utils/fotos.js`
+- **Pruebas** · ¿Qué verifica formato.test.js? · `frontend/src/utils/formato.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/utils/formato.test.js`
+- **Pruebas** · ¿Qué verifica validaciones.test.js? · `frontend/src/utils/validaciones.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/utils/validaciones.test.js`
+- **IE3.2.4** · ¿Qué contiene validaciones.js? · `frontend/src/utils/validaciones.js`
+- **Pruebas** · ¿Qué verifica reportes.test.js? · `frontend/src/utils/reportes.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/utils/reportes.test.js`
+- **IE3.2.4** · ¿Qué contiene formato.js? · `frontend/src/utils/formato.js`
+- **IE3.2.4** · ¿Qué contiene reportes.js? · `frontend/src/utils/reportes.js`
+- **IE3.2.4** · ¿Qué contiene errores.js? · `frontend/src/utils/errores.js`
+- **Pruebas** · ¿Qué verifica fotos.test.js? · `frontend/src/utils/fotos.test.js`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/utils/fotos.test.js`
+- **IE3.2.4** · ¿Qué hace Consejos.jsx y de dónde saca los datos? · `frontend/src/pages/contenido/Consejos.jsx`
+- **Pruebas** · ¿Qué verifica Consejos.test.jsx? · `frontend/src/pages/contenido/Consejos.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/contenido/Consejos.test.jsx`
+- **IE3.2.4** · ¿Qué hace ConsejoDetalle.jsx y de dónde saca los datos? · `frontend/src/pages/contenido/ConsejoDetalle.jsx`
+- **Pruebas** · ¿Qué verifica ConsejoDetalle.test.jsx? · `frontend/src/pages/contenido/ConsejoDetalle.test.jsx`
+- **Pruebas** · ¿Cómo la corro y qué herramientas usa? · `frontend/src/pages/contenido/ConsejoDetalle.test.jsx`

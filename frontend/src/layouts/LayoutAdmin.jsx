@@ -1,3 +1,17 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · IE3.2.4] P: ¿Qué hace LayoutAdmin.jsx y de dónde saca los datos?
+ *   R: Estado de React (useState): menuAbiertoEn. Al cambiar con su set…, React vuelve a dibujar
+ *      sin recargar.
+ *
+ * [Todos · IE3.3.6] P: ¿Para qué sirve un layout?
+ *   R: Envuelve las páginas con el menú y el pie; <Outlet /> marca dónde se dibuja la página de la
+ *      ruta.
+ * ==================================================================================
+ */
+
 import { useState } from "react";
 import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { cerrarSesion, obtenerSesion } from "../auth/auth.js";

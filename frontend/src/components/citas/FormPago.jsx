@@ -1,3 +1,13 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Qué hace FormPago.jsx y de dónde saca los datos?
+ *   R: Estado de React (useState): datos, erroresLocales. Al cambiar con su set…, React vuelve a
+ *      dibujar sin recargar.
+ * ==================================================================================
+ */
+
 import { useState } from "react";
 import { validarPago } from "../../utils/pagos.js";
 import { formatearPrecio } from "../../utils/formato.js";

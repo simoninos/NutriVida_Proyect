@@ -1,3 +1,13 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.4] P: ¿Qué hace FormFicha.jsx y de dónde saca los datos?
+ *   R: Estado de React (useState): datos, errores, errorGeneral, creando. Al cambiar con su set…,
+ *      React vuelve a dibujar sin recargar.
+ * ==================================================================================
+ */
+
 import { useState } from "react";
 import ErrorCampo from "./ErrorCampo.jsx";
 import { OBJETIVOS_FICHA, validarFicha } from "../../utils/clinica.js";

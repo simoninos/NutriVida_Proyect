@@ -1,3 +1,16 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · IE3.2.4] P: ¿Qué hace LayoutPrincipal.jsx y de dónde saca los datos?
+ *   R: Componente de interfaz.
+ *
+ * [Todos · IE3.3.6] P: ¿Para qué sirve un layout?
+ *   R: Envuelve las páginas con el menú y el pie; <Outlet /> marca dónde se dibuja la página de la
+ *      ruta.
+ * ==================================================================================
+ */
+
 import { Outlet, useLocation } from "react-router-dom";
 import Navbar from "../components/comunes/Navbar.jsx";
 import Footer from "../components/comunes/Footer.jsx";

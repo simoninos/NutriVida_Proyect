@@ -1,5 +1,20 @@
 package cl.duoc.nutrivida.clinica.service;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.4] P: ¿Por qué POST /api/contactos es público?
+ *   R: Para que un visitante sin cuenta pueda escribir a la clínica. Por eso quedó obsoleto el
+ *      respaldo en localStorage de registrarContacto en el frontend.
+ *
+ * [Catalina · IE3.1.2] P: ¿Qué lógica de negocio tiene esta clase?
+ *   R: Mensajes del formulario de contacto (RF-CLI-05). El correo se guarda en minúsculas, como en
+ *      EP2. Métodos públicos: registrar, listar, eliminar. Con @Transactional: registrar, listar,
+ *      eliminar (todo o nada en MySQL).
+ * ==================================================================================
+ */
+
 import static cl.duoc.nutrivida.clinica.service.ServicioService.exigirValido;
 
 import cl.duoc.nutrivida.clinica.dto.ContactoRespuesta;

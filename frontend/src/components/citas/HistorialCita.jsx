@@ -1,3 +1,12 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Qué hace HistorialCita.jsx y de dónde saca los datos?
+ *   R: Componente de interfaz.
+ * ==================================================================================
+ */
+
 import { ETIQUETAS_ESTADO } from "../../utils/citas.js";
 import { aFechaIso, formatearFecha, formatearFechaLarga } from "../../utils/formato.js";
 

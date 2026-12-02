@@ -1,5 +1,20 @@
 package cl.duoc.nutrivida.clinica.controller;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica SeguridadClinicaTest.java?
+ *   R: Comprueba: 401: sin token, token vencido y firma inválida, cada uno con su mensaje; 403 de
+ *      @PreAuthorize: JSON común con el mensaje genérico; Swagger: público, con el esquema bearer
+ *      (Authorize) y las rutas de ms-clinica
+ *
+ * [Catalina · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Integración con MockMvc: levanta Spring y llama a los endpoints como lo haría el frontend.
+ *      Comando (en la carpeta del servicio): .\mvnw test -Dtest=SeguridadClinicaTest
+ * ==================================================================================
+ */
+
 import static org.hamcrest.Matchers.hasKey;
 import static org.springframework.security.test.web.servlet.setup.SecurityMockMvcConfigurers.springSecurity;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;

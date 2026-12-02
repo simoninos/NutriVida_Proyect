@@ -1,3 +1,20 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica GraficoProgreso.test.jsx?
+ *   R: Comprueba: con prefers-reduced-motion dibuja el trazo sin animar y marca el valor actual;
+ *      sin esa preferencia el trazo se anima y el valor aparece al terminar; con el indicador IMC
+ *      grafica el IMC calculado desde peso y talla; si ninguna medición tiene el indicador muestra
+ *      un aviso en vez del gráfico
+ *
+ * [Catalina · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Simula servicios con
+ *      vi.mock y revisa las llamadas con toHaveBeenCalledWith. Comando (en frontend/): npx vitest
+ *      run src/components/clinica/GraficoProgreso.test.jsx
+ * ==================================================================================
+ */
+
 import { render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import GraficoProgreso from "./GraficoProgreso.jsx";

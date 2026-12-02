@@ -1,3 +1,21 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · Pruebas] P: ¿Qué verifica usuariosService.test.js?
+ *   R: Comprueba: nunca devuelve la clave de los usuarios; rechaza registrar un paciente con un
+ *      correo que ya existe; no permite que el administrador se desactive ni cambie su propio rol;
+ *      cada persona edita solo nombre, apellido y teléfono de su propia cuenta; la clave nunca se
+ *      cambia con actualizarUsuario; solo el administrador desactiva o cambia roles, y sin sesión
+ *      responde 401; solo el admin elimina, y solo cuentas desactivadas que no son la suya; otro
+ *      rol no puede eliminar cuentas
+ *
+ * [Gabriel · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/services/usuariosService.test.js
+ * ==================================================================================
+ */
+
 import { describe, expect, it } from "vitest";
 import {
   actualizarUsuario,

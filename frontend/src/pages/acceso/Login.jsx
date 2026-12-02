@@ -1,3 +1,18 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.3.5] P: ¿Qué pasa al enviar el formulario de login?
+ *   R: iniciarSesion llama a POST /api/auth/login. Si sale bien, se guardan el token y la sesión, y
+ *      se vuelve a la ruta de origen (location.state.desde) o al panel del rol. La clave nunca se
+ *      guarda en el navegador.
+ *
+ * [Gabriel · IE3.2.4] P: ¿Qué hace Login.jsx y de dónde saca los datos?
+ *   R: Usa los services: http. Estado de React (useState): correo, clave, error, enviando. Al
+ *      cambiar con su set…, React vuelve a dibujar sin recargar.
+ * ==================================================================================
+ */
+
 import { useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { iniciarSesion, ingresar, rutaInicioPorRol } from "../../auth/auth.js";

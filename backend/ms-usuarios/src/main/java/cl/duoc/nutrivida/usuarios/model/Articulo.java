@@ -1,5 +1,16 @@
 package cl.duoc.nutrivida.usuarios.model;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.1.2] P: ¿Qué representa esta entidad en la base?
+ *   R: Consejo nutricional (RF-ACC-09). Solo lectura, como en EP2. Entidad JPA de la tabla
+ *      articulo, con 6 columnas mapeadas con @Column. La tabla la crea el script de database/ y
+ *      Hibernate solo valida que calce (ddl-auto=validate).
+ * ==================================================================================
+ */
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;

@@ -1,5 +1,17 @@
 package cl.duoc.nutrivida.usuarios.model;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.1.2] P: ¿Qué representa esta entidad en la base?
+ *   R: Correlativo de IDs con el formato de EP2 (U103, U104…). Se lee con bloqueo exclusivo
+ *      (ContadorRepository.bloquear): dos registros nunca reciben el mismo número. Entidad JPA de
+ *      la tabla contador, con 2 columnas mapeadas con @Column. La tabla la crea el script de
+ *      database/ y Hibernate solo valida que calce (ddl-auto=validate).
+ * ==================================================================================
+ */
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;

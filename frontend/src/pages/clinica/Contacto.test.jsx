@@ -1,3 +1,17 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica Contacto.test.jsx?
+ *   R: Comprueba: guarda el mensaje en nv_contactos y muestra el mapa y el botón Cómo llegar
+ *
+ * [Catalina · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Simula servicios con
+ *      vi.mock y revisa las llamadas con toHaveBeenCalledWith. Comando (en frontend/): npx vitest
+ *      run src/pages/clinica/Contacto.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import Contacto from "./Contacto.jsx";

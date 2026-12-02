@@ -1,3 +1,18 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · Pruebas] P: ¿Qué verifica reportes.test.js?
+ *   R: Comprueba: calcula el mes actual y los últimos meses completos; valida que el rango tenga
+ *      ambas fechas en orden; muestra la tasa de inasistencia como porcentaje y Sin datos cuando no
+ *      hay base; nombra cada semana por su lunes
+ *
+ * [Todos · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/utils/reportes.test.js
+ * ==================================================================================
+ */
+
 import { describe, expect, it } from "vitest";
 import {
   etiquetaSemana,

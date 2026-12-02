@@ -1,3 +1,18 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · Pruebas] P: ¿Qué verifica reservaData.test.js?
+ *   R: Comprueba: guarda la reserva en sessionStorage y la devuelve al mismo paciente; no entrega
+ *      la reserva de otro paciente; descarta campos desconocidos y contenido dañado; borrarReserva
+ *      la elimina
+ *
+ * [Todos · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/data/reservaData.test.js
+ * ==================================================================================
+ */
+
 import { afterEach, describe, expect, it } from "vitest";
 import { borrarReserva, guardarReserva, leerReserva } from "./reservaData.js";
 

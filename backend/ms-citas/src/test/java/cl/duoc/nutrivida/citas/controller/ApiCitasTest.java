@@ -1,5 +1,27 @@
 package cl.duoc.nutrivida.citas.controller;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica ApiCitasTest.java?
+ *   R: Comprueba: POST /api/citas: crea el pago APROBADO y la cita PENDIENTE en una transacción; la
+ *      misma hora dos veces: la segunda es 409 en 'hora' y no se cobra; tarjeta rechazada: 402, el
+ *      pago RECHAZADO queda guardado y la cita no se crea; tarjeta inválida: 400 con un mensaje por
+ *      campo y sin pago; RN-16: teleconsulta sin una atención presencial previa es 409; RN-13 y
+ *      RN-14: fecha pasada y motivo corto se rechazan con el campo; solo un PACIENTE agenda: la
+ *      secretaria recibe 403; cada rol ve lo suyo: mias, agenda del nutricionista y búsqueda de la
+ *      secretaria; reglas de dueño: otro paciente o un nutricionista ajeno reciben 403; ciclo de
+ *      vida: la secretaria confirma, el nutricionista atiende y ya no se cancela; RN-08 y §6.1: el
+ *      paciente cancela con más de 24 h, se reembolsa y el admin la elimina; RN-06: con 24 h justas
+ *      el paciente ya no cancela ni reprograma; la secretaria sí; …
+ *
+ * [Simón · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Integración con MockMvc: levanta Spring y llama a los endpoints como lo haría el frontend.
+ *      Comando (en la carpeta del servicio): .\mvnw test -Dtest=ApiCitasTest
+ * ==================================================================================
+ */
+
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.hamcrest.Matchers.hasSize;
 import static org.springframework.security.test.web.servlet.setup.SecurityMockMvcConfigurers.springSecurity;

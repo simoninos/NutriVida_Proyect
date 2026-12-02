@@ -1,3 +1,18 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Para qué es este hook?
+ *   R: Pide GET /api/disponibilidad cada vez que cambian el nutricionista o la fecha, maneja el
+ *      estado de carga y de error, y descarta respuestas viejas si el usuario cambia de día rápido.
+ *
+ * [Simón · IE3.2.4] P: ¿Qué hace useHorasLibres.js y de dónde saca los datos?
+ *   R: Usa los services: citasService. Estado de React (useState): resultado. Al cambiar con su
+ *      set…, React vuelve a dibujar sin recargar. useEffect carga los datos al montar o cuando
+ *      cambian sus dependencias.
+ * ==================================================================================
+ */
+
 import { useEffect, useState } from "react";
 import { horariosDisponibles } from "../../services/citasService.js";
 import { generarBloques, validarFechaCita } from "../../utils/citas.js";

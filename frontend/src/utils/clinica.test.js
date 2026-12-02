@@ -1,3 +1,25 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica clinica.test.js?
+ *   R: Comprueba: calcularImc(72.4, 170) da 25.1 y clasificarImc(25.1) da Sobrepeso; con tipo PLAN
+ *      y texto ; sin filtros devuelve los 18 servicios; clasifica el IMC con los cortes de la OMS y
+ *      no clasifica el plan infantil; filtrarServicios ignora tildes y mayúsculas y busca también
+ *      en la descripción; validarMedicion devuelve los errores por campo y acepta una medición
+ *      válida; pacientesDeNutricionista deja solo las fichas de ese nutricionista; urlSolicitarCita
+ *      incluye solo los parámetros elegidos y tipoDesdeSlug traduce la categoría; incluyeDelPlan
+ *      separa lo que incluye un plan y no inventa ítems si no hay detalle; describirDias escribe
+ *      los días como en el XLSX; validarContacto exige nombre, correo, motivo y un mensaje de 10 a
+ *      500 caracteres; ordena por fecha, calcula el IMC de cada medición y omite las que no tienen
+ *      el dato; …
+ *
+ * [Catalina · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/utils/clinica.test.js
+ * ==================================================================================
+ */
+
 import { describe, expect, it } from "vitest";
 import {
   accesoFicha,

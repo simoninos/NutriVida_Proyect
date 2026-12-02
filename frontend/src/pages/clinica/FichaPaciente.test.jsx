@@ -1,3 +1,19 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica FichaPaciente.test.jsx?
+ *   R: Comprueba: si la ficha es de otro nutricionista muestra el aviso sin pedir ni mostrar datos;
+ *      en una ficha propia registra la medición y la agrega al historial; si el paciente no tiene
+ *      ficha permite crearla a cargo del nutricionista en sesión
+ *
+ * [Catalina · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Simula servicios con
+ *      vi.mock y revisa las llamadas con toHaveBeenCalledWith. Comando (en frontend/): npx vitest
+ *      run src/pages/clinica/FichaPaciente.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";

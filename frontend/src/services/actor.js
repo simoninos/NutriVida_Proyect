@@ -1,3 +1,13 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · IE3.2.4] P: ¿Qué funciones ofrece este service y a qué endpoints llama?
+ *   R: Funciones: exigirActor. Todas pasan por apiFetch (http.js), que agrega el Bearer y convierte
+ *      los errores.
+ * ==================================================================================
+ */
+
 import { obtener as obtenerUsuario } from "../data/usuariosData.js";
 import { errorNoAutenticado, errorProhibido } from "../utils/errores.js";
 

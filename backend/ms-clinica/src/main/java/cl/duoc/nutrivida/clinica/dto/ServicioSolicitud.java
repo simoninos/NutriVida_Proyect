@@ -1,5 +1,18 @@
 package cl.duoc.nutrivida.clinica.dto;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.3] P: ¿Por qué existe este DTO y qué valida?
+ *   R: Cuerpo de POST y PATCH /api/servicios. Los números llegan como BigDecimal para poder decir
+ *      "el precio va en pesos, sin decimales" en vez de truncarlos. Las reglas y los mensajes son
+ *      los de validarServicio de EP2 (ReglasClinica). En el PATCH, lo que viene null no cambia. Es
+ *      el contrato JSON de la API: controla qué entra y qué sale sin exponer la entidad. No lleva
+ *      validaciones: es de salida (respuesta).
+ * ==================================================================================
+ */
+
 import io.swagger.v3.oas.annotations.media.Schema;
 import java.math.BigDecimal;
 

@@ -1,5 +1,22 @@
 package cl.duoc.nutrivida.usuarios.repository;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · Pruebas] P: ¿Qué verifica UsuarioRepositoryTest.java?
+ *   R: Comprueba: Semillas: los IDs de EP2, una cuenta por rol y la clave solo como hash BCrypt;
+ *      Artículos: del más reciente al más antiguo; UNIQUE(correo): la base rechaza un correo
+ *      repetido aunque el service no lo revise; UNIQUE(rut): la base rechaza un RUT repetido;
+ *      RN-30: un rol distinto de NUTRICIONISTA no conserva el nutricionistaId; Duplicados al
+ *      editar: se excluye la propia cuenta
+ *
+ * [Gabriel · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Prueba de repositorio o de lógica pura, sin servidor web. Comando (en la carpeta del
+ *      servicio): .\mvnw test -Dtest=UsuarioRepositoryTest
+ * ==================================================================================
+ */
+
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 

@@ -1,3 +1,17 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica Planes.test.jsx?
+ *   R: Comprueba: muestra los 6 planes con su precio y Contratar plan hacia el asistente de citas;
+ *      lista qué incluye un plan cuando su descripción lo detalla; un plan desactivado no aparece
+ *
+ * [Catalina · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/pages/clinica/Planes.test.jsx
+ * ==================================================================================
+ */
+
 import { render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it } from "vitest";

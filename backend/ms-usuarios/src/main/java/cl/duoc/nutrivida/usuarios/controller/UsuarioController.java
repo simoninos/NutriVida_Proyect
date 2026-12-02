@@ -1,5 +1,33 @@
 package cl.duoc.nutrivida.usuarios.controller;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.2.3] P: ¿Cuál es el CRUD de usuarios que se mostró en Swagger?
+ *   R: POST /api/usuarios (201), GET /api/usuarios (personal de la clínica) y /{id} (200), PATCH
+ *      /{id} (200), PATCH /{id}/estado para activar o desactivar, PATCH /{id}/rol y DELETE /{id}
+ *      (204; 409 si la cuenta sigue activa). Crear, cambiar estado o rol y eliminar son solo ADMIN:
+ *      ver la lista de endpoints de abajo.
+ *
+ * [Gabriel · IE3.2.3] P: ¿Qué endpoints expone y quién puede usar cada uno?
+ *   R: GET /api/usuarios  ·  hasAnyRole('NUTRICIONISTA','SECRETARIA','ADMIN') | GET
+ *      /api/usuarios/{id}  ·  cualquier usuario con token (o público según SecurityConfig) | POST
+ *      /api/usuarios  ·  hasRole('ADMIN') | PATCH /api/usuarios/{id}  ·  cualquier usuario con
+ *      token (o público según SecurityConfig) | PATCH /api/usuarios/{id}/estado  ·
+ *      hasRole('ADMIN') | PATCH /api/usuarios/{id}/rol  ·  hasRole('ADMIN') | PUT
+ *      /api/usuarios/{id}/clave  ·  cualquier usuario con token (o público según SecurityConfig) |
+ *      DELETE /api/usuarios/{id}  ·  hasRole('ADMIN')
+ *
+ * [Gabriel · IE3.2.3] P: ¿Qué hace el controlador y qué NO debe hacer?
+ *   R: G-33. El rol grueso va con @PreAuthorize junto a cada endpoint; las reglas de dueño ("tu
+ *      propia cuenta") van en UsuarioService. Recibe la petición, valida el cuerpo con @Valid,
+ *      revisa el rol con @PreAuthorize y llama al service. No tiene reglas de negocio ni habla con
+ *      la base: eso es del service y del repository. Swagger lee estas anotaciones (@Operation,
+ *      @ApiResponse) para documentar.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.usuarios.dto.ActualizarUsuarioSolicitud;
 import cl.duoc.nutrivida.usuarios.dto.CambioClaveSolicitud;
 import cl.duoc.nutrivida.usuarios.dto.EstadoSolicitud;

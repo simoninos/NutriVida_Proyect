@@ -1,5 +1,18 @@
 package cl.duoc.nutrivida.clinica;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica ApoyoApi.java?
+ *   R: Ver los métodos @Test.
+ *
+ * [Catalina · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Integración con MockMvc: levanta Spring y llama a los endpoints como lo haría el frontend.
+ *      Comando (en la carpeta del servicio): .\mvnw test -Dtest=ApoyoApi
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.clinica.security.JwtService;
 import cl.duoc.nutrivida.clinica.security.UsuarioAutenticado;
 import java.time.Clock;

@@ -1,3 +1,18 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica DetalleServicio.test.jsx?
+ *   R: Comprueba: muestra el detalle y el botón Solicitar cita con el código del servicio; un
+ *      taller muestra su cupo e Inscripción en recepción en vez del botón; un servicio desactivado
+ *      o inexistente no se puede solicitar; un código que no existe muestra el aviso
+ *
+ * [Catalina · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/pages/clinica/DetalleServicio.test.jsx
+ * ==================================================================================
+ */
+
 import { render, screen } from "@testing-library/react";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { describe, expect, it } from "vitest";

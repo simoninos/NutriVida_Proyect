@@ -1,5 +1,15 @@
 package cl.duoc.nutrivida.clinica.security;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.3.4] P: ¿Qué papel cumple UsuarioActual en la seguridad?
+ *   R: Acceso al usuario del token desde los services, sin pasar el id por parámetro. Ver también
+ *      JwtFiltro y SecurityConfig.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.clinica.exception.ApiException;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.core.Authentication;

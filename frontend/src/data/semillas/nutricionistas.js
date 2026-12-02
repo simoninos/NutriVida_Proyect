@@ -1,3 +1,14 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · IE3.2.4] P: ¿Qué contiene nutricionistas.js?
+ *   R: fotoUrl: null mientras el nutricionista no suba su foto. En EP3 es la URL que entrega ms-
+ *      clinica (GET /api/nutricionistas/{id}/foto); en EP2, una imagen data: guardada en el
+ *      navegador. Funciones de apoyo.
+ * ==================================================================================
+ */
+
 // fotoUrl: null mientras el nutricionista no suba su foto. En EP3 es la URL que entrega
 // ms-clinica (GET /api/nutricionistas/{id}/foto); en EP2, una imagen data: guardada en el navegador.
 export const nutricionistasSemilla = [

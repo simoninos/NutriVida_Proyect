@@ -1,3 +1,12 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.2.4] P: ¿Qué hace TarjetaKpi.jsx y de dónde saca los datos?
+ *   R: Componente de interfaz.
+ * ==================================================================================
+ */
+
 export default function TarjetaKpi({ etiqueta, valor, detalle, icono, children }) {
   return (
     <div className="bg-white border rounded-3 p-3 h-100">

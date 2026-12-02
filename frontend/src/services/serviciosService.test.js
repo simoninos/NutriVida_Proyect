@@ -1,3 +1,22 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica serviciosService.test.js?
+ *   R: Comprueba: por defecto entrega solo servicios activos, como los necesita el asistente de
+ *      citas; entrega los 4 nutricionistas con su horario y busca por id; guarda los mensajes de
+ *      contacto en nv_contactos; el nutricionista cambia su propia foto y queda guardada en
+ *      nv_nutricionistas; no puede cambiar la foto de otro nutricionista (403), pero el admin sí;
+ *      un paciente no cambia fotos y sin sesión responde 401; rechaza tipos no soportados (415),
+ *      archivos de más de 2 MB (413) y nutricionistas que no existen (404); solo el administrador
+ *      crea, edita o desactiva servicios
+ *
+ * [Catalina · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/services/serviciosService.test.js
+ * ==================================================================================
+ */
+
 import { beforeEach, describe, expect, it } from "vitest";
 import {
   actualizarFotoNutricionista,

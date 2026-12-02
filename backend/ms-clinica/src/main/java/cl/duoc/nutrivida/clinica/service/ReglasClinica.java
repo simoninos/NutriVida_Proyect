@@ -1,5 +1,28 @@
 package cl.duoc.nutrivida.clinica.service;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.1.2] P: ¿Qué reglas clínicas se validan?
+ *   R: Rangos razonables de peso y talla, fechas de medición que no sean futuras, y datos
+ *      obligatorios de la ficha y del plan. Devuelven los errores por campo, que terminan en un 400
+ *      con el detalle.
+ *
+ * [Catalina · IE3.1.2] P: ¿Qué lógica de negocio tiene esta clase?
+ *   R: Puerto de frontend/src/utils/clinica.js (validarServicio, validarMedicion, validarFicha,
+ *      validarPlan y validarContacto) con los mismos mensajes, así el usuario ve el mismo texto en
+ *      modo local y en modo API. Funciones puras: reciben los datos y devuelven { campo: mensaje }
+ *      (vacío si todo está bien). El service decide el código HTTP. Métodos públicos:
+ *      validarServicio, normalizarCodigo, validarFicha, validarMedicion, validarPlan,
+ *      validarContacto, telefono, quitarTildes, texto.
+ *
+ * [Catalina · IE3.1.2] P: ¿Por qué los métodos son static?
+ *   R: Son lógica pura, sin base de datos ni Spring: se prueban directamente con JUnit sin levantar
+ *      nada.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.clinica.dto.Comidas;
 import cl.duoc.nutrivida.clinica.dto.ContactoSolicitud;
 import cl.duoc.nutrivida.clinica.dto.FichaSolicitud;

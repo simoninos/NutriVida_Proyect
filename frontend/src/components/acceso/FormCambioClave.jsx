@@ -1,3 +1,13 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.2.4] P: ¿Qué hace FormCambioClave.jsx y de dónde saca los datos?
+ *   R: Estado de React (useState): datos, errores, guardando. Al cambiar con su set…, React vuelve
+ *      a dibujar sin recargar.
+ * ==================================================================================
+ */
+
 import { useState } from "react";
 import CampoTexto from "./CampoTexto.jsx";
 import { validarCambioClave } from "../../utils/validaciones.js";

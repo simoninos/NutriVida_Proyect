@@ -1,3 +1,24 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · Pruebas] P: ¿Qué verifica accesoApi.test.js?
+ *   R: Comprueba: ingresar guarda el token y la sesión que devuelve ms-usuarios; una cuenta creada
+ *      en la API (que no está en data/) mantiene la sesión; credenciales incorrectas: devuelve el
+ *      mensaje del backend y no deja token; cuenta desactivada: 403 con el mensaje de la clínica;
+ *      token vencido (más de 8 h): la sesión se cierra sola; F5: verificarSesion confirma con
+ *      /api/auth/me y refresca el nombre; F5 con la cuenta desactivada: /me responde 401, se cierra
+ *      la sesión y se avisa a la app; sin conexión con ms-usuarios la sesión guardada se mantiene;
+ *      cerrarSesion borra la sesión y el token (logout); refrescarSesion solo cambia la sesión si
+ *      es la misma cuenta; listarUsuarios arma la query con los filtros; obtenerUsuario devuelve
+ *      null con 404 y lanza el 403 sin cerrar la sesión; …
+ *
+ * [Todos · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/services/accesoApi.test.js
+ * ==================================================================================
+ */
+
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
   cerrarSesion,

@@ -1,5 +1,21 @@
 package cl.duoc.nutrivida.citas.client;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica ClinicaConRespaldoTest.java?
+ *   R: Comprueba: si ms-clinica responde, sus datos mandan (no las semillas); si ms-clinica no
+ *      está, usa las semillas de EP2, y vuelve a ms-clinica cuando responde; un error de contrato
+ *      (401, JSON distinto) no se esconde: sale como 503; cada catálogo va por separado: servicios
+ *      reales aunque los nutricionistas salgan de las semillas
+ *
+ * [Simón · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Prueba de repositorio o de lógica pura, sin servidor web. Comando (en la carpeta del
+ *      servicio): .\mvnw test -Dtest=ClinicaConRespaldoTest
+ * ==================================================================================
+ */
+
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 

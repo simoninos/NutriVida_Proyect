@@ -1,5 +1,29 @@
 package cl.duoc.nutrivida.clinica.controller;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.4] P: ¿Quién consume GET /api/nutricionistas/{id}?
+ *   R: El frontend, para mostrar el equipo, y ms-citas por REST, para conocer el horario del
+ *      nutricionista al calcular la disponibilidad. Es la comunicación entre microservicios.
+ *
+ * [Catalina · IE3.2.3] P: ¿Qué endpoints expone y quién puede usar cada uno?
+ *   R: GET /api/nutricionistas  ·  cualquier usuario con token (o público según SecurityConfig) |
+ *      GET /api/nutricionistas/{id}  ·  cualquier usuario con token (o público según
+ *      SecurityConfig) | GET /api/nutricionistas/{id}/foto  ·  cualquier usuario con token (o
+ *      público según SecurityConfig) | PUT /api/nutricionistas  ·
+ *      hasAnyRole('NUTRICIONISTA','ADMIN') | DELETE /api/nutricionistas/{id}/foto  ·
+ *      hasAnyRole('NUTRICIONISTA','ADMIN')
+ *
+ * [Catalina · IE3.2.3] P: ¿Qué hace el controlador y qué NO debe hacer?
+ *   R: Equipo de nutricionistas. ms-citas lee id, dias, horaInicio y horaFin para la agenda. Recibe
+ *      la petición, valida el cuerpo con @Valid, revisa el rol con @PreAuthorize y llama al
+ *      service. No tiene reglas de negocio ni habla con la base: eso es del service y del
+ *      repository. Swagger lee estas anotaciones (@Operation, @ApiResponse) para documentar.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.clinica.dto.NutricionistaRespuesta;
 import cl.duoc.nutrivida.clinica.model.FotoNutricionista;
 import cl.duoc.nutrivida.clinica.service.NutricionistaService;

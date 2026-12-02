@@ -1,3 +1,24 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · Pruebas] P: ¿Qué verifica modoApi.test.js?
+ *   R: Comprueba: usarApi() responde true con VITE_API_MODE=api; usa el token guardado por el login
+ *      y no pide /api/dev/token; cada rol lista por su ruta del contrato §6 y se aplican los mismos
+ *      filtros; obtenerCita devuelve null con 404, como en modo local; pagarYCrearCita: una sola
+ *      llamada con la reserva y la tarjeta; 201 → aprobado; pagarYCrearCita: 402 → { aprobado:
+ *      false, motivo }; 409 se lanza con su campo; cambiarEstado y reprogramarCita mandan solo el
+ *      dato que cambia: el usuario sale del token; disponibilidad y próximas horas son públicas:
+ *      sin token ni puente; estadisticas va a /api/citas/estadisticas con el período; crearCita por
+ *      separado no existe en modo API (pago y cita van juntos); comprobante y lista del admin se
+ *      leen de ms-citas; procesarPago no existe en modo API
+ *
+ * [Todos · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/services/modoApi.test.js
+ * ==================================================================================
+ */
+
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { iniciarSesion } from "../auth/auth.js";
 import {

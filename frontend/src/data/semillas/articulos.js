@@ -1,3 +1,12 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · IE3.2.4] P: ¿Qué contiene articulos.js?
+ *   R: Funciones de apoyo.
+ * ==================================================================================
+ */
+
 export const articulosSemilla = [
   {
     id: "colaciones-jornada-laboral",

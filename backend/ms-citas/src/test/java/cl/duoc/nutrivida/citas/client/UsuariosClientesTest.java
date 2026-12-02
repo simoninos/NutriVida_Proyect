@@ -1,5 +1,24 @@
 package cl.duoc.nutrivida.citas.client;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica UsuariosClientesTest.java?
+ *   R: Comprueba: 200 con activo true o false, reenviando el token del usuario; 401 o 404 del
+ *      usuario: ms-usuarios no reconoce la cuenta, queda desactivada; 404 de ruta (endpoint aún no
+ *      hecho) y 5xx permiten usar las semillas; 403 o un JSON sin 'activo' son errores del
+ *      contrato: 503 sin semillas; sin conexión: permite usar las semillas; semillas: las 9 cuentas
+ *      de EP2 activas; una que no está queda desconocida; auto: usa las semillas solo si ms-
+ *      usuarios no está, y vuelve cuando responde; auto: un error del contrato no se esconde con
+ *      las semillas
+ *
+ * [Simón · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Unitaria: prueba la lógica sin levantar la base; las dependencias se simulan con Mockito.
+ *      Comando (en la carpeta del servicio): .\mvnw test -Dtest=UsuariosClientesTest
+ * ==================================================================================
+ */
+
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.assertj.core.api.Assertions.catchThrowableOfType;

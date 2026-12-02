@@ -1,5 +1,23 @@
 package cl.duoc.nutrivida.citas.repository;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica CitaRepositoryTest.java?
+ *   R: Comprueba: guarda una cita con su pago y la encuentra por el pago; RN-35: la base rechaza
+ *      una segunda cita con el mismo pago; RN-04: el historial guarda de, a y por, en orden; §6.1:
+ *      borrar la cita borra su historial, pero el pago queda; RN-10: solo las citas pendientes o
+ *      confirmadas cuentan para los choques; buscar: los filtros vacíos no restringen y el
+ *      resultado sale por fecha y hora; §5: el candado de agenda se crea la primera vez y se
+ *      reutiliza después; el contador entrega correlativos seguidos
+ *
+ * [Simón · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Prueba de repositorio o de lógica pura, sin servidor web. Comando (en la carpeta del
+ *      servicio): .\mvnw test -Dtest=CitaRepositoryTest
+ * ==================================================================================
+ */
+
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 

@@ -1,3 +1,21 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica PagoApi.test.jsx?
+ *   R: Comprueba: una sola llamada con la reserva y la tarjeta; aprobada → éxito y borra la
+ *      reserva; 402 → pantalla de pago rechazado con el motivo del backend; la reserva se conserva;
+ *      un 409 de la hora se muestra arriba del formulario y aclara que no hubo cobro; los errores
+ *      de la tarjeta del backend van bajo cada campo; al recibir el aviso de apiFetch lleva a
+ *      /login recordando de dónde venía
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Simula servicios con
+ *      vi.mock y revisa las llamadas con toHaveBeenCalledWith. Comando (en frontend/): npx vitest
+ *      run src/pages/citas/PagoApi.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen } from "@testing-library/react";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";

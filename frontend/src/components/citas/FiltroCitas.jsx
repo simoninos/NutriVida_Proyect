@@ -1,3 +1,12 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Qué hace FiltroCitas.jsx y de dónde saca los datos?
+ *   R: Componente de interfaz.
+ * ==================================================================================
+ */
+
 import { ETIQUETAS_ESTADO } from "../../utils/citas.js";
 
 // RN-27: filtros de la tabla de citas del admin. Solo muestra y avisa: la página filtra.

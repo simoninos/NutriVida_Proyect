@@ -1,3 +1,22 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · Pruebas] P: ¿Qué verifica usuariosData.test.js?
+ *   R: Comprueba: crea un usuario con id correlativo y lo deja guardado en localStorage; rechaza un
+ *      correo repetido sin distinguir mayúsculas; rechaza un RUT repetido aunque venga sin puntos;
+ *      edita un usuario y el cambio sigue al volver a leer; desactiva un usuario sin eliminarlo;
+ *      filtra por rol y busca por nombre sin tildes, correo o RUT; al quitar el rol de
+ *      nutricionista libera el nutricionista vinculado; no vincula un nutricionista a dos usuarios;
+ *      registra un paciente activo aunque los datos pidan otro rol; cambia la clave solo si la
+ *      actual es correcta
+ *
+ * [Gabriel · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/data/usuariosData.test.js
+ * ==================================================================================
+ */
+
 import { describe, expect, it } from "vitest";
 import {
   actualizar,

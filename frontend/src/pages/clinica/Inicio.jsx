@@ -1,3 +1,14 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.4] P: ¿Qué hace Inicio.jsx y de dónde saca los datos?
+ *   R: Usa los services: citasService, serviciosService. Estado de React (useState): datos,
+ *      seleccion, tipoActivo. Al cambiar con su set…, React vuelve a dibujar sin recargar.
+ *      useEffect carga los datos al montar o cuando cambian sus dependencias.
+ * ==================================================================================
+ */
+
 import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import MapaDiferido from "../../components/clinica/MapaDiferido.jsx";

@@ -1,5 +1,18 @@
 package cl.duoc.nutrivida.citas.model;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.1.2] P: ¿Qué representa esta entidad en la base?
+ *   R: Candado de la agenda de un nutricionista en un día (contrato §5, RN-10). No guarda datos: la
+ *      fila existe para bloquearla. AgendaDiaRepository.bloquear la crea o la toma con un bloqueo
+ *      exclusivo que dura hasta el COMMIT, así dos reservas del mismo día se hacen de a una.
+ *      Entidad JPA de la tabla agenda_dia, con 2 columnas mapeadas con @Column. La tabla la crea el
+ *      script de database/ y Hibernate solo valida que calce (ddl-auto=validate).
+ * ==================================================================================
+ */
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Embeddable;
 import jakarta.persistence.EmbeddedId;

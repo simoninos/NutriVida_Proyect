@@ -1,5 +1,16 @@
 package cl.duoc.nutrivida.usuarios.dto;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.2.3] P: ¿Por qué existe este DTO y qué valida?
+ *   R: Expresiones y mensajes de validaciones.js de EP2, para que el backend responda igual. Es el
+ *      contrato JSON de la API: controla qué entra y qué sale sin exponer la entidad. No lleva
+ *      validaciones: es de salida (respuesta).
+ * ==================================================================================
+ */
+
 /** Expresiones y mensajes de validaciones.js de EP2, para que el backend responda igual. */
 public final class Formatos {
 

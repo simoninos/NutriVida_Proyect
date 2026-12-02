@@ -1,5 +1,21 @@
 package cl.duoc.nutrivida.citas.config;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica ClinicaConfigTest.java?
+ *   R: Comprueba: auto con URL (Docker): ms-clinica con las semillas de respaldo; http con URL:
+ *      solo ms-clinica; simulado: solo las semillas, aunque haya URL; sin URL (IDE, pruebas): las
+ *      semillas; salvo en modo http, que no arranca y dice por qué; un modo mal escrito no arranca
+ *      y nombra los valores válidos
+ *
+ * [Simón · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Prueba de repositorio o de lógica pura, sin servidor web. Comando (en la carpeta del
+ *      servicio): .\mvnw test -Dtest=ClinicaConfigTest
+ * ==================================================================================
+ */
+
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 

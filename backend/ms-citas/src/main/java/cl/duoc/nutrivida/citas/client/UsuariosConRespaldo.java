@@ -1,5 +1,17 @@
 package cl.duoc.nutrivida.citas.client;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Para qué sirve este cliente entre microservicios?
+ *   R: Modo AUTO de ms-usuarios, igual que ClinicaConRespaldo: pregunta primero a ms-usuarios y
+ *      solo si no está o aún no tiene el endpoint usa las semillas. Un error de contrato no se
+ *      esconde. ms-citas se comunica por REST con los otros microservicios; si no responden, el
+ *      error termina en 503.
+ * ==================================================================================
+ */
+
 import java.util.concurrent.atomic.AtomicBoolean;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

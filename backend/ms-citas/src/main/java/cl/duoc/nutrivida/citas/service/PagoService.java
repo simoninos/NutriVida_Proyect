@@ -1,5 +1,21 @@
 package cl.duoc.nutrivida.citas.service;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.3] P: ¿Qué expone el pago por la API?
+ *   R: GET /api/pagos/{id} (el comprobante, para el dueño o el personal) y GET /api/pagos (solo
+ *      ADMIN). El pago se crea dentro de POST /api/citas, en la misma transacción que la cita.
+ *
+ * [Simón · IE3.1.2] P: ¿Qué lógica de negocio tiene esta clase?
+ *   R: Comprobantes (GET /api/pagos). Los pagos se crean solo dentro de POST /api/citas
+ *      (CitaService): aquí solo se leen. citaId se resuelve por cita.pago_id, el único lugar donde
+ *      vive el enlace. Métodos públicos: obtener, listar. Con @Transactional: obtener, listar (todo
+ *      o nada en MySQL).
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.citas.dto.PagoRespuesta;
 import cl.duoc.nutrivida.citas.exception.ApiException;
 import cl.duoc.nutrivida.citas.model.Cita;

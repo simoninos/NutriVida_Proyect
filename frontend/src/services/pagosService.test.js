@@ -1,3 +1,21 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica pagosService.test.js?
+ *   R: Comprueba: aprueba la tarjeta de prueba y guarda el pago sin el número completo; rechaza la
+ *      tarjeta 4000 0000 0000 0002 y también registra el intento; con datos inválidos lanza un
+ *      error por campo y no guarda ningún pago; no acepta un monto en 0 o inválido; devuelve pagos
+ *      de la semilla y nuevos, o null si no existe; devuelve todos los pagos o solo los de las
+ *      citas pedidas; devuelve un pago aprobado que no alcanzó a tener cita; no toca un pago que ya
+ *      tiene cita, uno rechazado ni uno que no existe
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/services/pagosService.test.js
+ * ==================================================================================
+ */
+
 import { describe, expect, it } from "vitest";
 import { listarPagos, obtenerPago, procesarPago, reembolsarPagoSinCita } from "./pagosService.js";
 import { listar } from "../data/pagosData.js";

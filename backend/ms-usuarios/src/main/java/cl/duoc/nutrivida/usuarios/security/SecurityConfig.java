@@ -1,5 +1,22 @@
 package cl.duoc.nutrivida.usuarios.security;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.3.4] P: ¿En qué se diferencia de la configuración de ms-citas?
+ *   R: La estructura es la misma (STATELESS, JwtFiltro, @PreAuthorize), pero aquí son públicos
+ *      /api/auth/** y el GET de artículos. ms-usuarios es el único que FIRMA tokens; los otros dos
+ *      solo los validan.
+ *
+ * [Gabriel · IE3.3.4] P: ¿Qué papel cumple SecurityConfig en la seguridad?
+ *   R: Reglas de acceso de ms-usuarios. Sin sesión de servidor (STATELESS): cada petición trae su
+ *      JWT. Lo público se declara aquí; lo demás exige token, y el rol fino va con @PreAuthorize en
+ *      cada endpoint, para que quede a la vista junto al método que protege. Ver también JwtFiltro
+ *      y SecurityConfig.
+ * ==================================================================================
+ */
+
 import java.util.Arrays;
 import java.util.List;
 import org.springframework.beans.factory.annotation.Value;

@@ -1,5 +1,17 @@
 package cl.duoc.nutrivida.clinica.security;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.3.4] P: ¿Qué papel cumple ManejadorErroresSeguridad en la seguridad?
+ *   R: Los 401 y 403 ocurren en los filtros de Spring Security, ANTES de llegar a un controlador,
+ *      así que @RestControllerAdvice no los vería. Este manejador se los reenvía a
+ *      GlobalExceptionHandler para que salgan con el mismo JSON que cualquier otro error. Ver
+ *      también JwtFiltro y SecurityConfig.
+ * ==================================================================================
+ */
+
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import org.springframework.beans.factory.annotation.Qualifier;

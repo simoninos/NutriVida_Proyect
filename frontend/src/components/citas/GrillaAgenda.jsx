@@ -1,3 +1,13 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Qué hace GrillaAgenda.jsx y de dónde saca los datos?
+ *   R: Estado de React (useState): pestana. Al cambiar con su set…, React vuelve a dibujar sin
+ *      recargar.
+ * ==================================================================================
+ */
+
 import { useState } from "react";
 import ChipEstado from "./ChipEstado.jsx";
 import { ETIQUETAS_ESTADO } from "../../utils/citas.js";

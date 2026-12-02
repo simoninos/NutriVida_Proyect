@@ -1,3 +1,21 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica pagos.test.js?
+ *   R: Comprueba: acepta las dos tarjetas de prueba, con o sin espacios; rechaza un número que no
+ *      pasa el algoritmo de Luhn; pide 16 dígitos y avisa si viene vacío; acepta una tarjeta que
+ *      vence este mes o después; rechaza una tarjeta vencida; exige el formato MM/AA y un mes
+ *      válido; el CVV debe tener exactamente 3 dígitos; el titular es obligatorio; devuelve un
+ *      objeto vacío si todo es válido y un mensaje por campo si no; rechaza la tarjeta 4000 0000
+ *      0000 0002 con un motivo; aprueba cualquier otra tarjeta; suma solo los pagos aprobados
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/utils/pagos.test.js
+ * ==================================================================================
+ */
+
 import { describe, expect, it } from "vitest";
 import {
   pasaLuhn,

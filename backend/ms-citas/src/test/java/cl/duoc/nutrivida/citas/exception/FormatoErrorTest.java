@@ -1,5 +1,26 @@
 package cl.duoc.nutrivida.citas.exception;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica FormatoErrorTest.java?
+ *   R: Comprueba: 400 de @Valid: un mensaje por campo en 'errores'; 400 por JSON mal formado y por
+ *      un parámetro con formato inválido, sin 'errores'; 401 sin token, con token vencido y con
+ *      firma inválida, cada uno con su mensaje; R8: un usuario desactivado pierde el acceso aunque
+ *      su token siga vigente; R8: una ruta pública sigue abierta aunque la cuenta del token esté
+ *      desactivada; 503: ms-usuarios no puede confirmar la cuenta (modo http), con el formato
+ *      común; 403 de @PreAuthorize: hay sesión, pero el rol no alcanza; 404 de negocio y 404 de una
+ *      ruta que no existe; 405: método HTTP que la ruta no acepta; 409 de negocio con el campo en
+ *      'errores'; 503 cuando ms-clinica no responde en modo http; 500: un error inesperado no
+ *      muestra el detalle técnico
+ *
+ * [Simón · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Integración con MockMvc: levanta Spring y llama a los endpoints como lo haría el frontend.
+ *      Comando (en la carpeta del servicio): .\mvnw test -Dtest=FormatoErrorTest
+ * ==================================================================================
+ */
+
 import static org.hamcrest.Matchers.matchesPattern;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.BDDMockito.given;

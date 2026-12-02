@@ -1,3 +1,13 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.4] P: ¿Qué contiene fichasData.js?
+ *   R: Funciones exportadas: listarFichas, obtenerFicha, crearFicha, listarMediciones,
+ *      registrarMedicion, obtenerPlan, guardarPlan.
+ * ==================================================================================
+ */
+
 import { guardar, leer } from "./almacen.js";
 import { fichasSemilla, medicionesSemilla, planesSemilla } from "./semillas/fichas.js";
 import { pacientesDeNutricionista, validarMedicion } from "../utils/clinica.js";

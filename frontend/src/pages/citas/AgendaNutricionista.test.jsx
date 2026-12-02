@@ -1,3 +1,20 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica AgendaNutricionista.test.jsx?
+ *   R: Comprueba: muestra solo las citas del día del nutricionista en sesión (RN-26); marca
+ *      atendida una cita confirmada (RN-02); marca inasistencia con confirmación (RN-02); una cita
+ *      pendiente no se puede marcar: espera la confirmación de la secretaría (RN-02); enlaza a la
+ *      ficha del paciente en el módulo clínico (contrato con Catalina); la vista Semana agrupa las
+ *      citas por día; navega al día siguiente
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/pages/citas/AgendaNutricionista.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";

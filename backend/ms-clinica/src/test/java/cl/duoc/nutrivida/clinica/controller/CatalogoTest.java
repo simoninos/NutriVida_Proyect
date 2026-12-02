@@ -1,5 +1,22 @@
 package cl.duoc.nutrivida.clinica.controller;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica CatalogoTest.java?
+ *   R: Comprueba: GET /api/servicios sin token: los 18 de EP2, en lista y con los campos de ms-
+ *      citas; Filtros de EP2: por tipo y por texto sin tildes; soloActivos=false también es
+ *      público: las citas antiguas muestran servicios desactivados; GET /api/servicios/{codigo}:
+ *      200 y 404 con el JSON común; GET /api/nutricionistas sin token: jornada con dias 0-6 y horas
+ *      HH:mm; GET /api/nutricionistas/{id}: 200 y 404
+ *
+ * [Catalina · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Integración con MockMvc: levanta Spring y llama a los endpoints como lo haría el frontend.
+ *      Comando (en la carpeta del servicio): .\mvnw test -Dtest=CatalogoTest
+ * ==================================================================================
+ */
+
 import static cl.duoc.nutrivida.clinica.ApoyoApi.admin;
 import static cl.duoc.nutrivida.clinica.ApoyoApi.paciente;
 import static org.hamcrest.Matchers.contains;

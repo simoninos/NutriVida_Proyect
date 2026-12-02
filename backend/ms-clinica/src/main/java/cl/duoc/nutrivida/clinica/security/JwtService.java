@@ -1,5 +1,16 @@
 package cl.duoc.nutrivida.clinica.security;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.3.4] P: ¿Qué papel cumple JwtService en la seguridad?
+ *   R: Firma y valida el JWT del contrato: HS256, 8 h, claims sub, rol, nombre y nutricionistaId.
+ *      El secreto (JWT_SECRET) es el mismo en los 3 microservicios: ms-usuarios lo emite al iniciar
+ *      sesión y ms-citas y ms-clinica solo lo validan. Ver también JwtFiltro y SecurityConfig.
+ * ==================================================================================
+ */
+
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.security.Keys;

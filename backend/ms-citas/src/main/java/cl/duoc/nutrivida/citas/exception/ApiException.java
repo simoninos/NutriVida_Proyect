@@ -1,5 +1,18 @@
 package cl.duoc.nutrivida.citas.exception;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.3] P: ¿Cómo se convierte un error en respuesta HTTP?
+ *   R: Error de negocio con su código HTTP. Los services lanzan esta excepción y
+ *      GlobalExceptionHandler la convierte en ErrorRespuesta. Así ningún controlador arma errores a
+ *      mano. Las excepciones de negocio llevan su código HTTP (400, 403, 404, 409) y
+ *      GlobalExceptionHandler las transforma en el JSON común: timestamp, status, error, mensaje y
+ *      ruta.
+ * ==================================================================================
+ */
+
 import java.util.LinkedHashMap;
 import java.util.Map;
 import org.springframework.http.HttpStatus;

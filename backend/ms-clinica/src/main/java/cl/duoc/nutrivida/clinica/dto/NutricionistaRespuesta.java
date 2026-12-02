@@ -1,5 +1,18 @@
 package cl.duoc.nutrivida.clinica.dto;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.3] P: ¿Por qué existe este DTO y qué valida?
+ *   R: Un nutricionista con los campos de nutricionistasSemilla de EP2. ms-citas lee id, dias,
+ *      horaInicio y horaFin. fotoUrl es null si no tiene foto; si tiene, apunta a GET …/{id}/foto
+ *      con ?v= para que el navegador no muestre una foto vieja de su caché. Es el contrato JSON de
+ *      la API: controla qué entra y qué sale sin exponer la entidad. No lleva validaciones: es de
+ *      salida (respuesta).
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.clinica.model.Nutricionista;
 import com.fasterxml.jackson.annotation.JsonFormat;
 import io.swagger.v3.oas.annotations.media.Schema;

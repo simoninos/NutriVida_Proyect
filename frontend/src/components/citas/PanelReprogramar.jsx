@@ -1,3 +1,12 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Qué hace PanelReprogramar.jsx y de dónde saca los datos?
+ *   R: useEffect carga los datos al montar o cuando cambian sus dependencias.
+ * ==================================================================================
+ */
+
 import { useEffect, useRef } from "react";
 import SelectorHorario from "./SelectorHorario.jsx";
 import { horasNoElegibles } from "../../utils/citas.js";

@@ -1,3 +1,19 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica AdminCitas.test.jsx?
+ *   R: Comprueba: lista todas las citas, de la más reciente a la más antigua, con el total
+ *      recaudado (RN-27); el total suma solo los pagos aprobados: no los reembolsados (RN-27);
+ *      filtra por estado y por nutricionista; filtra por rango de fechas y avisa si el rango está
+ *      al revés
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/pages/citas/admin/AdminCitas.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { beforeEach, describe, expect, it } from "vitest";

@@ -1,5 +1,18 @@
 package cl.duoc.nutrivida.usuarios.dto;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.2.3] P: ¿Por qué existe este DTO y qué valida?
+ *   R: PATCH /api/usuarios/{id}: solo cambia lo que viene (null = sin cambio). El admin puede todo,
+ *      salvo su propio rol y estado; los demás, solo nombre, apellido y teléfono de su cuenta. Es
+ *      el contrato JSON de la API: controla qué entra y qué sale sin exponer la entidad.
+ *      Validaciones: @Past, @Pattern, @Size, que activa @Valid en el controlador y responden 400
+ *      con el detalle por campo.
+ * ==================================================================================
+ */
+
 import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.validation.constraints.Past;
 import jakarta.validation.constraints.Pattern;

@@ -1,3 +1,20 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · Pruebas] P: ¿Qué verifica Reportes.test.jsx?
+ *   R: Comprueba: carga las estadísticas al entrar y muestra la tabla con los mismos números; al
+ *      cambiar el rango vuelve a pedir las estadísticas y actualiza la tabla; con un total de 0
+ *      muestra Sin datos en este período; no consulta cuando la fecha de inicio es posterior a la
+ *      de término
+ *
+ * [Gabriel · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Simula servicios con
+ *      vi.mock y revisa las llamadas con toHaveBeenCalledWith. Comando (en frontend/): npx vitest
+ *      run src/pages/acceso/admin/Reportes.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import Reportes from "./Reportes.jsx";

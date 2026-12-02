@@ -1,3 +1,12 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Qué hace ResumenCita.jsx y de dónde saca los datos?
+ *   R: Componente de interfaz.
+ * ==================================================================================
+ */
+
 import { formatearFechaLarga, formatearPrecio } from "../../utils/formato.js";
 
 // Resumen de la cita para el paso 4 del asistente (S-03) y la pantalla de pago (S-04).

@@ -1,3 +1,14 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.2.4] P: ¿Qué hace Reportes.jsx y de dónde saca los datos?
+ *   R: Usa los services: citasService, serviciosService. Estado de React (useState): rango, datos.
+ *      Al cambiar con su set…, React vuelve a dibujar sin recargar. useEffect carga los datos al
+ *      montar o cuando cambian sus dependencias.
+ * ==================================================================================
+ */
+
 import { useEffect, useState } from "react";
 import GraficoBarras from "../../../components/acceso/GraficoBarras.jsx";
 import MedidorInasistencia from "../../../components/acceso/MedidorInasistencia.jsx";

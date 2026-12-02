@@ -1,3 +1,18 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica RecorridoCitas.test.jsx?
+ *   R: Comprueba: paciente pide y paga; secretaria confirma; nutricionista atiende; admin ve el
+ *      comprobante; el paciente cancela con más de 24 h y el pago queda reembolsado; el admin ya no
+ *      lo suma (RN-06, RN-08, RN-27); cada rol entra solo a sus vistas (RN-24 a RN-28)
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/pages/citas/RecorridoCitas.test.jsx
+ * ==================================================================================
+ */
+
 import { act, cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";

@@ -1,3 +1,12 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.2.4] P: ¿Qué hace MedidorInasistencia.jsx y de dónde saca los datos?
+ *   R: Componente de interfaz.
+ * ==================================================================================
+ */
+
 export default function MedidorInasistencia({ tasa }) {
   const porcentaje = Math.round(Math.min(Math.max(tasa, 0), 1) * 1000) / 10;
 

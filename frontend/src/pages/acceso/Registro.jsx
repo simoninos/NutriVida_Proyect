@@ -1,3 +1,13 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.2.4] P: ¿Qué hace Registro.jsx y de dónde saca los datos?
+ *   R: Usa los services: usuariosService. Estado de React (useState): datos, errores, errorGeneral,
+ *      enviando. Al cambiar con su set…, React vuelve a dibujar sin recargar.
+ * ==================================================================================
+ */
+
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import CampoTexto from "../../components/acceso/CampoTexto.jsx";

@@ -1,3 +1,24 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica clinicaApi.test.js?
+ *   R: Comprueba: lista servicios sin token y pide los desactivados solo con soloActivos=false;
+ *      obtenerServicio devuelve null ante un 404, como en modo local; si ms-clinica no responde, el
+ *      catálogo usa las semillas de EP2 (como el modo auto); crear un servicio sin conexión no usa
+ *      el respaldo: avisa el error; lista los nutricionistas de /api/nutricionistas; crearServicio
+ *      envía números (no texto) con el token del admin; un 409 del backend llega con el campo para
+ *      mostrarlo bajo el input; cambiarEstadoServicio usa PATCH /estado; sube la foto como
+ *      multipart (parte foto); al quitar la foto devuelve el nutricionista actualizado; con sesión
+ *      lo envía a ms-clinica; un visitante sin sesión que recibe 401 lo guarda en el navegador
+ *      (pendiente de integración); …
+ *
+ * [Catalina · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/services/clinicaApi.test.js
+ * ==================================================================================
+ */
+
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { cerrarSesion, iniciarSesion } from "../auth/auth.js";
 import * as contactosData from "../data/contactosData.js";

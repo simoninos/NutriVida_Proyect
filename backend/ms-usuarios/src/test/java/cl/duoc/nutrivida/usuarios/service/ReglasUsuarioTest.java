@@ -1,5 +1,20 @@
 package cl.duoc.nutrivida.usuarios.service;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · Pruebas] P: ¿Qué verifica ReglasUsuarioTest.java?
+ *   R: Comprueba: RUT válido: se guarda con puntos, guion y K mayúscula; RUT con dígito verificador
+ *      incorrecto o mal escrito → 400 en el campo rut; Teléfono y correo normalizados; búsqueda sin
+ *      tildes
+ *
+ * [Gabriel · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Prueba de repositorio o de lógica pura, sin servidor web. Comando (en la carpeta del
+ *      servicio): .\mvnw test -Dtest=ReglasUsuarioTest
+ * ==================================================================================
+ */
+
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 

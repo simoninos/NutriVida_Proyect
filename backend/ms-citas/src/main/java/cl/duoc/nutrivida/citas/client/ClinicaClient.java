@@ -1,5 +1,19 @@
 package cl.duoc.nutrivida.citas.client;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Para qué sirve este cliente entre microservicios?
+ *   R: Lo que ms-citas necesita de ms-clinica (Catalina): el horario de cada nutricionista y la
+ *      duración, el precio y la modalidad de cada servicio. ms-citas no guarda una copia de esos
+ *      datos, porque su dueño es ms-clinica (no hay claves foráneas entre esquemas, contrato §1).
+ *      Tres implementaciones, y ClinicaConfig elige una según NUTRIVIDA_CLINICA_MODO:  ClinicaHttp:
+ *      pide los datos por REST a ms-clinica ms-citas se comunica por REST con los otros
+ *      microservicios; si no responden, el error termina en 503.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.citas.dto.HorarioNutricionista;
 import cl.duoc.nutrivida.citas.dto.ServicioClinica;
 import java.util.List;

@@ -1,3 +1,19 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · Pruebas] P: ¿Qué verifica auth.test.js?
+ *   R: Comprueba: inicia sesión sin importar mayúsculas y guarda solo id, nombre, rol y
+ *      nutricionistaId; rechaza una clave incorrecta sin crear sesión; rechaza a un usuario
+ *      desactivado; cierra la sesión de un usuario que fue desactivado mientras navegaba; tieneRol
+ *      responde según la sesión y cerrarSesion la elimina; lleva a cada rol a su vista de inicio
+ *
+ * [Gabriel · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/auth/auth.test.js
+ * ==================================================================================
+ */
+
 import { describe, expect, it } from "vitest";
 import { cerrarSesion, iniciarSesion, obtenerSesion, rutaInicioPorRol, tieneRol } from "./auth.js";
 import { cambiarEstado } from "../data/usuariosData.js";

@@ -1,3 +1,16 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.2.4] P: ¿Qué funciones ofrece este service y a qué endpoints llama?
+ *   R: Funciones: listarUsuarios, obtenerUsuario, crearUsuario, actualizarUsuario, cambiarEstado,
+ *      cambiarRol, eliminarUsuario, registrarPaciente, cambiarClave. Endpoints: /api/auth/registro,
+ *      /api/usuarios, /api/usuarios/{id}, /api/usuarios/{id}/clave, /api/usuarios/{id}/estado,
+ *      /api/usuarios/{id}/rol. Todas pasan por apiFetch (http.js), que agrega el Bearer y convierte
+ *      los errores.
+ * ==================================================================================
+ */
+
 import * as usuariosData from "../data/usuariosData.js";
 import { obtenerSesion, refrescarSesion } from "../auth/auth.js";
 import { ErrorApi, errorConflicto, errorNoAutenticado, errorProhibido } from "../utils/errores.js";

@@ -1,5 +1,19 @@
 package cl.duoc.nutrivida.citas.client;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Para qué sirve este cliente entre microservicios?
+ *   R: ms-clinica simulado con las semillas de EP2 (frontend/src/data/semillas/nutricionistas.js y
+ *      servicios.js), los mismos datos que cargará database/03_clinica.sql. Se usa en las pruebas,
+ *      al correr ms-citas solo desde el IDE y como plan B si los endpoints de Catalina (C-31) se
+ *      atrasan (riesgo del roadmap). Si cambian las semillas de EP2, hay que cambiarlas aquí
+ *      también. ms-citas se comunica por REST con los otros microservicios; si no responden, el
+ *      error termina en 503.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.citas.dto.HorarioNutricionista;
 import cl.duoc.nutrivida.citas.dto.ServicioClinica;
 import java.time.LocalTime;

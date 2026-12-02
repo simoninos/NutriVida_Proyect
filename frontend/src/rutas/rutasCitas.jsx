@@ -1,3 +1,13 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.3.6] P: ¿Cómo se protegen estas rutas?
+ *   R: Cada página privada se envuelve en <RutaProtegida roles={[...]}>: sin sesión va a /login y
+ *      con otro rol vuelve al inicio. La seguridad real está en el backend.
+ * ==================================================================================
+ */
+
 import { Route } from "react-router-dom";
 import RutaProtegida from "../components/comunes/RutaProtegida.jsx";
 import SolicitarCita from "../pages/citas/SolicitarCita.jsx";

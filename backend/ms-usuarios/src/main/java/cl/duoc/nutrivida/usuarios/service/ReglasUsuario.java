@@ -1,5 +1,26 @@
 package cl.duoc.nutrivida.usuarios.service;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.1.2] P: ¿Qué reglas de cuenta hay aquí?
+ *   R: Normalizar el correo (minúsculas, sin espacios) y el RUT, validar el dígito verificador y la
+ *      fortaleza de la clave. Son lógica pura, así que se prueban sin base de datos.
+ *
+ * [Gabriel · IE3.1.2] P: ¿Qué lógica de negocio tiene esta clase?
+ *   R: Reglas puras de la cuenta, las mismas de validaciones.js y usuariosData.js de EP2: RUT con
+ *      dígito verificador, correo en minúsculas y teléfono con formato fijo. Se guardan
+ *      normalizados para que los UNIQUE de la base comparen bien. Métodos públicos:
+ *      digitoVerificador, normalizarRut, normalizarCorreo, normalizarTelefono, validarNacimiento,
+ *      sinTildes.
+ *
+ * [Gabriel · IE3.1.2] P: ¿Por qué los métodos son static?
+ *   R: Son lógica pura, sin base de datos ni Spring: se prueban directamente con JUnit sin levantar
+ *      nada.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.usuarios.exception.ApiException;
 import java.text.Normalizer;
 import java.time.LocalDate;

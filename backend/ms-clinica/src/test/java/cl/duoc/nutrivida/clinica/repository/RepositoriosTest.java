@@ -1,5 +1,20 @@
 package cl.duoc.nutrivida.clinica.repository;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica RepositoriosTest.java?
+ *   R: Comprueba: Semillas: 18 servicios, 4 nutricionistas, 2 fichas, 7 mediciones; Jornada de
+ *      NUT001: lunes, miércoles y viernes de 09:00 a 17:00; Plan vigente de U100: PA001; mediciones
+ *      en orden de fecha; Contador: el siguiente id de medición es M0008
+ *
+ * [Catalina · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Prueba de repositorio o de lógica pura, sin servidor web. Comando (en la carpeta del
+ *      servicio): .\mvnw test -Dtest=RepositoriosTest
+ * ==================================================================================
+ */
+
 import static org.assertj.core.api.Assertions.assertThat;
 
 import cl.duoc.nutrivida.clinica.model.Nutricionista;

@@ -1,5 +1,27 @@
 package cl.duoc.nutrivida.usuarios.controller;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · Pruebas] P: ¿Qué verifica ApiAuthTest.java?
+ *   R: Comprueba: Login: 200 con el JWT del contrato (sub, rol, nombre, nutricionistaId) y la
+ *      cuenta sin clave; Login: el algoritmo es HS256 con el secreto de desarrollo (contrato §3,
+ *      ver integracion-ep3.md §8.4); Login: el correo no distingue mayúsculas ni espacios; Login:
+ *      clave incorrecta o correo inexistente dan el mismo 401; Login: cuenta desactivada → 403 y
+ *      sin token; Login: campos vacíos → 400 con errores por campo; Registro: 201, PACIENTE activo
+ *      con U104, datos normalizados y luego puede iniciar sesión; Registro: no se puede elegir otro
+ *      rol (el campo rol se ignora); Registro: correo o RUT repetidos → 409 en el campo que choca;
+ *      Registro: RUT con dígito verificador incorrecto, clave débil o teléfono inválido → 400; /me:
+ *      con token devuelve la cuenta leída de la base; /me: cuenta desactivada después del login →
+ *      401 (el frontend cierra la sesión)
+ *
+ * [Gabriel · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Integración con MockMvc: levanta Spring y llama a los endpoints como lo haría el frontend.
+ *      Comando (en la carpeta del servicio): .\mvnw test -Dtest=ApiAuthTest
+ * ==================================================================================
+ */
+
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;

@@ -1,3 +1,13 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · IE3.2.4] P: ¿Qué contiene formato.js?
+ *   R: Funciones exportadas: formatearPrecio, aFechaLocal, formatearFechaLarga, formatearFecha,
+ *      formatearRut, formatearTelefono, aFechaIso, formatearPorcentaje, pluralizar.
+ * ==================================================================================
+ */
+
 const DIAS = ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"];
 const MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
 

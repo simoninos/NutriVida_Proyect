@@ -1,3 +1,19 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · Pruebas] P: ¿Qué verifica Registro.test.jsx?
+ *   R: Comprueba: con el formulario vacío muestra un error bajo cada campo y no crea la cuenta;
+ *      explica qué corregir cuando el RUT tiene mal el dígito verificador; crea el paciente, inicia
+ *      sesión y lleva a Mis citas con el mensaje de cuenta creada; avisa bajo el campo cuando el
+ *      correo ya está registrado
+ *
+ * [Gabriel · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/pages/acceso/Registro.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen } from "@testing-library/react";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import { describe, expect, it } from "vitest";

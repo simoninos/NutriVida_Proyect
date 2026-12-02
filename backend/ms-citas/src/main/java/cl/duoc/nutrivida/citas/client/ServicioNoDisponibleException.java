@@ -1,5 +1,19 @@
 package cl.duoc.nutrivida.citas.client;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Para qué sirve este cliente entre microservicios?
+ *   R: Otro microservicio (ms-clinica o ms-usuarios) no entregó un dato que ms-citas necesita. Sale
+ *      como 503 con el JSON común; el usuario ve un mensaje legible y el detalle técnico queda solo
+ *      en el log.  permiteRespaldo distingue dos casos:  true: el servicio no está (sin conexión,
+ *      tiempo agotado, 5xx) o aún no tiene el endpoint. En modo auto se pueden usar las semillas de
+ *      EP2. false: el servicio respon ms-citas se comunica por REST con los otros microservicios;
+ *      si no responden, el error termina en 503.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.citas.exception.ApiException;
 import org.springframework.http.HttpStatus;
 

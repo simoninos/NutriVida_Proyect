@@ -1,5 +1,32 @@
 package cl.duoc.nutrivida.clinica.controller;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.3] P: ¿Qué endpoints clínicos hay y quién los usa?
+ *   R: Ficha, mediciones y plan de cada paciente bajo /api/pacientes/{id}/... El NUTRICIONISTA a
+ *      cargo crea y modifica; el PACIENTE lee lo suyo (Mi progreso); el ADMIN ve todo. La propiedad
+ *      la revisa FichaService.
+ *
+ * [Catalina · IE3.2.3] P: ¿Qué endpoints expone y quién puede usar cada uno?
+ *   R: GET /api/pacientes  ·  hasAnyRole('NUTRICIONISTA','ADMIN') | GET /api/pacientes/{pacienteId}
+ *      ·  cualquier usuario con token (o público según SecurityConfig) | POST /api/pacientes  ·
+ *      hasRole('NUTRICIONISTA') | GET /api/pacientes/{pacienteId}/mediciones  ·  cualquier usuario
+ *      con token (o público según SecurityConfig) | POST /api/pacientes/{pacienteId}/mediciones  ·
+ *      hasRole('NUTRICIONISTA') | GET /api/pacientes/{pacienteId}/plan  ·  cualquier usuario con
+ *      token (o público según SecurityConfig) | PUT /api/pacientes/{pacienteId}/plan  ·
+ *      hasRole('NUTRICIONISTA')
+ *
+ * [Catalina · IE3.2.3] P: ¿Qué hace el controlador y qué NO debe hacer?
+ *   R: Pacientes de la clínica: ficha, mediciones y plan. El rol grueso va aquí; quién es dueño de
+ *      cada ficha (a cargo, el propio paciente) se revisa en FichaService con el usuario del token.
+ *      Recibe la petición, valida el cuerpo con @Valid, revisa el rol con @PreAuthorize y llama al
+ *      service. No tiene reglas de negocio ni habla con la base: eso es del service y del
+ *      repository. Swagger lee estas anotaciones (@Operation, @ApiResponse) para documentar.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.clinica.dto.FichaRespuesta;
 import cl.duoc.nutrivida.clinica.dto.FichaSolicitud;
 import cl.duoc.nutrivida.clinica.dto.MedicionRespuesta;

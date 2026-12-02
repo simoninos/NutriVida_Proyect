@@ -1,5 +1,18 @@
 package cl.duoc.nutrivida.citas.config;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.1.2] P: ¿Qué configura esta clase?
+ *   R: Elige la implementación de ClinicaClient (R6) con NUTRIVIDA_CLINICA_URL (en Docker,
+ *      http://ms-clinica:8083; vacía = semillas) y NUTRIVIDA_CLINICA_MODO (auto, http o simulado,
+ *      ver ModoCliente). Al arrancar deja en el log una línea "ms-clinica: modo …" que
+ *      scripts/verificar.ps1 revisa. Es una clase @Configuration: crea beans que Spring inyecta en
+ *      otras clases.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.citas.client.ClinicaClient;
 import cl.duoc.nutrivida.citas.client.ClinicaConRespaldo;
 import cl.duoc.nutrivida.citas.client.ClinicaHttp;

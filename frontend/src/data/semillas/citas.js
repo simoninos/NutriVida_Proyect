@@ -1,3 +1,12 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Qué contiene citas.js?
+ *   R: Funciones de apoyo.
+ * ==================================================================================
+ */
+
 function diaHabil(dias, n) {
   const d = new Date();
   d.setDate(d.getDate() + n);

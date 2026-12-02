@@ -1,5 +1,30 @@
 package cl.duoc.nutrivida.usuarios.controller;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · IE3.2.3] P: ¿Por qué /api/auth/** es público?
+ *   R: Porque para iniciar sesión o registrarse todavía no hay token. /me también está ahí, pero
+ *      AuthService.yo exige el token igual y responde 401 si falta o venció.
+ *
+ * [Gabriel · IE3.3.4] P: ¿Qué devuelve el login y qué guarda el frontend?
+ *   R: LoginRespuesta con el token y los datos del usuario (nunca el hash). El frontend guarda el
+ *      token en localStorage (tokenSesion) y lo manda como Bearer en cada petición.
+ *
+ * [Gabriel · IE3.2.3] P: ¿Qué endpoints expone y quién puede usar cada uno?
+ *   R: POST /api/auth/login  ·  cualquier usuario con token (o público según SecurityConfig) | POST
+ *      /api/auth/registro  ·  cualquier usuario con token (o público según SecurityConfig) | GET
+ *      /api/auth/me  ·  cualquier usuario con token (o público según SecurityConfig)
+ *
+ * [Gabriel · IE3.2.3] P: ¿Qué hace el controlador y qué NO debe hacer?
+ *   R: G-32. Login y registro son públicos (contrato §3); /me exige token. Recibe la petición,
+ *      valida el cuerpo con @Valid, revisa el rol con @PreAuthorize y llama al service. No tiene
+ *      reglas de negocio ni habla con la base: eso es del service y del repository. Swagger lee
+ *      estas anotaciones (@Operation, @ApiResponse) para documentar.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.usuarios.dto.LoginRespuesta;
 import cl.duoc.nutrivida.usuarios.dto.LoginSolicitud;
 import cl.duoc.nutrivida.usuarios.dto.RegistroSolicitud;

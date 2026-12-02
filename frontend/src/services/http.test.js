@@ -1,3 +1,20 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · Pruebas] P: ¿Qué verifica http.test.js?
+ *   R: Comprueba: las pruebas corren en modo local: VITE_API_MODE no está definido; envía el token
+ *      y el cuerpo como JSON; convierte el JSON de error común en un ErrorApi que la UI ya sabe
+ *      mostrar; ante un 401 con token cierra la sesión, borra el token y avisa a la app; sin
+ *      servidor responde un error legible; 204 da null; 404 en apiFetchONull da null; query omite
+ *      los filtros vacíos
+ *
+ * [Todos · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/services/http.test.js
+ * ==================================================================================
+ */
+
 import { afterEach, describe, expect, it, vi } from "vitest";
 import {
   EVENTO_SESION_EXPIRADA,

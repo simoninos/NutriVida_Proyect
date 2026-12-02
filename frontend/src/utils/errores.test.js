@@ -1,3 +1,19 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · Pruebas] P: ¿Qué verifica errores.test.js?
+ *   R: Comprueba: cada error lleva el código HTTP que devolverá el microservicio; aCuerpo arma el
+ *      mismo JSON que el GlobalExceptionHandler, también para un solo campo; desdeRespuesta
+ *      reconstruye el error que la UI ya sabe mostrar; 402 del pago rechazado y códigos
+ *      desconocidos conservan su número
+ *
+ * [Todos · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/utils/errores.test.js
+ * ==================================================================================
+ */
+
 import { describe, expect, it } from "vitest";
 import {
   ErrorApi,

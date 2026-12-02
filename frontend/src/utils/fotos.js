@@ -1,3 +1,14 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · IE3.2.4] P: ¿Qué contiene fotos.js?
+ *   R: Foto de perfil de los nutricionistas: reglas compartidas por el formulario y el service. En
+ *      EP3 las mismas reglas las aplica ms-clinica al recibir el multipart (415 y 413). Funciones
+ *      exportadas: validarArchivoFoto, iniciales, leerComoDataUrl, medidasReducidas, prepararFoto.
+ * ==================================================================================
+ */
+
 // Foto de perfil de los nutricionistas: reglas compartidas por el formulario y el service.
 // En EP3 las mismas reglas las aplica ms-clinica al recibir el multipart (415 y 413).
 

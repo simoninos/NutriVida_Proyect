@@ -1,5 +1,22 @@
 package cl.duoc.nutrivida.citas.controller;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.3] P: ¿Qué endpoints expone y quién puede usar cada uno?
+ *   R: GET /api/disponibilidad  ·  cualquier usuario con token (o público según SecurityConfig) |
+ *      GET /api/disponibilidad/proximas  ·  cualquier usuario con token (o público según
+ *      SecurityConfig)
+ *
+ * [Simón · IE3.2.3] P: ¿Qué hace el controlador y qué NO debe hacer?
+ *   R: Público (Forma D): el asistente de reserva y la agenda rápida del Inicio, sin sesión. Recibe
+ *      la petición, valida el cuerpo con @Valid, revisa el rol con @PreAuthorize y llama al
+ *      service. No tiene reglas de negocio ni habla con la base: eso es del service y del
+ *      repository. Swagger lee estas anotaciones (@Operation, @ApiResponse) para documentar.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.citas.dto.HoraLibre;
 import cl.duoc.nutrivida.citas.service.DisponibilidadService;
 import io.swagger.v3.oas.annotations.Operation;

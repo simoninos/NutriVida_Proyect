@@ -1,3 +1,25 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica Pago.test.jsx?
+ *   R: Comprueba: llama una vez a procesarPago con el monto del servicio y, si responde RECHAZADO,
+ *      navega a /citas/pago/error; con el pago aprobado crea la cita con su pagoId, borra la
+ *      reserva y va al éxito (RN-03, RN-22); muestra el aviso de pago simulado y el monto en el
+ *      botón (RN-21, RN-23); deshabilita el botón mientras procesa (RN-21); no llama al service si
+ *      la tarjeta no es válida y muestra el error del campo (RN-18); muestra bajo cada campo los
+ *      errores que devuelve el service; si la cita no se puede crear tras el pago, reembolsa y lo
+ *      explica (RN-08, RN-35); si además el reembolso falla, no dice que se reembolsó; no ofrece
+ *      pagar si la hora ya no está disponible (RN-10); sin una solicitud en curso ofrece ir a
+ *      solicitar una cita (RN-32)
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Simula servicios con
+ *      vi.mock y revisa las llamadas con toHaveBeenCalledWith. Comando (en frontend/): npx vitest
+ *      run src/pages/citas/Pago.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen } from "@testing-library/react";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";

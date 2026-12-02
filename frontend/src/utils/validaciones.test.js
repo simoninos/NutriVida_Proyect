@@ -1,3 +1,22 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · Pruebas] P: ¿Qué verifica validaciones.test.js?
+ *   R: Comprueba: acepta un RUT con dígito verificador correcto; rechaza un RUT con dígito
+ *      verificador incorrecto; acepta el RUT sin puntos ni guion y con K minúscula; rechaza claves
+ *      sin mayúscula, sin número o con menos de 8 caracteres; acepta ; validarRut pide el RUT y
+ *      revisa su formato; validarTelefono exige un celular chileno +56 9 y 8 dígitos; validarCorreo
+ *      rechaza correos sin @ o sin dominio; validarTexto exige letras y un largo razonable;
+ *      validarFechaNacimiento no acepta fechas futuras; validarConfirmacion compara ambas
+ *      contraseñas; validarRegistro devuelve solo los campos con error; …
+ *
+ * [Todos · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/utils/validaciones.test.js
+ * ==================================================================================
+ */
+
 import { describe, expect, it } from "vitest";
 import {
   calcularDigitoVerificador,

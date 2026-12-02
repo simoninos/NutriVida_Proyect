@@ -1,5 +1,20 @@
 package cl.duoc.nutrivida.citas.controller;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.3] P: ¿Qué endpoints expone y quién puede usar cada uno?
+ *   R: GET /api/pagos/{id}  ·  cualquier usuario con token (o público según SecurityConfig) | GET
+ *      /api/pagos  ·  hasRole('ADMIN')
+ *
+ * [Simón · IE3.2.3] P: ¿Qué hace el controlador y qué NO debe hacer?
+ *   R: Recibe la petición, valida el cuerpo con @Valid, revisa el rol con @PreAuthorize y llama al
+ *      service. No tiene reglas de negocio ni habla con la base: eso es del service y del
+ *      repository. Swagger lee estas anotaciones (@Operation, @ApiResponse) para documentar.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.citas.dto.PagoRespuesta;
 import cl.duoc.nutrivida.citas.service.PagoService;
 import io.swagger.v3.oas.annotations.Operation;

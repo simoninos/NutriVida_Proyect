@@ -1,5 +1,19 @@
 package cl.duoc.nutrivida.citas.client;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Para qué sirve este cliente entre microservicios?
+ *   R: Modo AUTO: pregunta siempre primero a ms-clinica, y solo si no está o aún no tiene el
+ *      endpoint usa las semillas de EP2. Así ms-citas funciona hoy, antes de C-31, y empieza a usar
+ *      los datos reales de Catalina apenas existan, sin cambiar nada.  Si ms-clinica responde pero
+ *      algo no calza con el contrato (401, JSON con otra forma), NO se usan las semillas: el error
+ *      sale como 503 para que se note y se c ms-citas se comunica por REST con los otros
+ *      microservicios; si no responden, el error termina en 503.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.citas.dto.HorarioNutricionista;
 import cl.duoc.nutrivida.citas.dto.ServicioClinica;
 import java.util.List;

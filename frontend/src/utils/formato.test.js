@@ -1,3 +1,18 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · Pruebas] P: ¿Qué verifica formato.test.js?
+ *   R: Comprueba: muestra el precio en pesos chilenos con punto de miles; dejan el RUT y el
+ *      teléfono con el formato de la clínica; dan fechas locales, porcentajes y plurales en
+ *      español; muestra la fecha completa en español
+ *
+ * [Todos · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/utils/formato.test.js
+ * ==================================================================================
+ */
+
 import { describe, expect, it } from "vitest";
 import {
   aFechaIso,

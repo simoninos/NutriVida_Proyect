@@ -1,3 +1,18 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica AdminCitaDetalle.test.jsx?
+ *   R: Comprueba: muestra los datos de la cita y el comprobante con los 4 últimos dígitos (RN-20,
+ *      RN-27); muestra el historial con quién hizo cada cambio (RN-04); avisa si la cita no existe
+ *      y ofrece volver
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/pages/citas/admin/AdminCitaDetalle.test.jsx
+ * ==================================================================================
+ */
+
 import { render, screen, within } from "@testing-library/react";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { beforeEach, describe, expect, it } from "vitest";

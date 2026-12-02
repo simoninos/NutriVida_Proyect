@@ -1,5 +1,27 @@
 package cl.duoc.nutrivida.citas.service;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica ReglasCitaTest.java?
+ *   R: Comprueba: S-T1: Daniela Morales un lunes da 10 bloques de 08:00 a 12:30; S-T1: Rodrigo
+ *      Sepúlveda un lunes no atiende y devuelve una lista vacía; Carolina Fuentes un lunes da 16
+ *      bloques hasta las 16:30; el sábado es 6 y el domingo es 0, como en EP2 y ms-clinica; una
+ *      jornada con medias horas (08:30 a 10:15) da los bloques que caben completos; una jornada más
+ *      corta que un bloque, o al revés, no da bloques; S-T2: permite PENDIENTE a CONFIRMADA y
+ *      bloquea ATENDIDA a CANCELADA; los estados finales no pasan a ningún otro y un estado nulo no
+ *      transiciona; la tabla completa: PENDIENTE y CONFIRMADA son los únicos que avanzan;
+ *      ocupaAgenda (RN-10): solo PENDIENTE y CONFIRMADA, justo los estados que aún pueden avanzar;
+ *      una cita de 50 min ocupa dos bloques y una de 20 min ocupa uno; un plan sin duración ocupa
+ *      un bloque; …
+ *
+ * [Simón · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Prueba de repositorio o de lógica pura, sin servidor web. Comando (en la carpeta del
+ *      servicio): .\mvnw test -Dtest=ReglasCitaTest
+ * ==================================================================================
+ */
+
 import static cl.duoc.nutrivida.citas.model.EstadoCita.ATENDIDA;
 import static cl.duoc.nutrivida.citas.model.EstadoCita.CANCELADA;
 import static cl.duoc.nutrivida.citas.model.EstadoCita.CONFIRMADA;

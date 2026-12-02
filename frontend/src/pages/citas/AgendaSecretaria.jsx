@@ -1,3 +1,20 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.2.4] P: ¿Cómo se actualiza la agenda después de confirmar una cita? (fue pregunta en la EP2)
+ *   R: El botón llama a cambiarEstado(id, "CONFIRMADA"), que hace PATCH a ms-citas. Al responder,
+ *      recargar() vuelve a pedir la lista con los mismos filtros y la guarda en el estado de React:
+ *      el componente se vuelve a dibujar sin F5. setAviso muestra el resultado.
+ *
+ * [Simón · IE3.2.4] P: ¿Qué hace AgendaSecretaria.jsx y de dónde saca los datos?
+ *   R: Usa los services: citasService, serviciosService, usuariosService. Estado de React
+ *      (useState): fecha, filtro, base, delDia, seleccionadaId, aviso, porConfirmar, reprogramando,
+ *      procesando. Al cambiar con su set…, React vuelve a dibujar sin recargar. useEffect carga los
+ *      datos al montar o cuando cambian sus dependencias.
+ * ==================================================================================
+ */
+
 import { useEffect, useState } from "react";
 import ChipEstado from "../../components/citas/ChipEstado.jsx";
 import GrillaAgenda from "../../components/citas/GrillaAgenda.jsx";

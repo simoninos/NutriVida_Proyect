@@ -1,3 +1,19 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.4] P: ¿Qué pasa si ms-clinica está apagado?
+ *   R: Después de la corrección: se muestra el error "El servicio no está disponible". Antes,
+ *      catalogoConRespaldo mostraba las semillas de la EP2, y eso es lo que el profesor pidió
+ *      eliminar.
+ *
+ * [Catalina · IE3.2.4] P: ¿Qué hace Servicios.jsx y de dónde saca los datos?
+ *   R: Usa los services: serviciosService. Estado de React (useState): servicios, texto. Al cambiar
+ *      con su set…, React vuelve a dibujar sin recargar. useEffect carga los datos al montar o
+ *      cuando cambian sus dependencias.
+ * ==================================================================================
+ */
+
 import { useEffect, useState } from "react";
 import { Link, NavLink, useParams } from "react-router-dom";
 import ServicioFila from "../../components/clinica/ServicioFila.jsx";

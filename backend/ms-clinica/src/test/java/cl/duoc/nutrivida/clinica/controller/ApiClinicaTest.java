@@ -1,5 +1,29 @@
 package cl.duoc.nutrivida.clinica.controller;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica ApiClinicaTest.java?
+ *   R: Comprueba: POST /api/servicios: el admin crea (código en mayúsculas) y se ve en el catálogo;
+ *      POST /api/servicios: 409 con código repetido y 400 con los mensajes de EP2; PATCH: edita
+ *      solo lo enviado; un plan pierde la duración (ajustarPorTipo); Desactivar: sale del catálogo
+ *      público; Foto: el propio nutricionista la sube, se ve en fotoUrl y se descarga; luego la
+ *      quita; Foto: 403 la de otro nutricionista, 415 si no es imagen, 413 sobre 2 MB; GET
+ *      /api/pacientes: el nutricionista ve los suyos; pedir los de otro es 403; el admin ve todos;
+ *      GET /api/pacientes/{id}: completa a cargo, al paciente y al admin; otro nutricionista solo
+ *      el dueño; POST /api/pacientes: crea a nombre del token; 403 a nombre de otro; 409 si ya
+ *      tiene; 400 sin datos; Mediciones: el nutricionista a cargo registra M0008 (redondeada a 1
+ *      decimal) y el paciente la ve; Mediciones: 403 si no está a cargo, 404 sin ficha, 400 fuera
+ *      de rango o futura; Plan: guardar sin id crea PA003 vigente desde hoy; con id lo corrige; el
+ *      paciente lo lee; …
+ *
+ * [Catalina · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Integración con MockMvc: levanta Spring y llama a los endpoints como lo haría el frontend.
+ *      Comando (en la carpeta del servicio): .\mvnw test -Dtest=ApiClinicaTest
+ * ==================================================================================
+ */
+
 import static cl.duoc.nutrivida.clinica.ApoyoApi.admin;
 import static cl.duoc.nutrivida.clinica.ApoyoApi.nutricionista;
 import static cl.duoc.nutrivida.clinica.ApoyoApi.paciente;

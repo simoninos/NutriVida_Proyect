@@ -1,3 +1,19 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica ComponentesCita.test.jsx?
+ *   R: Comprueba: muestra el estado con texto y con la clase de color de tema.css; marca el paso
+ *      actual con aria-current y los anteriores como completados; muestra servicio, nutricionista,
+ *      fecha, hora y el precio con formato; sin motivo no muestra esa fila; muestra cada cambio con
+ *      quién lo hizo y rotula la reprogramación; sin cambios dice cuándo se solicitó
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/components/citas/ComponentesCita.test.jsx
+ * ==================================================================================
+ */
+
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import ChipEstado from "./ChipEstado.jsx";

@@ -1,5 +1,20 @@
 package cl.duoc.nutrivida.citas.security;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica VerificadorCuentaTest.java?
+ *   R: Comprueba: activa y desconocida pueden entrar; desactivada no; dentro de los 30 s no vuelve
+ *      a preguntar; al cumplirse, sí, y ve el cambio; cada usuario tiene su propio recuerdo; si ms-
+ *      usuarios no responde, el error sube (503) y no se recuerda
+ *
+ * [Simón · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Unitaria: prueba la lógica sin levantar la base; las dependencias se simulan con Mockito.
+ *      Comando (en la carpeta del servicio): .\mvnw test -Dtest=VerificadorCuentaTest
+ * ==================================================================================
+ */
+
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.mockito.BDDMockito.given;

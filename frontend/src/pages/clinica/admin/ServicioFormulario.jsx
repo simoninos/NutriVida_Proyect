@@ -1,3 +1,14 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.4] P: ¿Qué hace ServicioFormulario.jsx y de dónde saca los datos?
+ *   R: Usa los services: serviciosService. Estado de React (useState): carga, pendiente,
+ *      procesando, error. Al cambiar con su set…, React vuelve a dibujar sin recargar. useEffect
+ *      carga los datos al montar o cuando cambian sus dependencias.
+ * ==================================================================================
+ */
+
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import ConfirmarDesactivacion from "../../../components/clinica/ConfirmarDesactivacion.jsx";

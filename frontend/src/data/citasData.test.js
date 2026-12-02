@@ -1,3 +1,23 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica citasData.test.js?
+ *   R: Comprueba: parte con las 5 citas de la semilla; devuelve null al buscar una cita que no
+ *      existe; crea la cita con id correlativo, en estado PENDIENTE y guardada en localStorage;
+ *      guarda solo los campos del modelo, con motivo limpio, historial vacío y fecha de creación;
+ *      exige paciente, nutricionista y servicio; exige fecha AAAA-MM-DD y hora HH:mm; no permite
+ *      tomar un horario ocupado por otra cita del mismo nutricionista; permite tomar el horario de
+ *      una cita cancelada; no acepta un historial inventado; confirma una cita pendiente y registra
+ *      el cambio en el historial; acumula el historial en cada cambio; rechaza una transición no
+ *      permitida y no guarda nada; …
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/data/citasData.test.js
+ * ==================================================================================
+ */
+
 import { describe, expect, it } from "vitest";
 import { actualizar, cambiarEstado, crear, listar, obtener, reprogramar } from "./citasData.js";
 

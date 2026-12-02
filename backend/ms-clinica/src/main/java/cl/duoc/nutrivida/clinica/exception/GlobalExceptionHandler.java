@@ -1,5 +1,18 @@
 package cl.duoc.nutrivida.clinica.exception;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · IE3.2.3] P: ¿Cómo se convierte un error en respuesta HTTP?
+ *   R: Único lugar donde se arma el JSON de error. También recibe los 401 y 403 de Spring Security
+ *      (ManejadorErroresSeguridad se los reenvía), así que todos los errores salen con el mismo
+ *      formato. Las excepciones de negocio llevan su código HTTP (400, 403, 404, 409) y
+ *      GlobalExceptionHandler las transforma en el JSON común: timestamp, status, error, mensaje y
+ *      ruta.
+ * ==================================================================================
+ */
+
 import jakarta.servlet.http.HttpServletRequest;
 import java.time.Instant;
 import java.util.LinkedHashMap;

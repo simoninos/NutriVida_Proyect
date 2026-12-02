@@ -1,5 +1,20 @@
 package cl.duoc.nutrivida.usuarios.security;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · Pruebas] P: ¿Qué verifica MatrizSeguridadTest.java?
+ *   R: Comprueba: El 401 del filtro sale con el formato común (aunque ningún controlador lo vio);
+ *      El 403 de @PreAuthorize sale con el formato común; JSON mal formado → 400 y método no
+ *      soportado → 405, ambos con el formato común
+ *
+ * [Gabriel · Pruebas] P: ¿Qué tipo de prueba es y cómo la corro?
+ *   R: Integración con MockMvc: levanta Spring y llama a los endpoints como lo haría el frontend.
+ *      Comando (en la carpeta del servicio): .\mvnw test -Dtest=MatrizSeguridadTest
+ * ==================================================================================
+ */
+
 import static org.hamcrest.Matchers.matchesPattern;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.request;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;

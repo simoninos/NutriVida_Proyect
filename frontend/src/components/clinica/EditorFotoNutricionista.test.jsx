@@ -1,3 +1,19 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica EditorFotoNutricionista.test.jsx?
+ *   R: Comprueba: sin foto muestra las iniciales y no deja guardar hasta elegir un archivo; avisa
+ *      si el archivo no es una imagen permitida, sin llamar al service; guarda la foto elegida y
+ *      avisa al padre con el nutricionista actualizado; muestra el error del service si no tiene
+ *      permiso (otro nutricionista)
+ *
+ * [Catalina · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/components/clinica/EditorFotoNutricionista.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import EditorFotoNutricionista from "./EditorFotoNutricionista.jsx";

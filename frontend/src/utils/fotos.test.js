@@ -1,3 +1,17 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Todos · Pruebas] P: ¿Qué verifica fotos.test.js?
+ *   R: Comprueba: acepta JPG, PNG y WebP de hasta 2 MB; reduce sin agrandar y saca las iniciales
+ *      sin la inicial del segundo apellido; sin canvas (jsdom) guarda la imagen como data:
+ *
+ * [Todos · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/utils/fotos.test.js
+ * ==================================================================================
+ */
+
 import { describe, expect, it } from "vitest";
 import { iniciales, medidasReducidas, prepararFoto, validarArchivoFoto } from "./fotos.js";
 

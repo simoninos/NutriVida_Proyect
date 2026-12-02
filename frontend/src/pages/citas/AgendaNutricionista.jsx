@@ -1,3 +1,19 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.3.6] P: ¿Por qué el nutricionista solo ve sus citas?
+ *   R: Porque GET /api/citas/agenda usa el nutricionistaId del TOKEN, no uno enviado por el
+ *      frontend: aunque alguien cambie la petición, el backend solo devuelve su agenda.
+ *
+ * [Simón · IE3.2.4] P: ¿Qué hace AgendaNutricionista.jsx y de dónde saca los datos?
+ *   R: Usa los services: citasService, serviciosService, usuariosService. Estado de React
+ *      (useState): vista, fecha, base, cargadas, aviso, porConfirmar, procesando. Al cambiar con su
+ *      set…, React vuelve a dibujar sin recargar. useEffect carga los datos al montar o cuando
+ *      cambian sus dependencias.
+ * ==================================================================================
+ */
+
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import ChipEstado from "../../components/citas/ChipEstado.jsx";

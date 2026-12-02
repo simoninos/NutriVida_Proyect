@@ -1,5 +1,17 @@
 package cl.duoc.nutrivida.citas.config;
 
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · IE3.1.2] P: ¿Qué configura esta clase?
+ *   R: Elige el cliente de ms-usuarios (R8) con NUTRIVIDA_USUARIOS_URL (en Docker, http://ms-
+ *      usuarios:8081; vacía = semillas) y NUTRIVIDA_USUARIOS_MODO (auto, http o simulado). También
+ *      define el reloj de la clínica: los services leen "ahora" de aquí, así las pruebas pueden
+ *      fijar la fecha. Es una clase @Configuration: crea beans que Spring inyecta en otras clases.
+ * ==================================================================================
+ */
+
 import cl.duoc.nutrivida.citas.client.ModoCliente;
 import cl.duoc.nutrivida.citas.client.UsuariosClient;
 import cl.duoc.nutrivida.citas.client.UsuariosConRespaldo;

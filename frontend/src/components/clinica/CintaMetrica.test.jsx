@@ -1,3 +1,16 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Catalina · Pruebas] P: ¿Qué verifica CintaMetrica.test.jsx?
+ *   R: Comprueba: dibuja una marca por día, más larga los lunes y con el mes en cada día 1
+ *
+ * [Catalina · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/components/clinica/CintaMetrica.test.jsx
+ * ==================================================================================
+ */
+
 import { render } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import CintaMetrica from "./CintaMetrica.jsx";

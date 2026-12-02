@@ -1,3 +1,22 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica SolicitarCita.test.jsx?
+ *   R: Comprueba: parte en el paso 1, sin talleres, y no avanza hasta elegir un servicio (RN-15,
+ *      RN-17); con ?servicio y ?nutricionista salta al paso 3 (RN-17); ignora un servicio de la URL
+ *      que no se agenda aquí, con un aviso (RN-15); deshabilita la teleconsulta sin una atención
+ *      presencial previa (RN-16); habilita la teleconsulta a quien ya tuvo una atención presencial
+ *      (RN-16); rechaza una fecha pasada (RN-13); deshabilita las horas ocupadas por otra cita
+ *      (RN-10); recorre fecha, hora y motivo, y va al pago con la reserva guardada (RN-14, RN-17);
+ *      al recargar (F5) retoma la reserva guardada en el mismo paso (RN-17)
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/pages/citas/SolicitarCita.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen } from "@testing-library/react";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { afterEach, describe, expect, it } from "vitest";

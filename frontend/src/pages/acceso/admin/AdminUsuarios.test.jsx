@@ -1,3 +1,20 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Gabriel · Pruebas] P: ¿Qué verifica AdminUsuarios.test.jsx?
+ *   R: Comprueba: desactiva un usuario solo después de confirmar en el diálogo; no deja desactivar
+ *      la cuenta de quien tiene la sesión; pide al servicio los usuarios según los filtros; sin
+ *      resultados ofrece limpiar los filtros; G-33: el botón Eliminar aparece solo en cuentas
+ *      desactivadas y pide confirmación
+ *
+ * [Gabriel · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Simula servicios con
+ *      vi.mock y revisa las llamadas con toHaveBeenCalledWith. Comando (en frontend/): npx vitest
+ *      run src/pages/acceso/admin/AdminUsuarios.test.jsx
+ * ==================================================================================
+ */
+
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";

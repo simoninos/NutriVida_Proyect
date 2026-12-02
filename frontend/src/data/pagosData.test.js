@@ -1,3 +1,21 @@
+/*
+ * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
+ * Copia de estudio de Simón. No subir al repositorio del grupo.
+ *
+ * [Simón · Pruebas] P: ¿Qué verifica pagosData.test.js?
+ *   R: Comprueba: parte con los 5 pagos de la semilla; crea el pago con id correlativo, sin cita
+ *      aún, y lo deja guardado en localStorage; guarda solo los 4 últimos dígitos aunque reciba el
+ *      número completo; guarda un pago rechazado como rechazado, con su motivo; rechaza un estado
+ *      que no es de pago; enlaza el pago con su cita una sola vez; marca un pago como reembolsado
+ *      sin cambiar su id, monto ni tarjeta; no acepta un estado inválido al actualizar ni un pago
+ *      inexistente
+ *
+ * [Simón · Pruebas] P: ¿Cómo la corro y qué herramientas usa?
+ *   R: Vitest + React Testing Library (render, screen, userEvent) sobre jsdom. Comando (en
+ *      frontend/): npx vitest run src/data/pagosData.test.js
+ * ==================================================================================
+ */
+
 import { describe, expect, it } from "vitest";
 import { actualizar, crear, listar, obtener } from "./pagosData.js";
 
