@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica clinica.test.js?
  *   R: Comprueba: calcularImc(72.4, 170) da 25.1 y clasificarImc(25.1) da Sobrepeso; con tipo PLAN
  *      y texto ; sin filtros devuelve los 18 servicios; clasifica el IMC con los cortes de la OMS y

@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · Pruebas] P: ¿Qué verifica FormUsuario.test.jsx?
  *   R: Comprueba: al crear no llama a onGuardar si faltan datos y pide la clave temporal; muestra
  *      el nutricionista vinculado solo con el rol nutricionista y bloquea los ya vinculados; al

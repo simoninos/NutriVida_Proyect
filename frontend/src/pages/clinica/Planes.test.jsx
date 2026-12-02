@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica Planes.test.jsx?
  *   R: Comprueba: muestra los 6 planes con su precio y Contratar plan hacia el asistente de citas;
  *      lista qué incluye un plan cuando su descripción lo detalla; un plan desactivado no aparece

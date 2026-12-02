@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Qué queda en este archivo si las reglas ya están en ms-citas?
  *   R: Funciones de presentación y avisos tempranos (por ejemplo necesitaRecordatorio o la regla de
  *      24 h para avisar antes). La regla que manda es la del backend.

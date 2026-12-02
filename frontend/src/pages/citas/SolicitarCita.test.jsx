@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica SolicitarCita.test.jsx?
  *   R: Comprueba: parte en el paso 1, sin talleres, y no avanza hasta elegir un servicio (RN-15,
  *      RN-17); con ?servicio y ?nutricionista salta al paso 3 (RN-17); ignora un servicio de la URL

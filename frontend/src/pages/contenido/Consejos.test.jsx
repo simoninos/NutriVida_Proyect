@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · Pruebas] P: ¿Qué verifica Consejos.test.jsx?
  *   R: Comprueba: lista los consejos del más reciente al más antiguo con su autor y enlace al
  *      detalle

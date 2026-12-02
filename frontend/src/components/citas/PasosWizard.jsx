@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Qué hace PasosWizard.jsx y de dónde saca los datos?
  *   R: RN-17: muestra en qué paso va el asistente. Solo dibuja: el paso actual lo decide el padre.
  *      pasos: lista de títulos. pasoActual: número desde 1.

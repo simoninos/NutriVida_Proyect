@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.security;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · Pruebas] P: ¿Qué verifica MatrizSeguridadTest.java?
  *   R: Comprueba: El 401 del filtro sale con el formato común (aunque ningún controlador lo vio);
  *      El 403 de @PreAuthorize sale con el formato común; JSON mal formado → 400 y método no

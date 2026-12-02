@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.security;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.3.4] P: ¿En qué se diferencia de la configuración de ms-citas?
  *   R: La estructura es la misma (STATELESS, JwtFiltro, @PreAuthorize), pero aquí son públicos
  *      /api/auth/** y el GET de artículos. ms-usuarios es el único que FIRMA tokens; los otros dos

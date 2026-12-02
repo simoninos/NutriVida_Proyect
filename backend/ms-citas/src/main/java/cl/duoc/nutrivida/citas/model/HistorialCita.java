@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.model;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.1.2] P: ¿Qué representa esta entidad en la base?
  *   R: RN-04: una entrada del historial de una cita. En el JSON se llama { fecha, de, a, por },
  *      como en EP2; en la tabla, estado_anterior, estado_nuevo y usuario_id. Se crea solo con

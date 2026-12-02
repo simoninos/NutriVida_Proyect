@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica Pago.test.jsx?
  *   R: Comprueba: llama una vez a procesarPago con el monto del servicio y, si responde RECHAZADO,
  *      navega a /citas/pago/error; con el pago aprobado crea la cita con su pagoId, borra la

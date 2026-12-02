@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.model;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.1.2] P: ¿Por qué la medición no guarda el IMC?
  *   R: Porque es un dato derivado (peso / talla²). Guardarlo rompería la 3FN y podría quedar
  *      inconsistente si se corrige el peso. Se calcula al mostrarlo (utils/clinica.js en el

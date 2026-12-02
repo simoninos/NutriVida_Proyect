@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.controller;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica SeguridadClinicaTest.java?
  *   R: Comprueba: 401: sin token, token vencido y firma inválida, cada uno con su mensaje; 403 de
  *      @PreAuthorize: JSON común con el mensaje genérico; Swagger: público, con el esquema bearer

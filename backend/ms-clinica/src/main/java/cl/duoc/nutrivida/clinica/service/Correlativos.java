@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.1.2] P: ¿Qué lógica de negocio tiene esta clase?
  *   R: IDs con el formato de EP2. Se llama dentro de la transacción del service que guarda: si esa
  *      transacción falla, el número tampoco se consume. Calcular MAX(id) + 1 chocaría con dos

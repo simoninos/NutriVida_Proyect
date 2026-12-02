@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica fichasData.test.js?
  *   R: Comprueba: lista solo las fichas del nutricionista indicado; crea la ficha de una paciente
  *      nueva y no permite duplicarla; registra una medición válida con id correlativo y rechaza una

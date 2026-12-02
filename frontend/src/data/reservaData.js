@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · IE3.2.4] P: ¿Qué contiene reservaData.js?
  *   R: RN-17: la reserva en curso (pasos del asistente) vive en sessionStorage con la clave
  *      nv_reserva. Es de esa pestaña: sobrevive a F5 y al ir al pago, y desaparece al cerrar la

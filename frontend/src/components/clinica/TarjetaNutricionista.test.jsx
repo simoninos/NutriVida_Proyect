@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica TarjetaNutricionista.test.jsx?
  *   R: Comprueba: muestra especialidad, días y horario recibidos por props y agenda con su id;
  *      muestra la foto cuando el nutricionista tiene una y las iniciales cuando no

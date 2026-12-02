@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.model;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.1.2] P: ¿Qué representa esta entidad en la base?
  *   R: Candado de la agenda de un nutricionista en un día (contrato §5, RN-10). No guarda datos: la
  *      fila existe para bloquearla. AgendaDiaRepository.bloquear la crea o la toma con un bloqueo

@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · IE3.3.6] P: ¿Cómo está organizado el enrutamiento?
  *   R: App.jsx junta las rutas de cada módulo (rutas/rutasAcceso, rutasCitas y rutasClinica) dentro
  *      de LayoutPrincipal. Todo /admin va envuelto una sola vez en <RutaProtegida

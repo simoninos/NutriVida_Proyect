@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · IE3.3.6] P: ¿Cómo se restringen las páginas por rol?
  *   R: Cada ruta privada en App.jsx va envuelta en <RutaProtegida roles={[...]}>. Sin sesión:
  *      <Navigate to="/login"> guardando la ruta de origen. Con un rol que no corresponde: vuelve al

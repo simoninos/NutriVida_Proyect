@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.security;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · IE3.3.4] P: ¿Qué significa STATELESS?
  *   R: Que el servidor no guarda sesiones en memoria: cada petición trae su JWT y el filtro lo
  *      valida. La sesión vive en el navegador (localStorage). Por eso cualquier microservicio puede

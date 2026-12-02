@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.client;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica UsuariosClientesTest.java?
  *   R: Comprueba: 200 con activo true o false, reenviando el token del usuario; 401 o 404 del
  *      usuario: ms-usuarios no reconoce la cuenta, queda desactivada; 404 de ruta (endpoint aún no

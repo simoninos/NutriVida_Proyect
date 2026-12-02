@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.repository;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica CitaRepositoryTest.java?
  *   R: Comprueba: guarda una cita con su pago y la encuentra por el pago; RN-35: la base rechaza
  *      una segunda cita con el mismo pago; RN-04: el historial guarda de, a y por, en orden; §6.1:

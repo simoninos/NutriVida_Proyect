@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.controller;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.2.3] P: ¿Cuál es el CRUD de usuarios que se mostró en Swagger?
  *   R: POST /api/usuarios (201), GET /api/usuarios (personal de la clínica) y /{id} (200), PATCH
  *      /{id} (200), PATCH /{id}/estado para activar o desactivar, PATCH /{id}/rol y DELETE /{id}

@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica citasData.test.js?
  *   R: Comprueba: parte con las 5 citas de la semilla; devuelve null al buscar una cita que no
  *      existe; crea la cita con id correlativo, en estado PENDIENTE y guardada en localStorage;

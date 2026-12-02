@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Para qué es este hook?
  *   R: Pide GET /api/disponibilidad cada vez que cambian el nutricionista o la fecha, maneja el
  *      estado de carga y de error, y descarta respuestas viejas si el usuario cambia de día rápido.

@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica FormContacto.test.jsx?
  *   R: Comprueba: con un mensaje muy corto muestra el error y no llama a onEnviar; con datos
  *      válidos llama a onEnviar una vez, confirma y limpia el formulario

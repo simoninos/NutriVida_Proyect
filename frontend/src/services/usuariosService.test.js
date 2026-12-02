@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · Pruebas] P: ¿Qué verifica usuariosService.test.js?
  *   R: Comprueba: nunca devuelve la clave de los usuarios; rechaza registrar un paciente con un
  *      correo que ya existe; no permite que el administrador se desactive ni cambie su propio rol;

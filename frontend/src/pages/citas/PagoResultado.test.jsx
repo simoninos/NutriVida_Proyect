@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica PagoResultado.test.jsx?
  *   R: Comprueba: muestra la solicitud enviada con su estado y los 4 últimos dígitos del pago; no
  *      muestra la cita de otro paciente; muestra el motivo y permite reintentar con otra tarjeta

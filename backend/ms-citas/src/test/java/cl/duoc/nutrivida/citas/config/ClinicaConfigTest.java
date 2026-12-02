@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.config;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica ClinicaConfigTest.java?
  *   R: Comprueba: auto con URL (Docker): ms-clinica con las semillas de respaldo; http con URL:
  *      solo ms-clinica; simulado: solo las semillas, aunque haya URL; sin URL (IDE, pruebas): las

@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica GrillaAgenda.test.jsx?
  *   R: Comprueba: en el móvil muestra una pestaña por nutricionista y avisa si no atiende ese día;
  *      un clic en una cita avisa su id con onSeleccionar

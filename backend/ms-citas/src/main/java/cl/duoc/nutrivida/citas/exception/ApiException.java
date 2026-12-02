@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.exception;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.3] P: ¿Cómo se convierte un error en respuesta HTTP?
  *   R: Error de negocio con su código HTTP. Los services lanzan esta excepción y
  *      GlobalExceptionHandler la convierte en ErrorRespuesta. Así ningún controlador arma errores a

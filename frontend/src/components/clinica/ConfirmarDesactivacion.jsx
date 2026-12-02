@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.2.4] P: ¿Qué hace ConfirmarDesactivacion.jsx y de dónde saca los datos?
  *   R: useEffect carga los datos al montar o cuando cambian sus dependencias.
  * ==================================================================================

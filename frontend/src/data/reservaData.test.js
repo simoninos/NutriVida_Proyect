@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · Pruebas] P: ¿Qué verifica reservaData.test.js?
  *   R: Comprueba: guarda la reserva en sessionStorage y la devuelve al mismo paciente; no entrega
  *      la reserva de otro paciente; descarta campos desconocidos y contenido dañado; borrarReserva

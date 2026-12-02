@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.2.4] P: ¿Qué hace CampoTexto.jsx y de dónde saca los datos?
  *   R: Componente de interfaz.
  * ==================================================================================

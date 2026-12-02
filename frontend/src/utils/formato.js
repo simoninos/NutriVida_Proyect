@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · IE3.2.4] P: ¿Qué contiene formato.js?
  *   R: Funciones exportadas: formatearPrecio, aFechaLocal, formatearFechaLarga, formatearFecha,
  *      formatearRut, formatearTelefono, aFechaIso, formatearPorcentaje, pluralizar.

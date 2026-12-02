@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica CintaMetrica.test.jsx?
  *   R: Comprueba: dibuja una marca por día, más larga los lunes y con el mes en cada día 1
  *

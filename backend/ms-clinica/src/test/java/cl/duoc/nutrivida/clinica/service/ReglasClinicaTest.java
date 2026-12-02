@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica ReglasClinicaTest.java?
  *   R: Comprueba: C-T4: validarMedicion devuelve los errores por campo y acepta una medición
  *      válida; Bordes de la medición: 2 y 300 kg pasan; hoy pasa; validarContacto exige nombre,

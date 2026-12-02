@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.1.2] P: ¿Qué lógica de negocio tiene esta clase?
  *   R: Consejos nutricionales (RF-ACC-09): solo lectura, como en EP2. Métodos públicos: listar,
  *      obtener. Con @Transactional: listar, obtener (todo o nada en MySQL).

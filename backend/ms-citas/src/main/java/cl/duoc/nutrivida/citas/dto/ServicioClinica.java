@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.dto;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.3] P: ¿Por qué existe este DTO y qué valida?
  *   R: Un servicio del catálogo, tal como lo entrega ms-clinica (GET /api/servicios). Son los
  *      mismos campos que serviciosSemilla de EP2; ms-citas usa solo estos y no lee el resto

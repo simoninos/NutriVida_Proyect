@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.2.4] P: ¿Qué hace MiProgreso.jsx y de dónde saca los datos?
  *   R: Usa los services: citasService, fichasService, serviciosService. Estado de React (useState):
  *      indicador, datos. Al cambiar con su set…, React vuelve a dibujar sin recargar. useEffect

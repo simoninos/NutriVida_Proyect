@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Qué contiene pagos.js?
  *   R: RN-18 y RN-19: validaciones y simulación del pago. Las validaciones devuelven "" si el dato
  *      es válido o el mensaje de error, como validarClave. Funciones exportadas: soloDigitos,

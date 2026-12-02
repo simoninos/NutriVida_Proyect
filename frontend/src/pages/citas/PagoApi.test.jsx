@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica PagoApi.test.jsx?
  *   R: Comprueba: una sola llamada con la reserva y la tarjeta; aprobada → éxito y borra la
  *      reserva; 402 → pantalla de pago rechazado con el motivo del backend; la reserva se conserva;

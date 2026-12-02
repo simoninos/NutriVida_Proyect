@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.1.2] P: ¿Qué reglas de cuenta hay aquí?
  *   R: Normalizar el correo (minúsculas, sin espacios) y el RUT, validar el dígito verificador y la
  *      fortaleza de la clave. Son lógica pura, así que se prueban sin base de datos.

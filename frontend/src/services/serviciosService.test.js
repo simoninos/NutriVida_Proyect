@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica serviciosService.test.js?
  *   R: Comprueba: por defecto entrega solo servicios activos, como los necesita el asistente de
  *      citas; entrega los 4 nutricionistas con su horario y busca por id; guarda los mensajes de

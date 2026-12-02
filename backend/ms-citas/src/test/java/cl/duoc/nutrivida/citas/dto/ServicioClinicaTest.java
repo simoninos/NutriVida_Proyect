@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.dto;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica ServicioClinicaTest.java?
  *   R: Comprueba: activo: true o ausente cuenta como activo; solo false lo desactiva
  *

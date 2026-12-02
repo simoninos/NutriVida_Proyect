@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · Pruebas] P: ¿Qué verifica Footer.test.jsx?
  *   R: Comprueba: muestra dirección, horario, teléfono y los enlaces del sitio
  *

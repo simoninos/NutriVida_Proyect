@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · Pruebas] P: ¿Qué verifica AuthServiceTest.java?
  *   R: Comprueba: Credenciales correctas: busca por correo normalizado y firma con los claims del
  *      contrato; Clave incorrecta: 401 y no se emite token; Cuenta desactivada: 403 aunque la clave

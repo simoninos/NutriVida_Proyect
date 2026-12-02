@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.controller;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica CatalogoTest.java?
  *   R: Comprueba: GET /api/servicios sin token: los 18 de EP2, en lista y con los campos de ms-
  *      citas; Filtros de EP2: por tipo y por texto sin tildes; soloActivos=false también es

@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · IE3.2.4] P: ¿Para qué sirve el proxy de Vite?
  *   R: En desarrollo, redirige /api/citas a localhost:8082, /api/usuarios a 8081, etc. Para el
  *      navegador todo viene de localhost:5173, así que no hay CORS. Replica las mismas rutas que

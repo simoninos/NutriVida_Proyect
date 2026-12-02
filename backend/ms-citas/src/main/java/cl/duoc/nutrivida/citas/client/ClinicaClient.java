@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.client;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Para qué sirve este cliente entre microservicios?
  *   R: Lo que ms-citas necesita de ms-clinica (Catalina): el horario de cada nutricionista y la
  *      duración, el precio y la modalidad de cada servicio. ms-citas no guarda una copia de esos

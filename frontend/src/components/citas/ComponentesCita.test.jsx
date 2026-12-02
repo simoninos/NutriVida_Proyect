@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica ComponentesCita.test.jsx?
  *   R: Comprueba: muestra el estado con texto y con la clase de color de tema.css; marca el paso
  *      actual con aria-current y los anteriores como completados; muestra servicio, nutricionista,

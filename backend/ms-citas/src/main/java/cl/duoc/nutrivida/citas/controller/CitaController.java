@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.controller;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.3] P: Explica PATCH /api/citas/{id}/estado: método, entrada, respuesta y errores.
  *   R: PATCH porque cambia un solo campo. Entrada: id en la ruta (@PathVariable) y
  *      {"estado":"CANCELADA"} validado con @Valid. 200 con la cita; 401 sin token; 403 si no es

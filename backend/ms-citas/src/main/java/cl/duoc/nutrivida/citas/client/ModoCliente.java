@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.client;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Para qué sirve este cliente entre microservicios?
  *   R: Cómo obtiene ms-citas los datos de otro microservicio (NUTRIVIDA_CLINICA_MODO y
  *      NUTRIVIDA_USUARIOS_MODO):  AUTO: el microservicio y, si no responde o aún no tiene el

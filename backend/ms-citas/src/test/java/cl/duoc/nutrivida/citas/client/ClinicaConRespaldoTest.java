@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.client;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica ClinicaConRespaldoTest.java?
  *   R: Comprueba: si ms-clinica responde, sus datos mandan (no las semillas); si ms-clinica no
  *      está, usa las semillas de EP2, y vuelve a ms-clinica cuando responde; un error de contrato

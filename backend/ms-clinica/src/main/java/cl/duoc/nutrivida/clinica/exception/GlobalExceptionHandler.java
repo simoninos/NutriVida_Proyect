@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.exception;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.2.3] P: ¿Cómo se convierte un error en respuesta HTTP?
  *   R: Único lugar donde se arma el JSON de error. También recibe los 401 y 403 de Spring Security
  *      (ManejadorErroresSeguridad se los reenvía), así que todos los errores salen con el mismo

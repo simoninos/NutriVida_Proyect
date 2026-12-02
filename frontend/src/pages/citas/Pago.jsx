@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.1.2] P: ¿Qué se guarda de la tarjeta?
  *   R: Solo los 4 últimos dígitos (ReglasPago.ultimos4). El número completo nunca se guarda ni se
  *      devuelve. Riesgo si se guardara: robo de datos de pago y violación de PCI-DSS.

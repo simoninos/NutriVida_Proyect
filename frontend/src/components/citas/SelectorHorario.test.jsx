@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica SelectorHorario.test.jsx?
  *   R: Comprueba: deshabilita los horarios ocupados y deja elegibles los libres; un clic en una
  *      hora libre llama a onSeleccionar con esa hora; un clic en una hora ocupada no llama a

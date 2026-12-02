@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.config;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica UsuariosConfigTest.java?
  *   R: Comprueba: sin URL, o en modo simulado, se usan las semillas de EP2; con URL: auto = ms-
  *      usuarios con respaldo; http = solo ms-usuarios; modo http sin URL, o un modo desconocido,

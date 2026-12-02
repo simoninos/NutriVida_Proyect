@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica Inicio.test.jsx?
  *   R: Comprueba: Ver horas disponibles arma la URL del contrato con el servicio y el
  *      nutricionista; sin elegir nada lleva al asistente sin parámetros; muestra las próximas horas

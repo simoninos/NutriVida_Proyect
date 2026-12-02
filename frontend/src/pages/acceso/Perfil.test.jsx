@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · Pruebas] P: ¿Qué verifica Perfil.test.jsx?
  *   R: Comprueba: guarda los datos, los mantiene y la barra superior muestra el nombre nuevo;
  *      cambia la contraseña solo con la actual correcta y luego limpia el formulario

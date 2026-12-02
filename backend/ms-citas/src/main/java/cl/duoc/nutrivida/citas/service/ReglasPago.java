@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.1.2] P: ¿Cómo se simula el pago?
  *   R: validarPago revisa el formato, el vencimiento y el CVV de la tarjeta. simularPago decide por
  *      el número: 4000 0000 0000 0002 se rechaza y cualquier otra tarjeta válida, como la 4242, se

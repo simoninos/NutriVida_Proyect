@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica EditorFotoNutricionista.test.jsx?
  *   R: Comprueba: sin foto muestra las iniciales y no deja guardar hasta elegir un archivo; avisa
  *      si el archivo no es una imagen permitida, sin llamar al service; guarda la foto elegida y

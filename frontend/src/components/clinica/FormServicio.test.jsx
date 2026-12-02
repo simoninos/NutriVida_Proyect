@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica FormServicio.test.jsx?
  *   R: Comprueba: un plan no pide duración y solo los talleres piden cupo; con precio 0 y taller
  *      sin cupo muestra los errores y no llama a onGuardar; con datos válidos llama a onGuardar una

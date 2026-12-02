@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.dto;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.3] P: ¿Por qué existe este DTO y qué valida?
  *   R: Jornada de un nutricionista, tal como la entrega ms-clinica (GET /api/nutricionistas). Del
  *      JSON solo se leen estos cuatro campos; nombre, especialidad, fotoUrl… se ignoran. dias usa

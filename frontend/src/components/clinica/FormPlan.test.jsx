@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica FormPlan.test.jsx?
  *   R: Comprueba: con kcal fuera de rango y una comida vacía muestra los errores y no llama a
  *      onGuardar; parte del plan vigente y guarda las 5 comidas, las kcal y las indicaciones

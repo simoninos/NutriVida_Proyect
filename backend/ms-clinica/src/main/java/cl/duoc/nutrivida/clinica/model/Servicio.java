@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.model;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.1.2] P: ¿Qué representa esta entidad en la base?
  *   R: Servicio del catálogo (tabla servicio de database/03_clinica.sql). No se borra: se
  *      desactiva, porque ms-citas guarda el código en cada cita. Entidad JPA de la tabla servicio,

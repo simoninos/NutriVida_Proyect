@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica pagosService.test.js?
  *   R: Comprueba: aprueba la tarjeta de prueba y guarda el pago sin el número completo; rechaza la
  *      tarjeta 4000 0000 0000 0002 y también registra el intento; con datos inválidos lanza un

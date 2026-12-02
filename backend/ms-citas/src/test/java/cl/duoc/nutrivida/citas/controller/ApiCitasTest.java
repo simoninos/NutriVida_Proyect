@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.controller;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica ApiCitasTest.java?
  *   R: Comprueba: POST /api/citas: crea el pago APROBADO y la cita PENDIENTE en una transacción; la
  *      misma hora dos veces: la segunda es 409 en 'hora' y no se cobra; tarjeta rechazada: 402, el

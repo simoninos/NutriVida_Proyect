@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · Pruebas] P: ¿Qué verifica RutaProtegida.test.jsx?
  *   R: Comprueba: sin sesión redirige a /login recordando la ruta de origen; con el rol permitido
  *      muestra el contenido protegido; con otro rol no muestra el contenido y vuelve al inicio con

@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · Pruebas] P: ¿Qué verifica ReglasUsuarioTest.java?
  *   R: Comprueba: RUT válido: se guarda con puntos, guion y K mayúscula; RUT con dígito verificador
  *      incorrecto o mal escrito → 400 en el campo rut; Teléfono y correo normalizados; búsqueda sin

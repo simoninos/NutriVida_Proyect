@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.2.4] P: ¿Qué funciones ofrece este service y a qué endpoints llama?
  *   R: Funciones: listarUsuarios, obtenerUsuario, crearUsuario, actualizarUsuario, cambiarEstado,
  *      cambiarRol, eliminarUsuario, registrarPaciente, cambiarClave. Endpoints: /api/auth/registro,

@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.repository;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · Pruebas] P: ¿Qué verifica UsuarioRepositoryTest.java?
  *   R: Comprueba: Semillas: los IDs de EP2, una cuenta por rol y la clave solo como hash BCrypt;
  *      Artículos: del más reciente al más antiguo; UNIQUE(correo): la base rechaza un correo

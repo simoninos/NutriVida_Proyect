@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.repository;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.1.2] P: ¿Para qué existe la tabla agenda_dia si no guarda datos?
  *   R: Es un candado. bloquear() hace INSERT ... ON DUPLICATE KEY UPDATE: crea la fila del
  *      nutricionista y el día, o la toma si ya existe, y en ambos casos la deja bloqueada hasta el

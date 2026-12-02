@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.client;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica ClinicaHttpTest.java?
  *   R: Comprueba: lee el horario de cada nutricionista e ignora los campos que ms-citas no usa; lee
  *      el catálogo: duración, precio, modalidad y activo; solo la teleconsulta es no presencial;

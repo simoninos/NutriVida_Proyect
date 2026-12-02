@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.3.4] P: Recorre un login completo.
  *   R: POST /api/auth/login con correo y clave. Se busca el usuario y se compara con
  *      codificador.matches(clave, hash): BCrypt toma la sal del hash guardado, hashea lo escrito y

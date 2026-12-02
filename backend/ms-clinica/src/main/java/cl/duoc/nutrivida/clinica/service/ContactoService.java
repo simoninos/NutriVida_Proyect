@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.2.4] P: ¿Por qué POST /api/contactos es público?
  *   R: Para que un visitante sin cuenta pueda escribir a la clínica. Por eso quedó obsoleto el
  *      respaldo en localStorage de registrarContacto en el frontend.

@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.security;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.3.4] P: ¿Por qué hay un JwtFiltro en cada microservicio?
  *   R: Porque cada uno es independiente y tiene que validar el token por su cuenta, con el mismo
  *      JWT_SECRET. No hay sesión compartida: eso es ser stateless.

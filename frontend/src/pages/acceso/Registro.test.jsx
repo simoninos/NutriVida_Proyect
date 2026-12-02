@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · Pruebas] P: ¿Qué verifica Registro.test.jsx?
  *   R: Comprueba: con el formulario vacío muestra un error bajo cada campo y no crea la cuenta;
  *      explica qué corregir cuando el RUT tiene mal el dígito verificador; crea el paciente, inicia

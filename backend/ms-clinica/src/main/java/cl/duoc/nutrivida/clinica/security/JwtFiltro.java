@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.security;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.3.4] P: ¿Qué papel cumple JwtFiltro en la seguridad?
  *   R: Lee "Authorization: Bearer ..." en cada petición. Si el token es válido, deja al usuario en
  *      el SecurityContext con su rol como ROLE_X (lo que usan hasRole y @PreAuthorize). Si no es

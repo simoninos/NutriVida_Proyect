@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · Pruebas] P: ¿Qué verifica reportes.test.js?
  *   R: Comprueba: calcula el mes actual y los últimos meses completos; valida que el rango tenga
  *      ambas fechas en orden; muestra la tasa de inasistencia como porcentaje y Sin datos cuando no

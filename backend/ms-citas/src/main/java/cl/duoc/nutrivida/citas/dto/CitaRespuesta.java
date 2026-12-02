@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.dto;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.3] P: ¿Por qué existe este DTO y qué valida?
  *   R: Una cita como la devuelve la API: los mismos campos que la cita de EP2 (citasSemilla), así
  *      el frontend no cambia. La entidad JPA nunca sale por la API (contrato: dto separado del

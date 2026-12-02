@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.1.2] P: ¿Qué reglas clínicas se validan?
  *   R: Rangos razonables de peso y talla, fechas de medición que no sean futuras, y datos
  *      obligatorios de la ficha y del plan. Devuelven los errores por campo, que terminan en un 400

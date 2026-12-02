@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.2.4] P: ¿Qué era catalogoConRespaldo y por qué se elimina?
  *   R: Si ms-clinica no respondía, devolvía el catálogo desde las semillas locales. Con el backend
  *      apagado la app parecía funcionar con datos inventados, que es justo lo que el correo del

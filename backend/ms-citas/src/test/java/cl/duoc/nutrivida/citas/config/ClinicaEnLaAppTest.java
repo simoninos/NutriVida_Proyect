@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.config;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica ClinicaEnLaAppTest.java?
  *   R: Comprueba: la app arranca con un ClinicaClient y, sin URL, son las semillas de EP2
  *

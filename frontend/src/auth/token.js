@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · IE3.3.5] P: Si el frontend lee el exp del token, ¿valida el token?
  *   R: No. Solo lee el vencimiento para no mandar un token que ya expiró. La firma la valida el
  *      backend; el frontend no tiene el secreto.

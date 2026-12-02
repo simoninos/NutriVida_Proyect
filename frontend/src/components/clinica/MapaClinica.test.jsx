@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica MapaClinica.test.jsx?
  *   R: Comprueba: dibuja el mapa de OpenStreetMap con su atribución y el marcador de la clínica
  *

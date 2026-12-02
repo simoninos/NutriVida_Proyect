@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.security;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · IE3.3.4] P: ¿Dónde se crea, se valida y se usa el JWT?
  *   R: Se CREA solo en ms-usuarios (JwtService.generar: HS256, 8 h, claims sub, rol, nombre y
  *      nutricionistaId). Se VALIDA en cada microservicio con el mismo JWT_SECRET, en este filtro.

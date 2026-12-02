@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.dto;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.3] P: ¿Por qué existe este DTO y qué valida?
  *   R: Cuerpo de POST /api/citas: la reserva y la tarjeta en una sola petición (decisión 6: pago y
  *      cita en una transacción). El paciente sale del token, no del cuerpo: nadie puede agendar a

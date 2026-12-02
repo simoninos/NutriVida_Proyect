@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · IE3.2.4] P: ¿Qué contiene errores.js?
  *   R: Contrato de errores común a los services y a los 3 microservicios (EP3). Cuerpo JSON que
  *      devuelve el GlobalExceptionHandler de cada microservicio (detalle en

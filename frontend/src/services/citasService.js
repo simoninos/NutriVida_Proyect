@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Por qué los componentes no llaman a fetch directamente?
  *   R: Porque el service es el contrato: los componentes llaman a cambiarEstado, listarCitas, etc.,
  *      y no saben cómo se habla con el backend. Así se pasó de localStorage (EP2) a la API (EP3)

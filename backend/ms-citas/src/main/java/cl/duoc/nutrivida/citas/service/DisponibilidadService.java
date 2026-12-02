@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Cómo se calculan las horas libres?
  *   R: Pide a ms-clinica el horario del nutricionista y la duración del servicio, busca las citas
  *      que ocupan agenda ese día y usa ReglasCita.horariosDisponibles. Es la misma función que

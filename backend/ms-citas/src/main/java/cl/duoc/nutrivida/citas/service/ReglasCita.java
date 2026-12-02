@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.1.2] P: ¿Por qué las reglas están en una clase aparte con métodos static?
  *   R: Son lógica pura, sin base de datos ni Spring: se prueban en ReglasCitaTest sin levantar
  *      nada. Es la traducción a Java de utils/citas.js de la EP2.

@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.controller;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · Pruebas] P: ¿Qué verifica ApiAuthTest.java?
  *   R: Comprueba: Login: 200 con el JWT del contrato (sub, rol, nombre, nutricionistaId) y la
  *      cuenta sin clave; Login: el algoritmo es HS256 con el secreto de desarrollo (contrato §3,

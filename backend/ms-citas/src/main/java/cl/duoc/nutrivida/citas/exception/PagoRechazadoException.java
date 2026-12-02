@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.exception;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.3] P: ¿Cómo se convierte un error en respuesta HTTP?
  *   R: 402 de POST /api/citas: el banco simulado rechazó la tarjeta (RN-19). CitaService la lanza
  *      con noRollbackFor, así el pago RECHAZADO queda guardado (contrato §5) pero la cita no se

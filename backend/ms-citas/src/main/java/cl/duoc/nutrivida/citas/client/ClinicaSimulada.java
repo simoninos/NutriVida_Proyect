@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.client;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Para qué sirve este cliente entre microservicios?
  *   R: ms-clinica simulado con las semillas de EP2 (frontend/src/data/semillas/nutricionistas.js y
  *      servicios.js), los mismos datos que cargará database/03_clinica.sql. Se usa en las pruebas,

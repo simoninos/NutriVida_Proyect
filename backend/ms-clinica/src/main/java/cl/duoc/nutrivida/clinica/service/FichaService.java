@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.3.4] P: ¿Cómo se evita que un nutricionista vea la ficha de un paciente ajeno?
  *   R: Además de @PreAuthorize, el service revisa la propiedad: exigirLectura y exigirEscritura
  *      comprueban que la ficha sea del nutricionista a cargo (aCargo). Si no: 403 "Solo el

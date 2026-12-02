@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.dto;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.2.3] P: ¿Por qué existe este DTO y qué valida?
  *   R: Ficha con los campos de EP2. A un nutricionista que no está a cargo solo le llega { id,
  *      nutricionistaId } (para el aviso "Ficha de otro nutricionista"): el resto no viaja. Es el

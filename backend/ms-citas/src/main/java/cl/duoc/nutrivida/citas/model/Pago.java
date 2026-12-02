@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.model;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.1.2] P: ¿Qué estados tiene un pago?
  *   R: APROBADO, RECHAZADO y REEMBOLSADO. Al cancelar una cita con pago aprobado, pasa a
  *      REEMBOLSADO en la misma transacción.

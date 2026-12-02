@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.client;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Para qué sirve este cliente entre microservicios?
  *   R: Otro microservicio (ms-clinica o ms-usuarios) no entregó un dato que ms-citas necesita. Sale
  *      como 503 con el JSON común; el usuario ve un mensaje legible y el detalle técnico queda solo

@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · Pruebas] P: ¿Qué verifica validaciones.test.js?
  *   R: Comprueba: acepta un RUT con dígito verificador correcto; rechaza un RUT con dígito
  *      verificador incorrecto; acepta el RUT sin puntos ni guion y con K minúscula; rechaza claves

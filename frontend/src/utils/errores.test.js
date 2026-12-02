@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · Pruebas] P: ¿Qué verifica errores.test.js?
  *   R: Comprueba: cada error lleva el código HTTP que devolverá el microservicio; aCuerpo arma el
  *      mismo JSON que el GlobalExceptionHandler, también para un solo campo; desdeRespuesta

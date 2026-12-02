@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.dto;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.2.3] P: ¿Por qué existe este DTO y qué valida?
  *   R: Un servicio con los mismos campos que serviciosSemilla de EP2. ms-citas lee codigo, tipo,
  *      nombre, duracionMin, modalidad, precio y activo (contrato, integracion-ep3.md §7.3). cupoMax

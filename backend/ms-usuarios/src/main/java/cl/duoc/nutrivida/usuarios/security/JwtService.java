@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.security;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.3.4] P: ¿Qué lleva el token de NutriVida?
  *   R: Header con HS256. Payload: sub (id), rol, nombre, nutricionistaId si corresponde y exp (8
  *      h). Firma HMAC con JWT_SECRET, que sale de una variable de entorno y nunca se sube al

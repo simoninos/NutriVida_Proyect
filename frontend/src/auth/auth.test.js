@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · Pruebas] P: ¿Qué verifica auth.test.js?
  *   R: Comprueba: inicia sesión sin importar mayúsculas y guarda solo id, nombre, rol y
  *      nutricionistaId; rechaza una clave incorrecta sin crear sesión; rechaza a un usuario

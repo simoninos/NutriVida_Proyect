@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica serviciosData.test.js?
  *   R: Comprueba: un servicio desactivado no aparece en el catálogo público, pero sí para el
  *      administrador; crea un servicio con código en mayúsculas y lo deja guardado; rechaza códigos

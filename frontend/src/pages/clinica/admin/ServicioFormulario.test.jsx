@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica ServicioFormulario.test.jsx?
  *   R: Comprueba: edita el precio y vuelve al listado con el aviso; al desmarcar Activo pide
  *      confirmación antes de guardar; con un código que no existe muestra el aviso

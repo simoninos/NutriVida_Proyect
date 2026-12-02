@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica clinicaApi.test.js?
  *   R: Comprueba: lista servicios sin token y pide los desactivados solo con soloActivos=false;
  *      obtenerServicio devuelve null ante un 404, como en modo local; si ms-clinica no responde, el

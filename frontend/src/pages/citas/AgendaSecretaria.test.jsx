@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica AgendaSecretaria.test.jsx?
  *   R: Comprueba: muestra los 4 nutricionistas, las citas del día, el — fuera de jornada y las
  *      pendientes (RN-25, RN-33); una cita pendiente ofrece Confirmar, Cancelar y Reprogramar, pero

@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · Pruebas] P: ¿Qué verifica Dashboard.test.jsx?
  *   R: Comprueba: muestra los 4 indicadores pidiendo los datos a los servicios
  *

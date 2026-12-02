@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.exception;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica FormatoErrorTest.java?
  *   R: Comprueba: 400 de @Valid: un mensaje por campo en 'errores'; 400 por JSON mal formado y por
  *      un parámetro con formato inválido, sin 'errores'; 401 sin token, con token vencido y con

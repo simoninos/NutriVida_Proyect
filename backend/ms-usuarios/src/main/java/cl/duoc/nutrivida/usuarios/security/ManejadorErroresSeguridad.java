@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.security;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.3.4] P: ¿Qué papel cumple ManejadorErroresSeguridad en la seguridad?
  *   R: Los 401 y 403 ocurren en los filtros de Spring Security, ANTES de llegar a un controlador,
  *      así que @RestControllerAdvice no los vería. Este manejador se los reenvía a

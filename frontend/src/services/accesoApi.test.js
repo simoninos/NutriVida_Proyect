@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · Pruebas] P: ¿Qué verifica accesoApi.test.js?
  *   R: Comprueba: ingresar guarda el token y la sesión que devuelve ms-usuarios; una cuenta creada
  *      en la API (que no está en data/) mantiene la sesión; credenciales incorrectas: devuelve el

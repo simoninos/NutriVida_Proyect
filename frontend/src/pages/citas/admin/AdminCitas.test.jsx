@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica AdminCitas.test.jsx?
  *   R: Comprueba: lista todas las citas, de la más reciente a la más antigua, con el total
  *      recaudado (RN-27); el total suma solo los pagos aprobados: no los reembolsados (RN-27);

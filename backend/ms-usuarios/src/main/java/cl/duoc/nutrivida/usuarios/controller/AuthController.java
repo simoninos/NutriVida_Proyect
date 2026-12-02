@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.controller;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.2.3] P: ¿Por qué /api/auth/** es público?
  *   R: Porque para iniciar sesión o registrarse todavía no hay token. /me también está ahí, pero
  *      AuthService.yo exige el token igual y responde 401 si falta o venció.

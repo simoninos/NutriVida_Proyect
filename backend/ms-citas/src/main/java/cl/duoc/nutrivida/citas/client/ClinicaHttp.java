@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.client;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Cómo se comunica ms-citas con ms-clinica?
  *   R: Por REST: pide el horario del nutricionista y la duración del servicio (GET
  *      /api/nutricionistas/{id} y /api/servicios/{codigo}). Si ms-clinica no responde, lanza una

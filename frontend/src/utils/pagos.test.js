@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica pagos.test.js?
  *   R: Comprueba: acepta las dos tarjetas de prueba, con o sin espacios; rechaza un número que no
  *      pasa el algoritmo de Luhn; pide 16 dígitos y avisa si viene vacío; acepta una tarjeta que

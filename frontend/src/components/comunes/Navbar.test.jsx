@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · Pruebas] P: ¿Qué verifica Navbar.test.jsx?
  *   R: Comprueba: un visitante ve los enlaces públicos, Ingresar y Solicitar cita; marca como
  *      activo el enlace de la ruta actual; el botón hamburguesa abre el menú y este se cierra al

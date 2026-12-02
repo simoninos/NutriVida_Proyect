@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · Pruebas] P: ¿Qué verifica modoApi.test.js?
  *   R: Comprueba: usarApi() responde true con VITE_API_MODE=api; usa el token guardado por el login
  *      y no pide /api/dev/token; cada rol lista por su ruta del contrato §6 y se aplican los mismos

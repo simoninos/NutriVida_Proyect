@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.controller;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.2.3] P: ¿Qué endpoints expone y quién puede usar cada uno?
  *   R: GET /api/servicios  ·  cualquier usuario con token (o público según SecurityConfig) | GET
  *      /api/servicios/{codigo}  ·  cualquier usuario con token (o público según SecurityConfig) |

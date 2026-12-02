@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.model;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.1.2] P: ¿Qué representa esta clase y cómo llega a MySQL?
  *   R: Es la entidad JPA de la tabla cita (@Entity @Table). Hibernate traduce cada save() a un
  *      INSERT o UPDATE sobre nutrivida_citas.cita. Las tablas las crea database/02_citas.sql; con

@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica FichaPaciente.test.jsx?
  *   R: Comprueba: si la ficha es de otro nutricionista muestra el aviso sin pedir ni mostrar datos;
  *      en una ficha propia registra la medición y la agrega al historial; si el paciente no tiene

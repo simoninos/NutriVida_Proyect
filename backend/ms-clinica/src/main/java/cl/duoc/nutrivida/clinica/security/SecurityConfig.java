@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.security;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.3.4] P: ¿Qué es público en ms-clinica y por qué?
  *   R: El catálogo de servicios y nutricionistas (GET) y POST /api/contactos, porque un visitante
  *      sin cuenta puede verlos o escribir a la clínica. Las fichas, mediciones y planes exigen

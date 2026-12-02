@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Cómo llegan las horas disponibles a la pantalla?
  *   R: useHorasLibres llama a GET /api/disponibilidad?nutricionistaId&fecha, que es público. El
  *      backend calcula los bloques libres con la misma función que usa al crear, así no se ofrece

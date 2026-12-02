@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.config;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.1.2] P: ¿Qué configura esta clase?
  *   R: Es una clase @Configuration: crea beans que Spring inyecta en otras clases.
  * ==================================================================================

@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.1.2] P: ¿Por qué el IMC se calcula aquí y no se guarda?
  *   R: Es un dato derivado (peso / talla²): guardarlo rompería la 3FN. Se calcula al mostrarlo.
  *

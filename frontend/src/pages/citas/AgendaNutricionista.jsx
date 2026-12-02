@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.3.6] P: ¿Por qué el nutricionista solo ve sus citas?
  *   R: Porque GET /api/citas/agenda usa el nutricionistaId del TOKEN, no uno enviado por el
  *      frontend: aunque alguien cambie la petición, el backend solo devuelve su agenda.

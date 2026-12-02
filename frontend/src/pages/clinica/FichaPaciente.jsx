@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.2.4] P: Recorre el registro de una medición.
  *   R: FormMedicion valida y llama al service, que hace POST /api/pacientes/{id}/mediciones a ms-
  *      clinica. Al responder 201, se vuelve a pedir el historial y React lo dibuja con el IMC

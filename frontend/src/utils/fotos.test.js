@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · Pruebas] P: ¿Qué verifica fotos.test.js?
  *   R: Comprueba: acepta JPG, PNG y WebP de hasta 2 MB; reduce sin agrandar y saca las iniciales
  *      sin la inicial del segundo apellido; sin canvas (jsdom) guarda la imagen como data:

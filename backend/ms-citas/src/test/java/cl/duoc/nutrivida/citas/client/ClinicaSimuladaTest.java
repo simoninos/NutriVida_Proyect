@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.client;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica ClinicaSimuladaTest.java?
  *   R: Comprueba: los 4 nutricionistas con la jornada de EP2 (semillas/nutricionistas.js); el
  *      catálogo de EP2: 18 servicios activos, solo CN004 no presencial y los planes sin duración;

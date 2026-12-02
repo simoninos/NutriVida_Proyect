@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.3] P: ¿Qué expone el pago por la API?
  *   R: GET /api/pagos/{id} (el comprobante, para el dueño o el personal) y GET /api/pagos (solo
  *      ADMIN). El pago se crea dentro de POST /api/citas, en la misma transacción que la cita.

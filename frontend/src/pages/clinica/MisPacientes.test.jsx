@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica MisPacientes.test.jsx?
  *   R: Comprueba: lista solo los pacientes del nutricionista en sesión y busca por nombre o RUT;
  *      sin fichas muestra el estado vacío y los pacientes con cita a los que falta crear ficha

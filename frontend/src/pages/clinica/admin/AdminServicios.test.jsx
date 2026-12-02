@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica AdminServicios.test.jsx?
  *   R: Comprueba: filtra por tipo y por estado; desactivar pide confirmación; al cancelar no cambia
  *      y al confirmar sale del catálogo

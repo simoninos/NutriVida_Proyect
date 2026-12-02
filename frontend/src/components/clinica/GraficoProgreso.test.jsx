@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica GraficoProgreso.test.jsx?
  *   R: Comprueba: con prefers-reduced-motion dibuja el trazo sin animar y marca el valor actual;
  *      sin esa preferencia el trazo se anima y el valor aparece al terminar; con el indicador IMC

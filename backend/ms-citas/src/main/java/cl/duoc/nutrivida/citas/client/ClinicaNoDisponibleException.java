@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.client;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Para qué sirve este cliente entre microservicios?
  *   R: ms-clinica no entregó el horario o el catálogo (ver ServicioNoDisponibleException). ms-citas
  *      se comunica por REST con los otros microservicios; si no responden, el error termina en 503.

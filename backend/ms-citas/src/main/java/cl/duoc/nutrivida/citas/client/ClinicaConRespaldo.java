@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.client;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Para qué sirve este cliente entre microservicios?
  *   R: Modo AUTO: pregunta siempre primero a ms-clinica, y solo si no está o aún no tiene el
  *      endpoint usa las semillas de EP2. Así ms-citas funciona hoy, antes de C-31, y empieza a usar

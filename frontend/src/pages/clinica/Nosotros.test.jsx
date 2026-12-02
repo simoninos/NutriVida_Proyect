@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica Nosotros.test.jsx?
  *   R: Comprueba: cuenta la historia de la clínica y muestra a los 4 nutricionistas con su enlace
  *      para agendar

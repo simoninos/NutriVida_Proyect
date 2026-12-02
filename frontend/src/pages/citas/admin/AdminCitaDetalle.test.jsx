@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica AdminCitaDetalle.test.jsx?
  *   R: Comprueba: muestra los datos de la cita y el comprobante con los 4 últimos dígitos (RN-20,
  *      RN-27); muestra el historial con quién hizo cada cambio (RN-04); avisa si la cita no existe

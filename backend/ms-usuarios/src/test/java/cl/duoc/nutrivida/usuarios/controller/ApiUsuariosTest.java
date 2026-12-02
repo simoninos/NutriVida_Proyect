@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.controller;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · Pruebas] P: ¿Qué verifica ApiUsuariosTest.java?
  *   R: Comprueba: GET /{id}: el paciente lee su propia cuenta con id y activo (lo que pide ms-
  *      citas); GET /{id}: un paciente no lee la cuenta de otro → 403; GET /{id}: el nutricionista

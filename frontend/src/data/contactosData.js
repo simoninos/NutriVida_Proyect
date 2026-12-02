@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · IE3.2.4] P: ¿Qué contiene contactosData.js?
  *   R: Funciones exportadas: listar, registrar.
  * ==================================================================================

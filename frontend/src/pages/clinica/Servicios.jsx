@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.2.4] P: ¿Qué pasa si ms-clinica está apagado?
  *   R: Después de la corrección: se muestra el error "El servicio no está disponible". Antes,
  *      catalogoConRespaldo mostraba las semillas de la EP2, y eso es lo que el profesor pidió

@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.dto;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.2.3] P: ¿Por qué existe este DTO y qué valida?
  *   R: Cuerpo de POST /api/pacientes. id es el del paciente en ms-usuarios. nutricionistaId es
  *      opcional: si viene, debe ser el del token (nadie crea fichas a nombre de otro). Es el

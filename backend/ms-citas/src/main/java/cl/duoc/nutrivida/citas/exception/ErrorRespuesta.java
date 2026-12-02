@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.exception;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.3] P: ¿Cómo se convierte un error en respuesta HTTP?
  *   R: Cuerpo de error común a los 3 microservicios (ver documentacion/ep3/contrato-backend.md).  {
  *      "timestamp": "2026-11-20T15:04:05Z", "status": 409, "error": "Conflict", "mensaje": "Ese

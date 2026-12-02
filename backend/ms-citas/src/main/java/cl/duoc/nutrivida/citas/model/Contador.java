@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.model;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.1.2] P: ¿Qué representa esta entidad en la base?
  *   R: Correlativo de IDs con el formato de EP2 (C0006, P0006…). Se lee con bloqueo exclusivo
  *      (ContadorRepository.bloquear): dos transacciones nunca reciben el mismo número. Entidad JPA

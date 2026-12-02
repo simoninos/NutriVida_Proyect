@@ -1,6 +1,3 @@
--- ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
--- Copia de estudio de Simón. No subir al repositorio del grupo.
---
 -- [Simón · IE3.1.2] P: ¿Qué significa que el modelo esté en 3FN?
 --   R: Cada dato vive en un solo lugar: los estados en su tabla, el pago separado de la cita, el
 --      historial aparte, y nada derivado guardado (como el IMC). No hay columnas que dependan de

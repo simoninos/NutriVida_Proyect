@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.repository;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.1.2] P: ¿Qué consultas define y cómo se generan?
  *   R: Extiende JpaRepository, así que ya trae save, findById, findAll y delete. Consultas propias:
  *      findByCorreo, existsByCorreo, existsByCorreoAndIdNot, existsByRut, existsByRutAndIdNot,

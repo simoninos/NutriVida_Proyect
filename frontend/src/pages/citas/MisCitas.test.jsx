@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica MisCitas.test.jsx?
  *   R: Comprueba: separa Próximas e Historial y muestra solo las citas del paciente (RN-24);
  *      muestra el recordatorio de una cita confirmada a menos de 24 h (RN-07); con menos de 24 h no

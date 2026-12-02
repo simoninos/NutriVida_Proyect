@@ -1,6 +1,3 @@
-# ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
-# Copia de estudio de Simón. No subir al repositorio del grupo.
-#
 # [Todos · IE3.1.2] P: ¿Cómo se demuestra que los datos persisten?
 #   R: MySQL guarda en el volumen mysql-datos. Se crea un registro, se detienen front y back, se
 #      reinicia mysql (docker compose restart mysql, nunca down -v), se vuelve a levantar y el

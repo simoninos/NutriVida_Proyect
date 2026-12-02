@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · Pruebas] P: ¿Qué verifica Login.test.jsx?
  *   R: Comprueba: con las credenciales de la secretaria navega a /secretaria/agenda; con una clave
  *      incorrecta muestra la alerta y no navega; pide completar correo y contraseña si falta

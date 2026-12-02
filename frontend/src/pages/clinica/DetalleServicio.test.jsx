@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica DetalleServicio.test.jsx?
  *   R: Comprueba: muestra el detalle y el botón Solicitar cita con el código del servicio; un
  *      taller muestra su cupo e Inscripción en recepción en vez del botón; un servicio desactivado

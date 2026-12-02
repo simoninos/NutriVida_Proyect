@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · IE3.2.4] P: ¿Qué hace apiFetch?
  *   R: Es el único punto por donde React llama al backend: arma la URL, agrega Authorization:
  *      Bearer <token>, envía el JSON y convierte la respuesta. Si viene un error, lanza una

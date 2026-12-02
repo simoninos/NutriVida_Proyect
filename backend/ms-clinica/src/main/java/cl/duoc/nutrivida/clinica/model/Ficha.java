@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.model;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.1.2] P: ¿Qué representa esta entidad en la base?
  *   R: Ficha clínica. Su id es el del paciente en ms-usuarios: una ficha por paciente. Solo el
  *      nutricionista a cargo la escribe (FichaService). Entidad JPA de la tabla ficha, con 5

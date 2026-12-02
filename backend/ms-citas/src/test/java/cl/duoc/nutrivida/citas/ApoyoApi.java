@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica ApoyoApi.java?
  *   R: Ver los métodos @Test.
  *

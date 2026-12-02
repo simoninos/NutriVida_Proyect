@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.security;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.3.4] P: Si el token dura 8 h, ¿cómo se bloquea a una cuenta desactivada antes?
  *   R: En cada petición con token válido, el filtro le pregunta a ms-usuarios si la cuenta sigue
  *      activa. La respuesta se recuerda 30 s por usuario, así que el acceso se pierde a más tardar

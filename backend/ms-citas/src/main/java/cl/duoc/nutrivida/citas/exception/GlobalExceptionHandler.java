@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.exception;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · IE3.2.3] P: ¿Qué es @RestControllerAdvice y para qué sirve aquí?
  *   R: Captura las excepciones de todos los controladores y las convierte en un JSON común:
  *      timestamp, status, error, mensaje y ruta. Los 3 microservicios responden errores con el

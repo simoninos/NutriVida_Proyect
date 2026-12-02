@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · IE3.3.5] P: ¿Dónde vive la sesión y qué pasa al recargar (F5)?
  *   R: El token (tokenSesion) y la sesión se guardan en localStorage, que no se borra al recargar.
  *      Al iniciar la app, verificarSesion llama a GET /api/auth/me para confirmar que sigue válido

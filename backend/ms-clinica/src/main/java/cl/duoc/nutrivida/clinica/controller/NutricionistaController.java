@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.controller;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.2.4] P: ¿Quién consume GET /api/nutricionistas/{id}?
  *   R: El frontend, para mostrar el equipo, y ms-citas por REST, para conocer el horario del
  *      nutricionista al calcular la disponibilidad. Es la comunicación entre microservicios.

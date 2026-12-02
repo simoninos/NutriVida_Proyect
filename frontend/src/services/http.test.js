@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · Pruebas] P: ¿Qué verifica http.test.js?
  *   R: Comprueba: las pruebas corren en modo local: VITE_API_MODE no está definido; envía el token
  *      y el cuerpo como JSON; convierte el JSON de error común en un ErrorApi que la UI ya sabe

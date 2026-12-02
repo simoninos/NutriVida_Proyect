@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica citasService.test.js?
  *   R: Comprueba: sin filtros devuelve todas las citas ordenadas por fecha y hora; filtra por
  *      estado (lo usa el dashboard para las citas por confirmar); filtra por paciente (Mi progreso)

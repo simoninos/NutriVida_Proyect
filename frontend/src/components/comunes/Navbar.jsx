@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · IE3.2.4] P: ¿Qué hace Navbar.jsx y de dónde saca los datos?
  *   R: Estado de React (useState): menuAbiertoEn, usuarioAbiertoEn. Al cambiar con su set…, React
  *      vuelve a dibujar sin recargar.

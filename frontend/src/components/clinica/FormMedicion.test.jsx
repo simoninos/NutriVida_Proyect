@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica FormMedicion.test.jsx?
  *   R: Comprueba: con peso fuera de rango muestra el error y no llama a onGuardar; con datos
  *      válidos muestra el IMC en vivo y llama a onGuardar una vez con la medición; en nutrición

@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.client;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Para qué sirve este cliente entre microservicios?
  *   R: Cliente REST de ms-usuarios (NUTRIVIDA_USUARIOS_URL, en Docker http://ms-usuarios:8081).
  *      Pide GET /api/usuarios/{id} con el mismo token del usuario (la regla "dueño" de ms-usuarios

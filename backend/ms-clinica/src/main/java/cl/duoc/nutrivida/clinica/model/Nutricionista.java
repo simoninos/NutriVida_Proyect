@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.model;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.1.2] P: ¿Qué representa esta entidad en la base?
  *   R: Nutricionista y su jornada. ms-citas lee id, dias, horaInicio y horaFin para la agenda. Los
  *      días van en nutricionista_dia (0 = domingo … 6 = sábado, como en EP2). Entidad JPA de la

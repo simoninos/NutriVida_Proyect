@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.model;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.1.2] P: ¿Qué representa esta entidad en la base?
  *   R: Correlativo de IDs con el formato de EP2 (U103, U104…). Se lee con bloqueo exclusivo
  *      (ContadorRepository.bloquear): dos registros nunca reciben el mismo número. Entidad JPA de

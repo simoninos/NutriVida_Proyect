@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.model;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.1.2] P: ¿Por qué el usuario no guarda la contraseña?
  *   R: Guarda solo el hash BCrypt de 60 caracteres en la columna clave. Y UsuarioRespuesta nunca lo
  *      devuelve.

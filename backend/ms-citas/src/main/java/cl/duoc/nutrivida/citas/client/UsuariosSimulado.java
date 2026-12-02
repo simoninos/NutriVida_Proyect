@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.client;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Para qué sirve este cliente entre microservicios?
  *   R: ms-usuarios simulado con las semillas de EP2 (frontend/src/data/semillas/usuarios.js): las 9
  *      cuentas de EP2, todas activas. Un usuario que no está en las semillas (por ejemplo, un

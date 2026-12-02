@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · IE3.3.5] P: ¿Cómo se entera la app de que el token venció?
  *   R: http.js emite el evento nutrivida:sesion-expirada al recibir un 401; este componente lo
  *      escucha y lleva al login con el aviso correspondiente.

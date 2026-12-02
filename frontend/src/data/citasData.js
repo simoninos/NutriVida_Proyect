@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Qué contiene citasData.js?
  *   R: Funciones exportadas: listar, obtener, crear, cambiarEstado, reprogramar, actualizar.
  * ==================================================================================

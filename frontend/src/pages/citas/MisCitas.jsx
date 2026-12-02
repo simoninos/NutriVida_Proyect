@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: Recorre la cancelación de una cita desde el botón hasta la base.
  *   R: Botón -> DialogoConfirmacion -> confirmarCancelacion -> cambiarEstado(id, "CANCELADA") ->
  *      apiFetch PATCH /api/citas/{id}/estado con Bearer -> Vite o Nginx -> ms-citas ->

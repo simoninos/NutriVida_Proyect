@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.config;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.1.2] P: ¿Qué configura esta clase?
  *   R: Perfil H2 (sin "mysql") y pruebas: carga las mismas semillas de database/01_usuarios.sql. En
  *      MySQL no corre: ahí las tablas y las semillas las crea el script. Es una clase

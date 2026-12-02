@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.1.2] P: ¿Por qué DELETE responde 409 con una cuenta activa?
  *   R: Regla de negocio: primero hay que desactivarla, para no borrar por error una cuenta en uso.
  *      Además, el admin no puede eliminarse ni desactivarse a sí mismo (403).

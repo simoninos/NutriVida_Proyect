@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.controller;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.3] P: ¿Qué endpoints expone y quién puede usar cada uno?
  *   R: GET /api/disponibilidad  ·  cualquier usuario con token (o público según SecurityConfig) |
  *      GET /api/disponibilidad/proximas  ·  cualquier usuario con token (o público según

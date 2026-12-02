@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica AgendaNutricionista.test.jsx?
  *   R: Comprueba: muestra solo las citas del día del nutricionista en sesión (RN-26); marca
  *      atendida una cita confirmada (RN-02); marca inasistencia con confirmación (RN-02); una cita

@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Qué funciones ofrece este service y a qué endpoints llama?
  *   R: Funciones: procesarPago, reembolsarPagoSinCita, obtenerPago, listarPagos. Endpoints:
  *      /api/pagos, /api/pagos/{id}. Todas pasan por apiFetch (http.js), que agrega el Bearer y

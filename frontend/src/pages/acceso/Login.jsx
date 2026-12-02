@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.3.5] P: ¿Qué pasa al enviar el formulario de login?
  *   R: iniciarSesion llama a POST /api/auth/login. Si sale bien, se guardan el token y la sesión, y
  *      se vuelve a la ruta de origen (location.state.desde) o al panel del rol. La clave nunca se

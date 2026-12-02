@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.config;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · Pruebas] P: ¿Qué verifica SwaggerTest.java?
  *   R: Comprueba: /v3/api-docs sin token: esquema bearer, login público y ejemplos
  *

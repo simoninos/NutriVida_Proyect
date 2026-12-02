@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica fichasService.test.js?
  *   R: Comprueba: sin sesión responde 401; el nutricionista a cargo lee la ficha completa; otro
  *      solo sabe de quién es; el paciente lee sus mediciones pero no las de otro; un nutricionista

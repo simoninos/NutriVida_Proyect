@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.client;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Para qué sirve este cliente entre microservicios?
  *   R: Lo que ms-citas pregunta a ms-usuarios (Gabriel): si la cuenta del token sigue activa.
  *      Decisión del equipo (13/11): un usuario desactivado pierde el acceso al instante, aunque su

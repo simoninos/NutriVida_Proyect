@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica pagosData.test.js?
  *   R: Comprueba: parte con los 5 pagos de la semilla; crea el pago con id correlativo, sin cita
  *      aún, y lo deja guardado en localStorage; guarda solo los 4 últimos dígitos aunque reciba el

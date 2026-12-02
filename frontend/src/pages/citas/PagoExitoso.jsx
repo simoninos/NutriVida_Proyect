@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Qué hace PagoExitoso.jsx y de dónde saca los datos?
  *   R: Usa los services: citasService, pagosService, serviciosService. Estado de React (useState):
  *      datos. Al cambiar con su set…, React vuelve a dibujar sin recargar. useEffect carga los

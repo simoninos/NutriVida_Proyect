@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.usuarios.controller;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · IE3.2.3] P: ¿Qué endpoints expone y quién puede usar cada uno?
  *   R: POST /api/dev/token  ·  cualquier usuario con token (o público según SecurityConfig)
  *

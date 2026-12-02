@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · Pruebas] P: ¿Qué verifica ConsejoDetalle.test.jsx?
  *   R: Comprueba: lee el id con useParams y muestra el consejo con la invitación a agendar con su
  *      autora; con un id que no existe muestra el aviso y el enlace a la lista

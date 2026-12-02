@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.repository;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.1.2] P: ¿Por qué no hay SQL en métodos como findByPacienteIdOrderByFechaAscHoraAsc?
  *   R: Son consultas derivadas de Spring Data JPA: Spring lee el nombre y genera SELECT * FROM cita
  *      WHERE paciente_id=? ORDER BY fecha, hora. Devuelve LAS CITAS del paciente (Mis citas), no al

@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.model;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.1.2] P: ¿Qué representa esta entidad en la base?
  *   R: Correlativo de IDs con el formato de EP2 (M0008, PA003, CT003). La fila se lee bloqueada
  *      (ContadorRepository.bloquear), así dos transacciones nunca reciben el mismo número. Entidad

@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.4] P: ¿Cómo se actualiza la agenda después de confirmar una cita? (fue pregunta en la EP2)
  *   R: El botón llama a cambiarEstado(id, "CONFIRMADA"), que hace PATCH a ms-citas. Al responder,
  *      recargar() vuelve a pedir la lista con los mismos filtros y la guarda en el estado de React:

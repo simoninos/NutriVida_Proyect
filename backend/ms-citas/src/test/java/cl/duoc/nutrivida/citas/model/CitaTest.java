@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.model;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica CitaTest.java?
  *   R: Comprueba: registrarCambio cambia el estado y anota quién, cuándo, el estado anterior y el
  *      nuevo; dos cambios seguidos encadenan los estados: el anterior del segundo es el nuevo del

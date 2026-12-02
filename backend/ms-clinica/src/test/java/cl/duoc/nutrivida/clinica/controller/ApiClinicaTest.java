@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.controller;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica ApiClinicaTest.java?
  *   R: Comprueba: POST /api/servicios: el admin crea (código en mayúsculas) y se ve en el catálogo;
  *      POST /api/servicios: 409 con código repetido y 400 con los mensajes de EP2; PATCH: edita

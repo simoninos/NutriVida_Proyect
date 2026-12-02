@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.1.2] P: ¿Cómo se evita que dos pacientes reserven la misma hora? (la pregunta más probable)
  *   R: 1) crear es @Transactional. 2) agendas.bloquear toma el candado del día hasta el COMMIT. 3)
  *      exigirHoraLibre busca las citas que ocupan agenda y usa ReglasCita.horariosDisponibles, la

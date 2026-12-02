@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.2.3] P: ¿Por qué los servicios no tienen DELETE?
  *   R: Porque las citas guardan el código del servicio: si se borrara, quedarían citas apuntando a
  *      nada. Se desactiva (activo=false) y sale del catálogo, pero el historial se mantiene.

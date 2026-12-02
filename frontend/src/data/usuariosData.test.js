@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · Pruebas] P: ¿Qué verifica usuariosData.test.js?
  *   R: Comprueba: crea un usuario con id correlativo y lo deja guardado en localStorage; rechaza un
  *      correo repetido sin distinguir mayúsculas; rechaza un RUT repetido aunque venga sin puntos;

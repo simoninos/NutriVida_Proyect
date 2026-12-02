@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · Pruebas] P: ¿Qué verifica App.test.jsx?
  *   R: Comprueba: una dirección inexistente muestra la página 404 dentro del layout principal; las
  *      rutas de consejos del módulo de acceso están conectadas

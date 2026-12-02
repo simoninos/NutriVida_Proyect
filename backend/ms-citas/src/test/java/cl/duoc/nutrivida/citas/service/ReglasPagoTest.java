@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica ReglasPagoTest.java?
  *   R: Comprueba: validarTarjeta: acepta las dos tarjetas de prueba, con o sin espacios;
  *      validarTarjeta: rechaza un número que no pasa el algoritmo de Luhn; validarTarjeta: pide 16

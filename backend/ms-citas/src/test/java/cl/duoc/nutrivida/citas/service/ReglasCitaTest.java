@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.service;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Pruebas] P: ¿Qué verifica ReglasCitaTest.java?
  *   R: Comprueba: S-T1: Daniela Morales un lunes da 10 bloques de 08:00 a 12:30; S-T1: Rodrigo
  *      Sepúlveda un lunes no atiende y devuelve una lista vacía; Carolina Fuentes un lunes da 16

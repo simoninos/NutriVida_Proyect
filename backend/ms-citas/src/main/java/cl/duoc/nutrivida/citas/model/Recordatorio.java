@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.model;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · Experto] P: ¿Cómo funciona el recordatorio automático?
  *   R: La regla está (ReglasCita.necesitaRecordatorio: confirmada y faltan 24 h o menos) y Mis
  *      citas lo muestra. El envío automático con @Scheduled y correo quedó para el EFT. Si lo

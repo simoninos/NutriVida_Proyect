@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.clinica.controller;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · IE3.2.3] P: ¿Qué endpoints clínicos hay y quién los usa?
  *   R: Ficha, mediciones y plan de cada paciente bajo /api/pacientes/{id}/... El NUTRICIONISTA a
  *      cargo crea y modifica; el PACIENTE lee lo suyo (Mi progreso); el ADMIN ve todo. La propiedad

@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · Pruebas] P: ¿Qué verifica Reportes.test.jsx?
  *   R: Comprueba: carga las estadísticas al entrar y muestra la tabla con los mismos números; al
  *      cambiar el rango vuelve a pedir las estadísticas y actualiza la tabla; con un total de 0

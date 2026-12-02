@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Catalina · Pruebas] P: ¿Qué verifica MiProgreso.test.jsx?
  *   R: Comprueba: muestra solo los datos del paciente en sesión y cambia el indicador con las
  *      pestañas; sin mediciones muestra el estado vacío del caso

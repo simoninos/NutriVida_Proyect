@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Gabriel · Pruebas] P: ¿Qué verifica AdminUsuarios.test.jsx?
  *   R: Comprueba: desactiva un usuario solo después de confirmar en el diálogo; no deja desactivar
  *      la cuenta de quien tiene la sesión; pide al servicio los usuarios según los filtros; sin

@@ -1,7 +1,4 @@
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Todos · IE3.3.5] P: ¿Qué hace este hook?
  *   R: Al montar la app, llama a verificarSesion(), que consulta GET /api/auth/me con el token
  *      guardado. Así la sesión sobrevive al F5, pero confirmada por el servidor.

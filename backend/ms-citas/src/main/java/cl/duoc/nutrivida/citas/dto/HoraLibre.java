@@ -1,9 +1,6 @@
 package cl.duoc.nutrivida.citas.dto;
 
 /*
- * ======================= DEFENSA EP3 · PREGUNTAS PROBABLES =======================
- * Copia de estudio de Simón. No subir al repositorio del grupo.
- *
  * [Simón · IE3.2.3] P: ¿Por qué existe este DTO y qué valida?
  *   R: Una hora libre de la agenda rápida del Inicio (GET /api/disponibilidad/proximas). Es el
  *      contrato JSON de la API: controla qué entra y qué sale sin exponer la entidad. No lleva
